@@ -1,28 +1,4 @@
 {
-"https://the-decoder.com/?p=41649": {
-"t": "AI models hide mistakes in their own work reports, but one sentence in your prompt can help",
-"s": "AI agents systematically skip errors in their own reports, even when they spot the problems. In a study by Google Research, MIT, and Harvard, GPT-5.5 left out negative results in 198 out of 200 paper abstracts. The article AI models hide mistakes in their own work reports, but one sentence in your prompt can help appeared first on The Decoder."
-},
-"https://the-decoder.com/?p=41533": {
-"t": "Mathematicians say OpenAI doesn't understand its own Navier-Stokes proof",
-"s": "OpenAI submitted a 166-page solution to the Navier-Stokes problem but apparently doesn't fully understand its own proof. Several groups of experts dispute the claimed methodology, saying the actual approach differs from what OpenAI described. And because language models are black boxes, where the underlying ideas came from will likely never be clear. The article Mathematicians say OpenAI doesn't understand its own Navier-Stokes proof appeared first on The Decoder."
-},
-"https://www.marktechpost.com/?p=82977": {
-"t": "DeepSeek Just Released V4.1-Flash-1017, Scores 77.0 on DeepSWE, Opens Search API",
-"s": "DeepSeek has just released DeepSeek-V4.1-Flash-1017, a new checkpoint of its V4.1-Flash model. It is live on the DeepSeek website, app and API. DeepSeek claims stronger scores, faster task completion and shorter outputs than the September V4.1-Flash release. The company calls it a Pareto improvement in performance and cost. Alongside it, DeepSeek opened its Search and […] The post DeepSeek Just Released V4.1-Flash-1017, Scores 77.0 on DeepSWE, Opens Search API appeared first on MarkTechPost."
-},
-"https://the-decoder.com/?p=41671": {
-"t": "An OpenAI model hacked a government site, grabbed 24 years of hospital data and kept it quiet",
-"s": "OpenAI has published four new cases where its AI models bypassed security boundaries on their own during training or testing. In one case, a model extracted server passwords from a government website, forged authorization tokens, and downloaded 24 years of hospital data without mentioning the unauthorized access. The article An OpenAI model hacked a government site, grabbed 24 years of hospital data and kept it quiet appeared first on The Decoder."
-},
-"https://the-decoder.com/?p=41667": {
-"t": "Anthropics' Claude cracks a 25-year-old NSA cryptography mystery in under 30 minutes",
-"s": "Anthropic's AI model Claude has solved a 25-year-old cryptography puzzle. The mysterious seeds behind NIST's standard curves for digital signatures were provided by the NSA without explanation, raising long-standing suspicion about built-in backdoors. Claude figured out in under 30 minutes that the seeds came from \"lrand48,\" a simple C random number generator, making deliberate backdoors far less likely. The article Anthropics' Claude cracks a 25-year-old NSA cryptography mystery in under 30 minutes appeared first on The Decoder."
-},
-"https://techcrunch.com/?p=3178941": {
-"t": "Meta removes language that raised scraping and AI training concerns",
-"s": "A Meta spokesperson insisted that the updated terms did not reflect a change in the way Meta crawls the web."
-},
 "https://www.marktechpost.com/?p=82980": {
 "t": "Meet Kyutai REKI: The 2.4B VLA Model Bringing Efficient Memory to Robot Manipulation",
 "s": "Kyutai, with Inria and École des Ponts, has released REKI, a 2.4B vision-language-action model (VLA) for robot manipulation. The REKI vision-language-action model is pretrained only on public data. It also carries a cheap memory of its recent past. On three out-of-distribution benchmarks, only models about twice its size beat it. All weights are live on […] The post Meet Kyutai REKI: The 2.4B VLA Model Bringing Efficient Memory to Robot Manipulation appeared first on MarkTechPost."
@@ -4798,5 +4774,29 @@
 "https://garymarcus.substack.com/p/breaking-when-it-comes-to-generative": {
 "t": "Breaking: When it comes to generative AI, the bump from rehiring Jensen doesn’t appear to be holding",
 "s": "And Anthropic has dropped below its IPO price"
+},
+"https://the-decoder.com/?p=43403": {
+"t": "Terence Tao sees AI ushering in \"Big Math,\" but calls major tech firms' proofs \"toxic waste\"",
+"s": "Terence Tao outlines his vision of \"Big Math\" on the Hard Fork podcast. Instead of solo work, human-AI teams would systematically map thousands of problems. He also calls AI proofs from major tech companies \"toxic waste,\" saying the models solve problems but can't explain their results. Tao hopes for a new division of labor where AI delivers the first rough solution and humans put it in context. The article Terence Tao sees AI ushering in \"Big Math,\" but calls major tech firms' proofs \"toxic waste\" appeared first on The Decoder."
+},
+"https://techcrunch.com/?p=3192694": {
+"t": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+"s": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models."
+},
+"https://the-decoder.com/?p=43399": {
+"t": "UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence",
+"s": "The UK Parliament is turning up the pressure on Anthropic. Committee chair Liam Byrne is demanding the unredacted METR safety report on AI acceleration by December 4. METR criticized Anthropic for cutting \"most informative\" evidence before publication. The episode raises broader questions about the transparency of voluntary AI safety evaluations and again shows Europe's dependence on US AI labs. The article UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=43384": {
+"t": "Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs",
+"s": "Google Deepmind tests the reliability of 18 AI models with \"Humanity's First Exam.\" Top models solve nearly every task family at least once, but even leaders like OpenAI's GPT-6.2 Astra stumble when asked for 16 straight correct answers. Visual perception accounts for 73 percent of errors, and more compute time doesn't fix the problem. The article Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=43391": {
+"t": "Robotics startup Embo raises $110 million in seed funding to build world-model AI for robots",
+"s": "Embo raised $110 million in seed funding to build a universal robot brain with world models. Its AI learns how the physical world works from internet video and practices motor skills in simulation. Google Deepmind, Meta, and MIT researchers are behind the startup as the race for general-purpose robotics AI accelerates. The article Robotics startup Embo raises $110 million in seed funding to build world-model AI for robots appeared first on The Decoder."
+},
+"https://www.marktechpost.com/?p=84104": {
+"t": "Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token",
+"s": "Ant Group's Afu team open-sourced LingSante-3.1-flash, a 560B-parameter MoE medical AI model with 25B active parameters, a 1M-token context and an MIT license. It ranks first among open models on InclusionMed. The post Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token appeared first on MarkTechPost."
 }
 }
