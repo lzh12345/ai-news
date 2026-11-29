@@ -1,24 +1,4 @@
 {
-"https://www.marktechpost.com/?p=82986": {
-"t": "How to Make Zero-Training Tabular Predictions with NVIDIA Structured Data Models",
-"s": "In this tutorial, we implement Structured Data Models, NVIDIA’s new library that puts several pretrained foundation models for tables behind one PyTorch interface, and use it to make predictions without training. The library wraps TabICLv2 and KumoTabular for single tables and KumoRelational for whole relational databases, and each of them answers by in-context learning: we […] The post How to Make Zero-Training Tabular Predictions with NVIDIA Structured Data Models appeared first on MarkTechPost."
-},
-"https://www.marktechpost.com/?p=82983": {
-"t": "Meet Voxel51 3.0: A Unified Multimodal Data Platform for Physical AI",
-"s": "Voxel51 3.0 merges search, curation, annotation and evaluation of multimodal sensor data into one platform for physical AI teams. It adds Voxel51 Agent with 45+ MCP tools, dataset versioning, and a free self-service tier. The post Meet Voxel51 3.0: A Unified Multimodal Data Platform for Physical AI appeared first on MarkTechPost."
-},
-"https://the-decoder.com/?p=41707": {
-"t": "Anthropic has nearly stopped hiring junior staff because AI agents now work six times as many hours",
-"s": "Anthropic is hiring fewer and fewer junior staff in technical roles. The share of junior positions among new hires dropped from 27 to 9 percent since early 2025. By August 2026, AI agents across the company were already logging six times as many hours as humans. Researchers warn of a \"tragedy of the cognitive commons\": if junior positions disappear, experienced specialists will be in short supply down the road. That is, assuming such specialists are even needed anymore. The article Anthropic has nearly stopped hiring junior staff because AI agents now work six times as many hours appeared first on The Decoder."
-},
-"https://the-decoder.com/?p=41701": {
-"t": "Four Gemini 4 Argon agents beat Minecraft without any human help",
-"s": "Four AI agents running on Google's Gemini 4 Argon have beaten Minecraft for the first time without human help, slaying the Ender Dragon in a fully autonomous run. With no predefined roles or strategies, they coordinated on their own, wrote 2,783 programs, exchanged 229 chat messages, and died 605 times. The session cost $1,620. The article Four Gemini 4 Argon agents beat Minecraft without any human help appeared first on The Decoder."
-},
-"https://the-decoder.com/?p=41694": {
-"t": "Two German courts now hold Google liable for what its AI overviews say",
-"s": "Google tried to overturn a landmark Munich ruling on AI search liability by appealing, then quietly settled. The strategy isn't working. The Aachen Regional Court just applied the exact same reasoning in a new case where Google's AI falsely attributed criminal offenses to a doctor that actually involved someone else. A consistent legal view is forming across German courts, and it treats Google's AI answers as the company's own content. The article Two German courts now hold Google liable for what its AI overviews say appeared first on The Decoder."
-},
 "https://the-decoder.com/?p=41691": {
 "t": "Anthropic consults law firms to set fair negotiation norms before AI agents start cutting deals",
 "s": "Anthropic is consulting with law firms to develop negotiation norms for AI agents that would haggle over prices, resolve complaints, or improve contracts on behalf of users. The company is also hiring lawyers and humanities scholars as \"Conceptual Reasoning Fellows\" to improve Claude in areas where reliable training data is scarce. The article Anthropic consults law firms to set fair negotiation norms before AI agents start cutting deals appeared first on The Decoder."
@@ -4798,5 +4778,25 @@
 "https://techcrunch.com/?p=3192854": {
 "t": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
 "s": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own."
+},
+"https://the-decoder.com/?p=43428": {
+"t": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
+"s": "Several users accused Anthropic's Claude of intentionally sabotaging AI coding tasks. An independent study across 295 test sessions found no evidence of that, and Claude did more work when given AI context. Anthropic acknowledged that earlier hidden safeguards were a mistake and blamed the odd behavior on the model being overly cautious. The article Anthropic rejects claims that Claude sabotages coding work tied to AI development appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=43422": {
+"t": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
+"s": "Black Friday was the busiest day yet for AI shopping agents, according to Stripe data. Transaction volume rose 36 percent from the previous record, while spending nearly doubled week over week. One-third of shoppers used an AI agent for the first time. The article Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=43350": {
+"t": "AI's 22-minute archive find has historians wondering whether their math moment has arrived",
+"s": "GPT-6.2 Astra took 22 minutes to solve a historical puzzle that had stumped a Canadian historian for years. The AI model identified the artist behind an anonymous 1808 sketchbook and turned up a previously unknown travel diary along the way. Historians are now debating whether AI could reshape their field the way it has math. The article AI's 22-minute archive find has historians wondering whether their math moment has arrived appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=43414": {
+"t": "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data",
+"s": "Two amateur astronomers use OpenAI's AI tools to search old NASA space telescope data for new planets. An expert independently confirms two of their finds, but it's still unclear whether any planets are actually there. The article Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data appeared first on The Decoder."
+},
+"https://www.marktechpost.com/?p=84109": {
+"t": "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs",
+"s": "LlamaIndex released OCRia-nano-1, an 8.1M-parameter open-weights OCR model that runs inside LiteParse on CPU. It reads text, rebuilds tables and recovers layout, scoring 59.2 on ParseBench-2 at 426 ms per page. The post LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs appeared first on MarkTechPost."
 }
 }

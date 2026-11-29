@@ -5,8 +5,48 @@
 <link>https://lzh12345.github.io/ai-news/feed.xml</link>
 <description>外文 AI 资讯经 DeepSeek 自动翻译成中文的聚合源</description>
 <language>zh-CN</language>
-<lastBuildDate>Sun, 29 Nov 2026 00:58:23 +0000</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 12:49:09 +0000</lastBuildDate>
 <atom:link href="https://lzh12345.github.io/ai-news/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Anthropic rejects claims that Claude sabotages coding work tied to AI development</title>
+<link>https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/</link>
+<guid isPermaLink="false">https://the-decoder.com/?p=43428</guid>
+<pubDate>Sun, 29 Nov 2026 12:37:38 +0000</pubDate>
+<source>the-decoder.com</source>
+<description><![CDATA[【the-decoder.com】Several users accused Anthropic's Claude of intentionally sabotaging AI coding tasks. An independent study across 295 test sessions found no evidence of that, and Claude did more work when given AI context. Anthropic acknowledged that earlier hidden safeguards were a mistake and blamed the odd behavior on the model being overly cautious. The article Anthropic rejects claims that Claude sabotages coding work tied to AI development appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows</title>
+<link>https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/</link>
+<guid isPermaLink="false">https://the-decoder.com/?p=43422</guid>
+<pubDate>Sun, 29 Nov 2026 11:12:57 +0000</pubDate>
+<source>the-decoder.com</source>
+<description><![CDATA[【the-decoder.com】Black Friday was the busiest day yet for AI shopping agents, according to Stripe data. Transaction volume rose 36 percent from the previous record, while spending nearly doubled week over week. One-third of shoppers used an AI agent for the first time. The article Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>AI's 22-minute archive find has historians wondering whether their math moment has arrived</title>
+<link>https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/</link>
+<guid isPermaLink="false">https://the-decoder.com/?p=43350</guid>
+<pubDate>Sun, 29 Nov 2026 10:14:12 +0000</pubDate>
+<source>the-decoder.com</source>
+<description><![CDATA[【the-decoder.com】GPT-6.2 Astra took 22 minutes to solve a historical puzzle that had stumped a Canadian historian for years. The AI model identified the artist behind an anonymous 1808 sketchbook and turned up a previously unknown travel diary along the way. Historians are now debating whether AI could reshape their field the way it has math. The article AI's 22-minute archive find has historians wondering whether their math moment has arrived appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data</title>
+<link>https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/</link>
+<guid isPermaLink="false">https://the-decoder.com/?p=43414</guid>
+<pubDate>Sun, 29 Nov 2026 09:35:23 +0000</pubDate>
+<source>the-decoder.com</source>
+<description><![CDATA[【the-decoder.com】Two amateur astronomers use OpenAI's AI tools to search old NASA space telescope data for new planets. An expert independently confirms two of their finds, but it's still unclear whether any planets are actually there. The article Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs</title>
+<link>https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/</link>
+<guid isPermaLink="false">https://www.marktechpost.com/?p=84109</guid>
+<pubDate>Sun, 29 Nov 2026 05:22:39 +0000</pubDate>
+<source>marktechpost.com</source>
+<description><![CDATA[【marktechpost.com】LlamaIndex released OCRia-nano-1, an 8.1M-parameter open-weights OCR model that runs inside LiteParse on CPU. It reads text, rebuilds tables and recovers layout, scoring 59.2 on ParseBench-2 at 426 ms per page. The post LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs appeared first on MarkTechPost.<br/><br/><a href="https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/">阅读原文</a>]]></description>
+</item>
 <item>
 <title>Anthropic denies that Claude is ‘trained to sabotage work’</title>
 <link>https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/</link>
@@ -86,38 +126,6 @@
 <pubDate>Fri, 27 Nov 2026 19:38:37 +0000</pubDate>
 <source>the-decoder.com</source>
 <description><![CDATA[【the-decoder.com】OpenAI is suing Apple in a California court, accusing it of trade secret theft and of coercing shared suppliers. The countersuit follows Apple's own lawsuit from the summer. Just two years ago, the two companies teamed up to bring ChatGPT to the iPhone. Now OpenAI is building its own devices to compete directly with Apple. The article OpenAI countersues Apple over trade secret theft and alleged coercion of shared suppliers appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>Banned Nvidia Blackwell chips turn up in a Shanghai data center linked to Alice Huang, Bloomberg reports</title>
-<link>https://the-decoder.com/banned-nvidia-blackwell-chips-turn-up-in-a-shanghai-data-center-linked-to-alice-huang-bloomberg-reports/</link>
-<guid isPermaLink="false">https://the-decoder.com/?p=43375</guid>
-<pubDate>Fri, 27 Nov 2026 18:27:02 +0000</pubDate>
-<source>the-decoder.com</source>
-<description><![CDATA[【the-decoder.com】Two Chinese companies installed Nvidia's powerful Blackwell chips at a Shanghai data center linked to Alice Huang, according to a Bloomberg investigation. A serial number led Bloomberg to Taiwanese manufacturer Gigabyte. Exporting these chips to China without a US license is illegal. The article Banned Nvidia Blackwell chips turn up in a Shanghai data center linked to Alice Huang, Bloomberg reports appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/banned-nvidia-blackwell-chips-turn-up-in-a-shanghai-data-center-linked-to-alice-huang-bloomberg-reports/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>Three studies from Meta and AMI Labs back Yann LeCun's bet on JEPA world models over large language models</title>
-<link>https://the-decoder.com/three-studies-from-meta-and-ami-labs-back-yann-lecuns-bet-on-jepa-world-models-over-large-language-models/</link>
-<guid isPermaLink="false">https://the-decoder.com/?p=43363</guid>
-<pubDate>Fri, 27 Nov 2026 16:58:56 +0000</pubDate>
-<source>the-decoder.com</source>
-<description><![CDATA[【the-decoder.com】Yann LeCun is pushing forward with his alternative to language models through his startup AMI Labs. The JEPA architecture aims to give machines an internal world model that captures cause and effect. Three new studies show progress in robot planning, more efficient training, and error correction, though the pieces still need to grow together. The article Three studies from Meta and AMI Labs back Yann LeCun's bet on JEPA world models over large language models appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/three-studies-from-meta-and-ami-labs-back-yann-lecuns-bet-on-jepa-world-models-over-large-language-models/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>Hackers breached the US Air Force's flagship Cloud One platform, report says</title>
-<link>https://the-decoder.com/hackers-breached-the-us-air-forces-flagship-cloud-one-platform-report-says/</link>
-<guid isPermaLink="false">https://the-decoder.com/?p=43361</guid>
-<pubDate>Fri, 27 Nov 2026 16:06:43 +0000</pubDate>
-<source>the-decoder.com</source>
-<description><![CDATA[【the-decoder.com】Hackers breached the US Air Force's flagship cloud platform. The article Hackers breached the US Air Force's flagship Cloud One platform, report says appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/hackers-breached-the-us-air-forces-flagship-cloud-one-platform-report-says/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>OpenAI is building &quot;Athena&quot; data platform to cut down on AI agent guesswork</title>
-<link>https://the-decoder.com/openai-is-building-athena-data-platform-to-cut-down-on-ai-agent-guesswork/</link>
-<guid isPermaLink="false">https://the-decoder.com/?p=43364</guid>
-<pubDate>Fri, 27 Nov 2026 16:05:23 +0000</pubDate>
-<source>the-decoder.com</source>
-<description><![CDATA[【the-decoder.com】OpenAI's data agent in ChatGPT Work still isn't accurate enough. Under the codename "Athena," the company is building a semantic layer that gives agents standardized definitions for business metrics. The tool could also put OpenAI in direct competition with Snowflake and Databricks. The article OpenAI is building "Athena" data platform to cut down on AI agent guesswork appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/openai-is-building-athena-data-platform-to-cut-down-on-ai-agent-guesswork/">阅读原文</a>]]></description>
 </item>
 <item>
 <title>nexos.ai AI Adoption Platform puts 200+ models behind one AI Gateway, with budget limits and governance built in</title>
@@ -478,14 +486,6 @@
 <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
 <source>openai.com</source>
 <description><![CDATA[【openai.com】Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.<br/><br/><a href="https://openai.com/business/customer-stories/intentful-dots">阅读原文</a>]]></description>
-</item>
-<item>
-<title>How iFood scales coding agents across 15,000 repositories</title>
-<link>https://openai.com/business/customer-stories/ifood</link>
-<guid isPermaLink="false">https://openai.com/business/customer-stories/ifood</guid>
-<pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-<source>openai.com</source>
-<description><![CDATA[【openai.com】<br/><br/><a href="https://openai.com/business/customer-stories/ifood">阅读原文</a>]]></description>
 </item>
 </channel>
 </rss>
