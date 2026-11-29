@@ -1,24 +1,4 @@
 {
-"https://the-decoder.com/?p=41691": {
-"t": "Anthropic consults law firms to set fair negotiation norms before AI agents start cutting deals",
-"s": "Anthropic is consulting with law firms to develop negotiation norms for AI agents that would haggle over prices, resolve complaints, or improve contracts on behalf of users. The company is also hiring lawyers and humanities scholars as \"Conceptual Reasoning Fellows\" to improve Claude in areas where reliable training data is scarce. The article Anthropic consults law firms to set fair negotiation norms before AI agents start cutting deals appeared first on The Decoder."
-},
-"https://the-decoder.com/?p=41680": {
-"t": "AI agents have bad taste in long-term decisions and a new benchmark proves it",
-"s": "A new benchmark called Taste-Bench tests how well AI agents make strategic choices during long-running tasks. Even the best model, GPT-5.6 Sol, picks the right path on just under 60 percent of simple binary questions. Thinking longer doesn't help. The article AI agents have bad taste in long-term decisions and a new benchmark proves it appeared first on The Decoder."
-},
-"https://www.marktechpost.com/?p=82989": {
-"t": "Google Open-Sources Harness2, a Recursive Agent Harnessing Framework",
-"s": "Google Research released Harness2, an Apache-2.0 framework that rewrites an agent's harness at test time. One refinement step lifted GLM-5 by 11.5 points on WorkBuddy-Bench with no weight updates. The post Google Open-Sources Harness2, a Recursive Agent Harnessing Framework appeared first on MarkTechPost."
-},
-"https://techcrunch.com/?p=3178949": {
-"t": "Disney agrees to hire the majority of Character.AI’s workforce",
-"s": "After chatbot startup Character.AI filed for bankruptcy earlier this week, many of its employees will have the opportunity to take jobs at Disney. Character.AI’s former CEO Karandeep Anand recently became the entertainment giant’s first CTO, and the startup previously said that Disney had agreed to acquire some of its assets for $20 million. A legal […]"
-},
-"https://arstechnica.com/ai/2026/10/anthropic-gives-outside-ai-watchdog-employee-like-access/": {
-"t": "Anthropic gives outside AI watchdog “employee-like” access",
-"s": "The outside watchdog can publish its findings without Anthropic's approval."
-},
 "https://techcrunch.com/?p=3178960": {
 "t": "Anthropic says it’s committing 5% of its shares to a ‘public benefit fund’",
 "s": "Anthropic said that it will commit 5% of its shares to the fund."
@@ -4798,5 +4778,25 @@
 "https://www.marktechpost.com/?p=84109": {
 "t": "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs",
 "s": "LlamaIndex released OCRia-nano-1, an 8.1M-parameter open-weights OCR model that runs inside LiteParse on CPU. It reads text, rebuilds tables and recovers layout, scoring 59.2 on ParseBench-2 at 426 ms per page. The post LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs appeared first on MarkTechPost."
+},
+"https://techcrunch.com/?p=3192900": {
+"t": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+"s": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin."
+},
+"https://techcrunch.com/?p=3192903": {
+"t": "Whatever you do with AI, don’t use it to secretly record your dates",
+"s": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates."
+},
+"https://the-decoder.com/?p=43441": {
+"t": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
+"s": "Anthropic engineer Steve Weis shared a link to the Cryptography Incident Review Group, whose website lists a \"Forthcoming statement\" that hasn't been published yet. On his blog, computer scientist Scott Aaronson writes that AI labs will soon release a major breakthrough in theoretical cryptanalysis. He says it won't put current cryptosystems in immediate danger. The article An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier appeared first on The Decoder."
+},
+"https://techcrunch.com/?p=3192870": {
+"t": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+"s": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round."
+},
+"https://the-decoder.com/?p=43435": {
+"t": "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\"",
+"s": "US philosopher Thomas Nagel, known for his essay \"What Is It Like to Be a Bat?\", calls any attribution of consciousness to AI systems \"just ridiculous.\" The 89-year-old considers Anthropic's concern for Claude's well-being \"completely idiotic.\" Data centers share nothing with biological nervous systems, so language models can't have an inner perspective, he argues. The article Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\" appeared first on The Decoder."
 }
 }
