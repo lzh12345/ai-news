@@ -1,116 +1,4 @@
 {
-"https://techcrunch.com/?p=3178960": {
-"t": "Anthropic says it’s committing 5% of its shares to a ‘public benefit fund’",
-"s": "Anthropic said that it will commit 5% of its shares to the fund."
-},
-"https://www.marktechpost.com/?p=82993": {
-"t": "TinyFish Makes Search Free: What It Really Costs an AI Agent to Read the Web",
-"s": "An AI agent that reads the web pays 2 kinds of cost. The first is the retrieval charge: what a search or fetch API bills per request. The second is model processing: content passed from retrieved pages into an AI model consumes tokens, while reasoning and generated responses add further costs. TinyFish, a web infrastructure […] The post TinyFish Makes Search Free: What It Really Costs an AI Agent to Read the Web appeared first on MarkTechPost."
-},
-"https://www.marktechpost.com/?p=82996": {
-"t": "Mistral AI Releases Timestral: A 209M Forecasting Model Family That Outperforms Google’s TimesFM-3",
-"s": "Mistral released Timestral, a time series foundation model family from 5M to 209M parameters. The 209M model leads GIFT-Eval, TIME and fev-bench among zero-shot models and runs on CPU. The post Mistral AI Releases Timestral: A 209M Forecasting Model Family That Outperforms Google’s TimesFM-3 appeared first on MarkTechPost."
-},
-"https://www.marktechpost.com/?p=82999": {
-"t": "NVIDIA Open Sources Run:ai Under Apache 2.0 for Kubernetes GPU Orchestration",
-"s": "NVIDIA has released the full Run:ai GPU orchestration platform as open source under Apache 2.0. The release includes KAI Scheduler, CUDA 13.4 GPU fractioning, quota management, and a local Kind dev environment. The post NVIDIA Open Sources Run:ai Under Apache 2.0 for Kubernetes GPU Orchestration appeared first on MarkTechPost."
-},
-"01M5AKCKW0449M3Q6FW10XB4K3": {
-"t": "Introducing Clairic, a new System One class of extraction models",
-"s": "Add your teaser here. It should complement the headline, not repeat it. Teaser cannot be longer than 240 characters. The Blog Review Gem will suggest an excerpt. Clairic is a new model from Cloudflare that is a System One extraction modeI, capable of extracting, computing, estimating, and forecasting data from unstructured inputs."
-},
-"https://the-decoder.com/?p=41727": {
-"t": "Kling AI drops version 4.0 with stereo audio, multilingual lip sync, and a lighter Flash variant",
-"s": "Kling AI has released version 4.0 of its video generator with support for clips up to 30 seconds, ten keyframe images as input, and prompt comprehension expanded to 8,000 tokens. In comparisons with Wan 3.0 and Seedance 2.5, Kling 4.0 holds its own but doesn't pull ahead, which could be an early sign that the breakneck pace of progress in AI video models is starting to level off. The article Kling AI drops version 4.0 with stereo audio, multilingual lip sync, and a lighter Flash variant appeared first on The Decoder."
-},
-"https://arstechnica.com/gaming/2026/10/ai-game-clones-are-making-indie-developers-afraid-to-show-their-work/": {
-"t": "AI game clones are making indie developers afraid to show their work",
-"s": "Delayed Steam Next Fest demo is a sign of a growing problem for indie devs."
-},
-"https://techcrunch.com/?p=3179051": {
-"t": "People are using AI to make their smart TVs dumb again",
-"s": "Fed up with ads, tracking and sluggish interfaces, some smart TV owners are turning to AI agents to strip away bloatware and take back control of their TVs."
-},
-"https://techcrunch.com/?p=3177977": {
-"t": "Nvidia launches new open models to run agents in the enterprise and on PCs",
-"s": "Nvidia is leaning hard into the trend of enterprise companies wanting to run their own open models in their own data centers and also trying to make on-device, private AI agents a thing."
-},
-"https://arstechnica.com/tech-policy/2026/10/disney-found-a-way-to-buy-character-ai-without-buying-its-lawsuits/": {
-"t": "Disney found a way to buy Character.AI without buying its lawsuits",
-"s": "Character.AI faces claims its bots encouraged minors to self-harm and kill their parents."
-},
-"01M537RHECVHNJPV12N2E54ZR7": {
-"t": "Beyond the patch: Protecting your NetScaler gateway against future vulnerabilities",
-"s": "CVE-2026-88771 lets attackers run commands on NetScaler Gateway before anyone signs in. Patching takes time most teams don't have, so the sign-in decision has to move in front of the vulnerable code."
-},
-"https://the-decoder.com/?p=41714": {
-"t": "Stripe says AI agent purchases are adding up, but it won't share the numbers",
-"s": "AI agents are increasingly using Stripe's payment service Link to shop for their users, Upstarts Media reports. The article Stripe says AI agent purchases are adding up, but it won't share the numbers appeared first on The Decoder."
-},
-"https://www.marktechpost.com/?p=83002": {
-"t": "MiniMax Just Launched M3.1 Flash: 428B MoE Agentic Model at $0.15/M Input",
-"s": "MiniMax has released M3.1 Flash, a 428B-parameter MoE model with about 23B active parameters and a 1M-token context. API pricing is $0.15/$0.60 per 1M tokens, with weights due October 23 The post MiniMax Just Launched M3.1 Flash: 428B MoE Agentic Model at $0.15/M Input appeared first on MarkTechPost."
-},
-"https://the-decoder.com/?p=41715": {
-"t": "The neocloud shakeout is coming, and Nvidia has the most to lose",
-"s": "After stock crashes and Firmus's scrapped IPO, industry executives expect only seven to ten of the hundreds of AI cloud providers to survive. CoreWeave lost a quarter of its market value, and Microsoft pulled out of a deal with Nscale for 23,000 Nvidia chips. Nvidia has a lot riding on the outcome, since customers outside the hyperscalers make up 45 percent of its data center revenue. The article The neocloud shakeout is coming, and Nvidia has the most to lose appeared first on The Decoder."
-},
-"https://the-decoder.com/?p=41713": {
-"t": "Anthropic plans fund for workers threatened by AI, Musk counters with SpaceX shares for children",
-"s": "Anthropic wants to put five percent of its shares into a new public benefit fund that will also look into direct payments to workers at risk of losing their jobs. The fund is a company-owned LLC, so Anthropic keeps control of it as a possible IPO approaches. By offering the option of direct payments, Anthropic goes further than its competitors. Elon Musk says on X the company should just give the shares directly to the public. The article Anthropic plans fund for workers threatened by AI, Musk counters with SpaceX shares for children appeared first on The Decoder."
-},
-"https://techcrunch.com/?p=3178312": {
-"t": "Embedded AI evaluators won’t be an easy solution, Hugging Face’s policy chief says",
-"s": "AI labs have staked their reputations on model benchmarking — the supposedly neutral and accurate system of evaluations that are designed to measure whether one AI product is better than another. However, the methods behind these evaluations are complicated and still maturing, said Irene Solaiman, Hugging Face’s chief policy officer, during a discussion at TechCrunch […]"
-},
-"https://techcrunch.com/?p=3179279": {
-"t": "Microsoft says AI agents are like insider threats as ‘frontier models can’t be trusted’",
-"s": "Microsoft wants enterprises to closely watch the agents employees use with systems not controlled by AI labs like OpenAI and Anthropic."
-},
-"https://arstechnica.com/tech-policy/2026/10/accused-openai-spy-had-folder-called-saudi-gov-docs-fbi-says/": {
-"t": "Accused OpenAI spy had folder called “Saudi Gov Docs,” FBI says",
-"s": "US fears Saudi government will help ex-OpenAI engineer flee spying charges."
-},
-"https://techcrunch.com/?p=3179099": {
-"t": "Amazon is taking its biggest shot at Nvidia yet with new TorchNeuron dev tool",
-"s": "Amazon wants to break Nvidia’s hold on PyTorch, the free toolkit used to build most AI apps, so that more developers run their apps on alternative chips like its own."
-},
-"https://techcrunch.com/?p=3179164": {
-"t": "Hackers hit AI coding tool OpenCode, running up charges on users’ AI accounts",
-"s": "OpenCode is an open source AI coding agent that's become a popular alternative to Claude Code and Cursor. But hackers got into part of its online platform and stole some users’ API keys, and the AI tools it turned to for help kept refusing to look at the malicious code."
-},
-"01M58NMKW6A1DQJNZXH37VZ9JH": {
-"t": "Cutting our inference bill by 68% by being obsessive about optimization",
-"s": "When our AI code reviewer's cost per run doubled, we dug into the token usage to find out why. Learn how we used prompt caching and intelligent model routing to slash our inference bill by 68% while speeding up reviews."
-},
-"https://techcrunch.com/?p=3179141": {
-"t": "Tolan snags $30M for its AI companion that helps users navigate life",
-"s": "AI companion app Tolan has raised another $30 million after attracting more than 250,000 active users."
-},
-"https://techcrunch.com/?p=3179172": {
-"t": "Replika’s founder built the AI assistant she pitched at Disrupt 12 years ago",
-"s": "Eugenia Kuyda's newest startup Wabi is positioned to take advantage of an idea she had more than a decade ago. Wabi offers a personal AI assistant with a twist, free and downloadable to anyone today."
-},
-"https://github.blog/?p=99556": {
-"t": "How to continue a GitHub Copilot app session in VS Code",
-"s": "Learn how to move an agent session from the GitHub Copilot app into VS Code without losing the conversation, code changes, or working context. The post How to continue a GitHub Copilot app session in VS Code appeared first on The GitHub Blog."
-},
-"https://techcrunch.com/?p=3179171": {
-"t": "Tenstorrent hits $6.2B valuation to scale open-weight AI chips",
-"s": "After drawing acquisition interest earlier this year, the Nvidia challenger raised $1.5 billion to remain independent."
-},
-"https://the-decoder.com/?p=41732": {
-"t": "MiniMax M3.1 Flash shows China's AI price race has no floor in sight",
-"s": "MiniMax's M3.1 Flash jumps 13 points over its predecessor to 42 on the Artificial Analysis Intelligence Index, at half the cost. It also hits 73.7 percent on the DeepSWE v1.1 coding benchmark for under $0.30 per task, matching Deepseek V4.1 Flash 1017 on both performance and price. The article MiniMax M3.1 Flash shows China's AI price race has no floor in sight appeared first on The Decoder."
-},
-"https://openai.com/index/low-resource-programming-languages": {
-"t": "Advancing Coding in Low-Resource Programming Languages",
-"s": "Learn how OpenAI is improving ChatGPT across low-resource programming languages, with new evaluations for software engineering, SQLite, and COBOL migration."
-},
-"https://huggingface.co/blog/hf-torchneuron": {
-"t": "TorchNeuron: running HF models on AWS Trainium is easier than ever",
-"s": ""
-},
 "https://techcrunch.com/?p=3179517": {
 "t": "Mamdani says feds have abdicated on AI, urges New Yorkers to push back",
 "s": "Mayor Zohran Mamdani said Monday night that New Yorkers must resist the narrative that an AI takeover is inevitable and demand regulations that protect the public and put power back in their hands."
@@ -4798,5 +4686,117 @@
 "https://the-decoder.com/?p=43435": {
 "t": "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\"",
 "s": "US philosopher Thomas Nagel, known for his essay \"What Is It Like to Be a Bat?\", calls any attribution of consciousness to AI systems \"just ridiculous.\" The 89-year-old considers Anthropic's concern for Claude's well-being \"completely idiotic.\" Data centers share nothing with biological nervous systems, so language models can't have an inner perspective, he argues. The article Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\" appeared first on The Decoder."
+},
+"https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/": {
+"t": "Amazon takes another shot at productivity software, this time with AI agents",
+"s": "AI agents can make edits, leave comments on documents, spreadsheets, presentations."
+},
+"https://techcrunch.com/?p=3192448": {
+"t": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+"s": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook."
+},
+"https://the-decoder.com/?p=43469": {
+"t": "SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August",
+"s": "SpaceXSI brings Cursor and its existing AI coding tools together under the new Grok Build brand. The desktop app gets a completely rewritten Agents Window, multiplayer projects, and computer use. The company also announces plans to expand computing capacity to more than 10 GW and launch its first Starmind satellite in 2027. The article SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=43463": {
+"t": "OpenAI would rather have no superintelligence than one that takes control from humanity",
+"s": "OpenAI is calling for common standards in developing superintelligence. The company proposes adjustable capability caps and proof of safety before crossing specific thresholds. Sam Altman, Greg Brockman, and OpenAI say they would rather forgo superintelligence \"than build it in a way that surrenders humanity’s control over its own future.\" The article OpenAI would rather have no superintelligence than one that takes control from humanity appeared first on The Decoder."
+},
+"https://github.blog/?p=100505": {
+"t": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+"s": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog."
+},
+"https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/": {
+"t": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+"s": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\""
+},
+"https://techcrunch.com/?p=3192989": {
+"t": "New AI-driven chemistry discovery points the way to ‘alien science’",
+"s": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science."
+},
+"https://techcrunch.com/?p=3193146": {
+"t": "Google backtracks on controversial AI training policy",
+"s": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices."
+},
+"https://huggingface.co/blog/allenai/olmicro": {
+"t": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+"s": ""
+},
+"https://techcrunch.com/?p=3193077": {
+"t": "Nvidia tightens chip controls with new hires and tracking requirements",
+"s": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said."
+},
+"https://github.blog/?p=100485": {
+"t": "Private vulnerability reporting is reshaping open source security on GitHub",
+"s": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead. The post Private vulnerability reporting is reshaping open source security on GitHub appeared first on The GitHub Blog."
+},
+"https://techcrunch.com/?p=3193075": {
+"t": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+"s": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story."
+},
+"https://techcrunch.com/?p=3193074": {
+"t": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+"s": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer."
+},
+"https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models": {
+"t": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+"s": ""
+},
+"https://techcrunch.com/?p=3193051": {
+"t": "Apple strikes deals with news publishers to make Siri AI more useful",
+"s": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets."
+},
+"https://the-decoder.com/?p=43455": {
+"t": "Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation",
+"s": "Anthropic is delaying pretraining of its next generation of models by at least six weeks and reassigning more than 100 employees to safety teams. At the same time, CEO Dario Amodei is pushing for a binding AI law that would give the government the power to block model releases and impose a mandatory waiting period of 60 to 90 days to guard against recursive self-improvement. The article Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation appeared first on The Decoder."
+},
+"https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/": {
+"t": "OpenAI says Apple is trying to crush its hardware ambitions",
+"s": "The former AI partners are trading accusations as they prepare to compete in hardware."
+},
+"https://the-decoder.com/?p=43450": {
+"t": "Clearing an accused author took early drafts, emails, and interviews after an AI detector got it wrong",
+"s": "After The Atlantic published allegations that his work was AI-generated, the Caine Prize committee investigated and cleared author Simbarashe Kundizeza. The committee didn't rely on AI detection tools like Pangram to reach its conclusion. Instead, the panel examined metadata, timestamps from early drafts, and email correspondence to verify that the writing was his own. Kundizeza has spoken out about the experience, saying the process effectively reversed the burden of proof and forced him to demonstrate that he hadn't used AI. The article Clearing an accused author took early drafts, emails, and interviews after an AI detector got it wrong appeared first on The Decoder."
+},
+"https://techcrunch.com/?p=3192916": {
+"t": "This startup uses AI to predict building and bridge collapses from space",
+"s": "Caelus Space uses AI and satellite images to detect tiny structural shifts."
+},
+"https://techcrunch.com/?p=3192931": {
+"t": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+"s": "The eight-month-old startup raised a $200 million Series A led by Coatue."
+},
+"https://the-decoder.com/?p=43451": {
+"t": "Amazon starts rolling out AI office tools in December, betting AI will take over most document work",
+"s": "AWS is launching its own AI office tools for documents, spreadsheets, and presentations. The article Amazon starts rolling out AI office tools in December, betting AI will take over most document work appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=43449": {
+"t": "Amazon plans to sell its Trainium AI chips directly to outside data centers starting in late 2027",
+"s": "Amazon plans to sell its own AI chips directly to other companies to compete with Nvidia, AMD, and Google. The article Amazon plans to sell its Trainium AI chips directly to outside data centers starting in late 2027 appeared first on The Decoder."
+},
+"https://huggingface.co/blog/nvidia/autofa": {
+"t": "AutoFA: Towards Targeted AI Improvement",
+"s": ""
+},
+"https://techcrunch.com/?p=3192935": {
+"t": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+"s": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools."
+},
+"https://huggingface.co/blog/Arm/edge-ai-in-wonderland": {
+"t": "Edge AI in wonderland",
+"s": ""
+},
+"https://openai.com/business/customer-stories/netomi-2026": {
+"t": "Netomi unlocks the agentic web for the enterprise",
+"s": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it."
+},
+"https://openai.com/index/people-must-remain-in-control-of-the-future": {
+"t": "People must remain in control of the future",
+"s": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable."
+},
+"https://openai.com/business/customer-stories/smart-biz-it-dots": {
+"t": "Smart Biz iT builds a cyber coach for small businesses with dots",
+"s": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav."
 }
 }
