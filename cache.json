@@ -1,52 +1,4 @@
 {
-"https://techcrunch.com/?p=3179517": {
-"t": "Mamdani says feds have abdicated on AI, urges New Yorkers to push back",
-"s": "Mayor Zohran Mamdani said Monday night that New Yorkers must resist the narrative that an AI takeover is inevitable and demand regulations that protect the public and put power back in their hands."
-},
-"https://www.marktechpost.com/?p=83006": {
-"t": "Meet Drex Max: Nace AI’s Multimodal Decision Model for Computer-Use Agents with a Score 67.59",
-"s": "Nace AI released Drex Max, a multimodal decision model that reads text and screenshots and returns calibrated probabilities. Nace reports 67.59 on Decision Index 0.3.2 at $0.06 per 1M input tokens. The post Meet Drex Max: Nace AI’s Multimodal Decision Model for Computer-Use Agents with a Score 67.59 appeared first on MarkTechPost."
-},
-"https://techcrunch.com/?p=3179487": {
-"t": "Nscale and Anthropic are reportedly in talks for yet another $45B compute deal",
-"s": "If the deal goes through, it would be the latest in a long string of giant compute deals Anthropic has struck over the past year."
-},
-"https://www.marktechpost.com/?p=83009": {
-"t": "Inception Releases Mercury 3 Diffusion LLM at 1,068 Tokens per Second",
-"s": "Inception released Mercury 3, a diffusion LLM it says runs at 1,068 tokens per second with a 1M-token context. On Inception’s own table it leads GPT-6 Luna and Claude Haiku 5.5 on 8 of 12 benchmarks. The post Inception Releases Mercury 3 Diffusion LLM at 1,068 Tokens per Second appeared first on MarkTechPost."
-},
-"https://github.blog/?p=99538": {
-"t": "How 3 Java Champions are using GitHub Copilot for increased productivity",
-"s": "Three Java Champions share how they use GitHub Copilot to solve problems, accelerate development, and keep humans responsible for the results. The post How 3 Java Champions are using GitHub Copilot for increased productivity appeared first on The GitHub Blog."
-},
-"https://www.marktechpost.com/?p=83022": {
-"t": "Google Open-Sources TorchTPU, a Native PyTorch Backend for Cloud TPUs",
-"s": "Google and Meta open-sourced TorchTPU, a native PyTorch backend for Cloud TPUs. It runs eager by default, compiles through torch.compile and XLA, and replaces PyTorch/XLA for new workloads. The post Google Open-Sources TorchTPU, a Native PyTorch Backend for Cloud TPUs appeared first on MarkTechPost."
-},
-"https://huggingface.co/blog/ibm-research/altk-evolve-bc": {
-"t": "ALTK-Evolve: How learned memory tops the τ²-bench leaderboard on customer service tasks without a frontier model",
-"s": ""
-},
-"https://www.marktechpost.com/?p=83018": {
-"t": "DeepSeek Open-Sources DeepInfer, the Inference Framework Behind DeepSeek-V4.1-Flash",
-"s": "DeepSeek has open-sourced DeepInfer, the Apache 2.0 inference framework that serves DeepSeek-V4.1-Flash in production. It targets NVIDIA SM100 GPUs and Huawei Ascend 950 NPUs, and ships offline inference only. The post DeepSeek Open-Sources DeepInfer, the Inference Framework Behind DeepSeek-V4.1-Flash appeared first on MarkTechPost."
-},
-"https://techcrunch.com/?p=3179569": {
-"t": "Figma co-founder Dylan Field thinks MCP is not a perfect protocol",
-"s": "Figma said it plans to support as many standards as possible without exposing all of its data"
-},
-"https://techcrunch.com/?p=3179571": {
-"t": "US orders federal agencies to remove China’s DeepSeek AI from their systems",
-"s": "The US has ordered federal civilian agencies to remove DeepSeek products and third-party services built using its technology, citing national security concerns."
-},
-"https://techcrunch.com/?p=3179067": {
-"t": "Eka is worth $1.45B thanks to a physical AI model that has experts raving",
-"s": "Eka Robotics may be the first robotic arm that is actually good at picking a wide range of objects up, and it is so smooth and human-like, it is wowing the industry."
-},
-"01M5C833HV3W30PBZZYVMCVRR6": {
-"t": "Introducing tsrs: a Port of TypeScript to Rust",
-"s": "Cloudflare is collaborating on tsrs, a Rust port of TypeScript that is up to 8x faster and uses 70% less memory."
-},
 "https://arstechnica.com/security/2026/10/meta-muse-exposes-users-personal-and-business-secrets-when-they-share-conversations/": {
 "t": "Meta Muse exposes users' personal and business secrets when they share conversations",
 "s": "Meta is suspending the sharing feature while it investigates its privacy."
@@ -4798,5 +4750,53 @@
 "https://openai.com/business/customer-stories/smart-biz-it-dots": {
 "t": "Smart Biz iT builds a cyber coach for small businesses with dots",
 "s": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav."
+},
+"https://the-decoder.com/?p=43476": {
+"t": "Nvidia unveils Kyber Galaxy to put 72 Rubin GPUs on solar-powered SpaceX satellites while lenders balk at orbital collateral",
+"s": "Nvidia has unveiled Kyber Galaxy, a space-ready AI system built on its Vera Rubin architecture that is slated to launch into orbit with SpaceX next year. The chipmaker says the hardware matches the compute density of an Earth-based rack while taking up a third of the space. But lenders are pushing back against sending AI chips used as loan collateral into orbit. The article Nvidia unveils Kyber Galaxy to put 72 Rubin GPUs on solar-powered SpaceX satellites while lenders balk at orbital collateral appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=43478": {
+"t": "Codex gains browser and desktop control, letting it build and test web apps autonomously",
+"s": "OpenAI's coding agent Codex can now control a browser and desktop inside Codex Cloud. The article Codex gains browser and desktop control, letting it build and test web apps autonomously appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=43473": {
+"t": "OpenAI warns an AI encryption breakthrough could melt the internet as Anthropic's models find a theoretical weakness",
+"s": "Unreleased Claude models from Anthropic have attacked a 14-year-old math problem underlying lattice cryptography, the technique expected to protect against future quantum computers. The attack isn't practical today, but OpenAI research chief Mark Chen told staff to stop using AI on cryptography problems in November, warning that a breakthrough could \"melt the internet.\" The article OpenAI warns an AI encryption breakthrough could melt the internet as Anthropic's models find a theoretical weakness appeared first on The Decoder."
+},
+"https://techcrunch.com/?p=3193407": {
+"t": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+"s": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027."
+},
+"https://techcrunch.com/?p=3193649": {
+"t": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+"s": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals."
+},
+"https://www.marktechpost.com/?p=84115": {
+"t": "DoorDash AI Team Cuts LLM Search Costs 98% With an MCP Search Gateway",
+"s": "DoorDash Decoupled Search Grounding moves web search out of the model API and behind a shared MCP gateway. In production, it matched native search accuracy while cutting search cost from $7.90 to $0.110 per 1,000 queries. The post DoorDash AI Team Cuts LLM Search Costs 98% With an MCP Search Gateway appeared first on MarkTechPost."
+},
+"https://www.marktechpost.com/?p=84112": {
+"t": "Meet Claude-BugHunter: An Open-Source Bug Bounty Skill Bundle for Claude Code",
+"s": "Claude-BugHunter is an open-source skill bundle that gives Claude Code 85 bug bounty and external red-team skills, 16 slash commands, a scope-enforcing engine and a 7-Question validation gate built from disclosed HackerOne reports. The post Meet Claude-BugHunter: An Open-Source Bug Bounty Skill Bundle for Claude Code appeared first on MarkTechPost."
+},
+"01M8QHTG2X8919VMG9FHJMCABJ": {
+"t": "Post-quantum cryptography is still safe",
+"s": "Anthropic published new math on the lattice problems behind post-quantum cryptography. The attacks need quantum computers that don't exist, and runtimes longer than the life of the galaxy. Your encrypted data and Internet connections are still safe. Here's what the research shows."
+},
+"https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/": {
+"t": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+"s": "Platform review process can't keep up with \"the recent substantial increase in games.\""
+},
+"https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026": {
+"t": "State of Open Source on Hugging Face: Fall 2026",
+"s": ""
+},
+"https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/": {
+"t": "China’s new export rules may block US access to robotics hardware",
+"s": "US companies like Tesla still depend heavily on China’s robotics supply chain."
+},
+"https://techcrunch.com/?p=3193488": {
+"t": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+"s": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement."
 }
 }

@@ -5,8 +5,104 @@
 <link>https://lzh12345.github.io/ai-news/feed.xml</link>
 <description>外文 AI 资讯经 DeepSeek 自动翻译成中文的聚合源</description>
 <language>zh-CN</language>
-<lastBuildDate>Mon, 30 Nov 2026 20:40:26 +0000</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 13:18:58 +0000</lastBuildDate>
 <atom:link href="https://lzh12345.github.io/ai-news/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Nvidia unveils Kyber Galaxy to put 72 Rubin GPUs on solar-powered SpaceX satellites while lenders balk at orbital collateral</title>
+<link>https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral/</link>
+<guid isPermaLink="false">https://the-decoder.com/?p=43476</guid>
+<pubDate>Tue, 01 Dec 2026 12:31:34 +0000</pubDate>
+<source>the-decoder.com</source>
+<description><![CDATA[【the-decoder.com】Nvidia has unveiled Kyber Galaxy, a space-ready AI system built on its Vera Rubin architecture that is slated to launch into orbit with SpaceX next year. The chipmaker says the hardware matches the compute density of an Earth-based rack while taking up a third of the space. But lenders are pushing back against sending AI chips used as loan collateral into orbit. The article Nvidia unveils Kyber Galaxy to put 72 Rubin GPUs on solar-powered SpaceX satellites while lenders balk at orbital collateral appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>Codex gains browser and desktop control, letting it build and test web apps autonomously</title>
+<link>https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/</link>
+<guid isPermaLink="false">https://the-decoder.com/?p=43478</guid>
+<pubDate>Tue, 01 Dec 2026 12:28:12 +0000</pubDate>
+<source>the-decoder.com</source>
+<description><![CDATA[【the-decoder.com】OpenAI's coding agent Codex can now control a browser and desktop inside Codex Cloud. The article Codex gains browser and desktop control, letting it build and test web apps autonomously appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>OpenAI warns an AI encryption breakthrough could melt the internet as Anthropic's models find a theoretical weakness</title>
+<link>https://the-decoder.com/openai-warns-an-ai-encryption-breakthrough-could-melt-the-internet-as-anthropics-models-find-a-theoretical-weakness/</link>
+<guid isPermaLink="false">https://the-decoder.com/?p=43473</guid>
+<pubDate>Tue, 01 Dec 2026 10:37:11 +0000</pubDate>
+<source>the-decoder.com</source>
+<description><![CDATA[【the-decoder.com】Unreleased Claude models from Anthropic have attacked a 14-year-old math problem underlying lattice cryptography, the technique expected to protect against future quantum computers. The attack isn't practical today, but OpenAI research chief Mark Chen told staff to stop using AI on cryptography problems in November, warning that a breakthrough could "melt the internet." The article OpenAI warns an AI encryption breakthrough could melt the internet as Anthropic's models find a theoretical weakness appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/openai-warns-an-ai-encryption-breakthrough-could-melt-the-internet-as-anthropics-models-find-a-theoretical-weakness/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>India leads Soket’s $27M round after VCs balked at its AI model ambitions</title>
+<link>https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/</link>
+<guid isPermaLink="false">https://techcrunch.com/?p=3193407</guid>
+<pubDate>Tue, 01 Dec 2026 08:30:00 +0000</pubDate>
+<source>techcrunch.com</source>
+<description><![CDATA[【techcrunch.com】Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.<br/><br/><a href="https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst</title>
+<link>https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/</link>
+<guid isPermaLink="false">https://techcrunch.com/?p=3193649</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+<source>techcrunch.com</source>
+<description><![CDATA[【techcrunch.com】Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.<br/><br/><a href="https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>DoorDash AI Team Cuts LLM Search Costs 98% With an MCP Search Gateway</title>
+<link>https://www.marktechpost.com/2026/11/30/doordash-decoupled-search-grounding-mcp-gateway/</link>
+<guid isPermaLink="false">https://www.marktechpost.com/?p=84115</guid>
+<pubDate>Tue, 01 Dec 2026 07:23:55 +0000</pubDate>
+<source>marktechpost.com</source>
+<description><![CDATA[【marktechpost.com】DoorDash Decoupled Search Grounding moves web search out of the model API and behind a shared MCP gateway. In production, it matched native search accuracy while cutting search cost from $7.90 to $0.110 per 1,000 queries. The post DoorDash AI Team Cuts LLM Search Costs 98% With an MCP Search Gateway appeared first on MarkTechPost.<br/><br/><a href="https://www.marktechpost.com/2026/11/30/doordash-decoupled-search-grounding-mcp-gateway/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>Meet Claude-BugHunter: An Open-Source Bug Bounty Skill Bundle for Claude Code</title>
+<link>https://www.marktechpost.com/2026/11/30/elementalsoul-claude-bughunter-bug-bounty-skills-claude-code/</link>
+<guid isPermaLink="false">https://www.marktechpost.com/?p=84112</guid>
+<pubDate>Tue, 01 Dec 2026 06:15:49 +0000</pubDate>
+<source>marktechpost.com</source>
+<description><![CDATA[【marktechpost.com】Claude-BugHunter is an open-source skill bundle that gives Claude Code 85 bug bounty and external red-team skills, 16 slash commands, a scope-enforcing engine and a 7-Question validation gate built from disclosed HackerOne reports. The post Meet Claude-BugHunter: An Open-Source Bug Bounty Skill Bundle for Claude Code appeared first on MarkTechPost.<br/><br/><a href="https://www.marktechpost.com/2026/11/30/elementalsoul-claude-bughunter-bug-bounty-skills-claude-code/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>Post-quantum cryptography is still safe</title>
+<link>https://blog.cloudflare.com/pq-is-still-safe/</link>
+<guid isPermaLink="false">01M8QHTG2X8919VMG9FHJMCABJ</guid>
+<pubDate>Tue, 01 Dec 2026 01:04:14 +0000</pubDate>
+<source>blog.cloudflare.com</source>
+<description><![CDATA[【blog.cloudflare.com】Anthropic published new math on the lattice problems behind post-quantum cryptography. The attacks need quantum computers that don't exist, and runtimes longer than the life of the galaxy. Your encrypted data and Internet connections are still safe. Here's what the research shows.<br/><br/><a href="https://blog.cloudflare.com/pq-is-still-safe/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>February's Steam Next Fest is canceled as Valve is swamped by AI slop</title>
+<link>https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/</link>
+<guid isPermaLink="false">https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/</guid>
+<pubDate>Mon, 30 Nov 2026 22:19:21 +0000</pubDate>
+<source>arstechnica.com</source>
+<description><![CDATA[【arstechnica.com】Platform review process can't keep up with "the recent substantial increase in games."<br/><br/><a href="https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>State of Open Source on Hugging Face: Fall 2026</title>
+<link>https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026</link>
+<guid isPermaLink="false">https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026</guid>
+<pubDate>Mon, 30 Nov 2026 22:15:02 +0000</pubDate>
+<source>huggingface.co</source>
+<description><![CDATA[【huggingface.co】<br/><br/><a href="https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026">阅读原文</a>]]></description>
+</item>
+<item>
+<title>China’s new export rules may block US access to robotics hardware</title>
+<link>https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/</link>
+<guid isPermaLink="false">https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/</guid>
+<pubDate>Mon, 30 Nov 2026 22:07:30 +0000</pubDate>
+<source>arstechnica.com</source>
+<description><![CDATA[【arstechnica.com】US companies like Tesla still depend heavily on China’s robotics supply chain.<br/><br/><a href="https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>OpenAI echoes Anthropic’s call to pace AI, minus the details</title>
+<link>https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/</link>
+<guid isPermaLink="false">https://techcrunch.com/?p=3193488</guid>
+<pubDate>Mon, 30 Nov 2026 21:17:40 +0000</pubDate>
+<source>techcrunch.com</source>
+<description><![CDATA[【techcrunch.com】A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.<br/><br/><a href="https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/">阅读原文</a>]]></description>
+</item>
 <item>
 <title>Amazon takes another shot at productivity software, this time with AI agents</title>
 <link>https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/</link>
@@ -264,30 +360,6 @@
 <description><![CDATA[【techcrunch.com】Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.<br/><br/><a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/">阅读原文</a>]]></description>
 </item>
 <item>
-<title>Philosopher Thomas Nagel calls the idea of AI consciousness &quot;just ridiculous&quot;</title>
-<link>https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/</link>
-<guid isPermaLink="false">https://the-decoder.com/?p=43435</guid>
-<pubDate>Sun, 29 Nov 2026 14:00:22 +0000</pubDate>
-<source>the-decoder.com</source>
-<description><![CDATA[【the-decoder.com】US philosopher Thomas Nagel, known for his essay "What Is It Like to Be a Bat?", calls any attribution of consciousness to AI systems "just ridiculous." The 89-year-old considers Anthropic's concern for Claude's well-being "completely idiotic." Data centers share nothing with biological nervous systems, so language models can't have an inner perspective, he argues. The article Philosopher Thomas Nagel calls the idea of AI consciousness "just ridiculous" appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>Anthropic rejects claims that Claude sabotages coding work tied to AI development</title>
-<link>https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/</link>
-<guid isPermaLink="false">https://the-decoder.com/?p=43428</guid>
-<pubDate>Sun, 29 Nov 2026 12:37:38 +0000</pubDate>
-<source>the-decoder.com</source>
-<description><![CDATA[【the-decoder.com】Several users accused Anthropic's Claude of intentionally sabotaging AI coding tasks. An independent study across 295 test sessions found no evidence of that, and Claude did more work when given AI context. Anthropic acknowledged that earlier hidden safeguards were a mistake and blamed the odd behavior on the model being overly cautious. The article Anthropic rejects claims that Claude sabotages coding work tied to AI development appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows</title>
-<link>https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/</link>
-<guid isPermaLink="false">https://the-decoder.com/?p=43422</guid>
-<pubDate>Sun, 29 Nov 2026 11:12:57 +0000</pubDate>
-<source>the-decoder.com</source>
-<description><![CDATA[【the-decoder.com】Black Friday was the busiest day yet for AI shopping agents, according to Stripe data. Transaction volume rose 36 percent from the previous record, while spending nearly doubled week over week. One-third of shoppers used an AI agent for the first time. The article Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/">阅读原文</a>]]></description>
-</item>
-<item>
 <title>LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs</title>
 <link>https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/</link>
 <guid isPermaLink="false">https://www.marktechpost.com/?p=84109</guid>
@@ -368,14 +440,6 @@
 <description><![CDATA[【techcrunch.com】Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.<br/><br/><a href="https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/">阅读原文</a>]]></description>
 </item>
 <item>
-<title>As Anthropic IPOs, Grand Theft Auto VI proves why efficiency isn’t a virtue</title>
-<link>https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/</link>
-<guid isPermaLink="false">https://techcrunch.com/?p=3190829</guid>
-<pubDate>Thu, 26 Nov 2026 16:00:00 +0000</pubDate>
-<source>techcrunch.com</source>
-<description><![CDATA[【techcrunch.com】On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.<br/><br/><a href="https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/">阅读原文</a>]]></description>
-</item>
-<item>
 <title>Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon</title>
 <link>https://huggingface.co/blog/ggml-org/llamacpp-amd-bench</link>
 <guid isPermaLink="false">https://huggingface.co/blog/ggml-org/llamacpp-amd-bench</guid>
@@ -390,22 +454,6 @@
 <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
 <source>huggingface.co</source>
 <description><![CDATA[【huggingface.co】<br/><br/><a href="https://huggingface.co/blog/training-swarms">阅读原文</a>]]></description>
-</item>
-<item>
-<title>S&amp;P considers Nvidia credit downgrade over governance and ‘key man’ risks</title>
-<link>https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/</link>
-<guid isPermaLink="false">https://techcrunch.com/?p=3192614</guid>
-<pubDate>Wed, 25 Nov 2026 22:44:32 +0000</pubDate>
-<source>techcrunch.com</source>
-<description><![CDATA[【techcrunch.com】The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating.<br/><br/><a href="https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work</title>
-<link>https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/</link>
-<guid isPermaLink="false">https://techcrunch.com/?p=3192524</guid>
-<pubDate>Wed, 25 Nov 2026 20:03:27 +0000</pubDate>
-<source>techcrunch.com</source>
-<description><![CDATA[【techcrunch.com】OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.<br/><br/><a href="https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/">阅读原文</a>]]></description>
 </item>
 <item>
 <title>Ars Live recap: Don’t expect military attacks on data centers to stop</title>
@@ -438,54 +486,6 @@
 <pubDate>Wed, 25 Nov 2026 14:00:00 +0000</pubDate>
 <source>blog.cloudflare.com</source>
 <description><![CDATA[【blog.cloudflare.com】Flip one toggle to make your site searchable by AI agents — complete with automatic content indexing, a discoverable search API, and native HTTP QUERY support.<br/><br/><a href="https://blog.cloudflare.com/search-for-agents/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>AI may soon change what it means to be a theoretical physicist</title>
-<link>https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next/</link>
-<guid isPermaLink="false">https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next/</guid>
-<pubDate>Wed, 25 Nov 2026 12:00:28 +0000</pubDate>
-<source>arstechnica.com</source>
-<description><![CDATA[【arstechnica.com】Frontier AI is already solving problems that once took top physicists a full day.<br/><br/><a href="https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>An Indic Voice Agent with CUGA</title>
-<link>https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga</link>
-<guid isPermaLink="false">https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga</guid>
-<pubDate>Wed, 25 Nov 2026 10:22:09 +0000</pubDate>
-<source>huggingface.co</source>
-<description><![CDATA[【huggingface.co】<br/><br/><a href="https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga">阅读原文</a>]]></description>
-</item>
-<item>
-<title>ByteDance Researchers Open-Sources Laminar, an Async Reinforcement Learning RL Post-Training Framework</title>
-<link>https://www.marktechpost.com/2026/11/24/bytedance-seed-laminar-async-rl-post-training-framework/</link>
-<guid isPermaLink="false">https://www.marktechpost.com/?p=84086</guid>
-<pubDate>Wed, 25 Nov 2026 05:42:05 +0000</pubDate>
-<source>marktechpost.com</source>
-<description><![CDATA[【marktechpost.com】Laminar is an open-source asynchronous RL post-training framework from HKU and ByteDance Seed researchers. It decouples rollout, training and weight sync, and lifted Qwen3-Coder-30B-A3B to 52.2% on SWE-bench Verified. The post ByteDance Researchers Open-Sources Laminar, an Async Reinforcement Learning RL Post-Training Framework appeared first on MarkTechPost.<br/><br/><a href="https://www.marktechpost.com/2026/11/24/bytedance-seed-laminar-async-rl-post-training-framework/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000</title>
-<link>https://huggingface.co/blog/inkling-2-mini-inference-hillclimb</link>
-<guid isPermaLink="false">https://huggingface.co/blog/inkling-2-mini-inference-hillclimb</guid>
-<pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-<source>huggingface.co</source>
-<description><![CDATA[【huggingface.co】<br/><br/><a href="https://huggingface.co/blog/inkling-2-mini-inference-hillclimb">阅读原文</a>]]></description>
-</item>
-<item>
-<title>Meet Facebook’s Your Algorithm: How Meta Turns Plain-Language Preferences Into Ranking</title>
-<link>https://www.marktechpost.com/2026/11/24/meta-facebook-your-algorithm-llm-recommendations/</link>
-<guid isPermaLink="false">https://www.marktechpost.com/?p=84080</guid>
-<pubDate>Tue, 24 Nov 2026 23:06:17 +0000</pubDate>
-<source>marktechpost.com</source>
-<description><![CDATA[【marktechpost.com】Meta's engineering team explains how Facebook's Your Algorithm turns plain-language interests into ranking signals for Feed and Reels, using LLM validation, 4 retrieval sources, layered filtering and a fine-tuned LLM reranker. The post Meet Facebook’s Your Algorithm: How Meta Turns Plain-Language Preferences Into Ranking appeared first on MarkTechPost.<br/><br/><a href="https://www.marktechpost.com/2026/11/24/meta-facebook-your-algorithm-llm-recommendations/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>What's going on with the Riemann hypothesis?</title>
-<link>https://arstechnica.com/ai/2026/11/whats-going-on-with-the-riemann-hypothesis/</link>
-<guid isPermaLink="false">https://arstechnica.com/ai/2026/11/whats-going-on-with-the-riemann-hypothesis/</guid>
-<pubDate>Tue, 24 Nov 2026 20:34:53 +0000</pubDate>
-<source>arstechnica.com</source>
-<description><![CDATA[【arstechnica.com】A new AI-assisted proof seems to be solid, but we're not sure what it tells us.<br/><br/><a href="https://arstechnica.com/ai/2026/11/whats-going-on-with-the-riemann-hypothesis/">阅读原文</a>]]></description>
 </item>
 </channel>
 </rss>
