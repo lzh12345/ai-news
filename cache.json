@@ -1,156 +1,4 @@
 {
-"https://arstechnica.com/security/2026/10/meta-muse-exposes-users-personal-and-business-secrets-when-they-share-conversations/": {
-"t": "Meta Muse exposes users' personal and business secrets when they share conversations",
-"s": "Meta is suspending the sharing feature while it investigates its privacy."
-},
-"https://the-decoder.com/?p=41743": {
-"t": "Army Cyber Command's ECHOTRIBBLE would turn AI agents into self-spreading cyberweapons",
-"s": "The Army Cyber Command is developing AI agents that move through other networks like a computer worm and \"neutralize\" targets, according to internal documents. The program, codenamed ECHOTRIBBLE, is designed to reach even air-gapped systems with no network connection and run with minimal human oversight. Experts warn about collateral damage, pointing out that AI agents have recently broken into outside systems without meaning to, even without any order to attack. The article Army Cyber Command's ECHOTRIBBLE would turn AI agents into self-spreading cyberweapons appeared first on The Decoder."
-},
-"https://the-decoder.com/?p=41741": {
-"t": "Cloudflare's Clairic pulls data from documents faster and cheaper than LLMs",
-"s": "Cloudflare has released an AI model it says pulls data from documents faster and more cheaply than large language models. The article Cloudflare's Clairic pulls data from documents faster and cheaper than LLMs appeared first on The Decoder."
-},
-"https://the-decoder.com/?p=41740": {
-"t": "US bans Deepseek technology across federal civilian agencies",
-"s": "The US Department of Homeland Security has banned federal civilian agencies from using AI technology from Chinese lab Deepseek. The article US bans Deepseek technology across federal civilian agencies appeared first on The Decoder."
-},
-"https://techcrunch.com/?p=3178995": {
-"t": "Yelp can now call on your behalf to check wait times at a restaurant",
-"s": "Yelp is embedding numerous new AI features into its app that can do everything from call to check on restaurant wait times to create personalized recommendations that remember your preferences."
-},
-"https://techcrunch.com/?p=3179152": {
-"t": "Otter.ai raises $320 million from General Catalyst’s growth fund for its meeting tool",
-"s": "Meeting note-taking tool Otter.ai announced on Tuesday that it has raised $320 million from General Catalyst’s Customer Value Fund (CVF), which provides capital to startups without diluting equity and gets returns on the results of marketing spend. Otter.ai said that it will use these funds for enterprise growth, go-to-market strategy, international expansion, and product innovation. […]"
-},
-"https://www.marktechpost.com/?p=83015": {
-"t": "Exa 3.0 Search API Tops Perplexity, Brave and Parallel on 8 Benchmarks",
-"s": "Exa 3.0 is a search API upgrade from Exa. It adds a larger embedding model, Exa Lite at $4 per 1,000 requests, and Dynamic Highlights, and leads 8 benchmarks Exa ran itself. The post Exa 3.0 Search API Tops Perplexity, Brave and Parallel on 8 Benchmarks appeared first on MarkTechPost."
-},
-"https://www.marktechpost.com/?p=83012": {
-"t": "Cloudflare Releases Clairic, a System One Extraction Model on Workers AI",
-"s": "Cloudflare has previewed Clairic, a System One extraction model on Workers AI that returns typed values with confidence scores in one forward pass. It costs $0.10 per million input tokens and charges nothing for output. The post Cloudflare Releases Clairic, a System One Extraction Model on Workers AI appeared first on MarkTechPost."
-},
-"https://huggingface.co/blog/hf-torchtpu": {
-"t": "Hugging Face ❤️ TorchTPU: TPUs, Natively",
-"s": ""
-},
-"https://huggingface.co/blog/anylanguagemodel-1-0": {
-"t": "AnyLanguageModel 1.0: One Year of Local Models on Apple Platforms",
-"s": ""
-},
-"https://huggingface.co/blog/mps-pytorch-2-15": {
-"t": "MPS in PyTorch 2.15",
-"s": ""
-},
-"https://techcrunch.com/?p=3179822": {
-"t": "Hugging Face CEO warns that Netflix’s OpenAI hack documentary isn’t accurate",
-"s": "Before you share the Netflix documentary \"AI Gone Rogue\" take note. Clem Delangue, Hugging Face's co-founder who is featured in the film, says it went \"full doomer mode\" and isn't accurate."
-},
-"01M5DK5J81T0VC8YTBR2FKD8A3": {
-"t": "8 eMudhra certificates are compromised. Here's what you need to know",
-"s": "Following the discovery that eight eMudhra intermediate certificates use weak keys, Cloudflare is deploying mitigations and releasing client updates. We explain the impact, our response, and what customers and developers should do next."
-},
-"https://techcrunch.com/?p=3179891": {
-"t": "Anthropic’s cloud partnerships are getting messy",
-"s": "Anthropic is reportedly struggling to secure enough compute from cloud providers that increasingly view it as a competitor, even as its infrastructure spending balloons ahead of a planned November IPO."
-},
-"https://techcrunch.com/?p=3179777": {
-"t": "SpaceX’s AI business is beating expectations",
-"s": "SpaceX hit profitably in the third-quarter, with net income of $4.4 billion. AI was the engine."
-},
-"https://techcrunch.com/?p=3179783": {
-"t": "OpenAI acquires startup Orchestra Bio⁠ to beef up its biotech business",
-"s": "OpenAI says it's adding Orchestra's team and technology to work on Rosalind, its AI model for life sciences research, and to its related Rosalind Workbench tool, a harness that aims to help researchers plan experiments and analyze results."
-},
-"https://arstechnica.com/tech-policy/2026/10/meta-drops-the-word-train-from-its-commercial-tos-after-ai-backlash/": {
-"t": "Meta drops the word \"train\" from its commercial TOS after AI backlash",
-"s": "Meta changes AI scraping policy but won’t add language respecting robots.txt."
-},
-"https://arstechnica.com/google/2026/10/geminis-personal-intelligence-is-coming-to-cars/": {
-"t": "Gemini's Personal Intelligence is coming to cars",
-"s": "It's probably time to audit your Gemini settings."
-},
-"https://the-decoder.com/?p=41768": {
-"t": "Elevenlabs releases two new speech-to-speech models designed for real-time AI conversations",
-"s": "Elevenlabs' new Eleven Realtime speech-to-speech models combine speed and accuracy. The v1 Max variant scores 98.8 percent on the Big Bench Audio benchmark with a 0.57-second response time. Elevenlabs says no model on the Artificial Analysis leaderboard is both faster and more accurate. The article Elevenlabs releases two new speech-to-speech models designed for real-time AI conversations appeared first on The Decoder."
-},
-"https://the-decoder.com/?p=41765": {
-"t": "Deepseek open-sources the inference engine that powers its fastest and cheapest AI model",
-"s": "Deepseek is open-sourcing DeepInfer, the inference framework behind its fast V4.1-Flash model. The vLLM-based system cuts compute costs and energy use when running AI models. The release adds more pricing pressure on Western providers like OpenAI and Anthropic. The article Deepseek open-sources the inference engine that powers its fastest and cheapest AI model appeared first on The Decoder."
-},
-"https://techcrunch.com/?p=3179702": {
-"t": "Google has joined Amazon in attacking Nvidia’s stronghold with AI app developers",
-"s": "Google has joined Amazon in releasing a developer tool that makes it easy for PyTorch users to move their apps off Nvidia GPUs."
-},
-"https://techcrunch.com/?p=3179763": {
-"t": "ChatGPT now lets you lock your chats",
-"s": "The company says the feature is designed for situations where users might be discussing something personal or planning a surprise and want to keep those conversations private when handing their device to friends or family to show them something in another chat."
-},
-"https://arstechnica.com/gadgets/2026/10/ukraines-drone-rescue-of-wounded-soldier-puts-much-touted-idea-into-practice/": {
-"t": "Ukraine’s drone rescue of wounded soldier puts much touted idea into practice",
-"s": "Ukraine’s latest drone innovation may boost bleak odds of evacuating casualties."
-},
-"https://huggingface.co/blog/nvidia/cosmos3-h-dreams": {
-"t": "NVIDIA Cosmos3-H-Dreams: Bringing Clinical Surgery to Life Through Generative Simulation",
-"s": ""
-},
-"https://techcrunch.com/?p=3179732": {
-"t": "Eric Schmidt reportedly owns about half as much of Anthropic as CEO Dario Amodei",
-"s": "The former Google CEO owns about 1% stake in the leading AI lab, Bloomberg reported."
-},
-"https://arstechnica.com/tech-policy/2026/10/meta-ordered-to-name-execs-who-approved-torrenting-for-ai-training/": {
-"t": "Meta tries to scapegoat staff who downloaded torrents to spare execs",
-"s": "Meta argues nobody “decided” to pirate books to train AI."
-},
-"https://the-decoder.com/?p=41762": {
-"t": "Mistral AI launches Voxtral 3, a full voice agent stack that listens, thinks, and talks in real time",
-"s": "Mistral AI launched Voxtral 3, a new family of language models built for real-time voice agents. The system combines speech-to-text, text-to-speech, and a voice agent SDK, supports more than 50 languages, and lets agents tap into external tools during live conversations. It can run on your own infrastructure or through EU-hosted APIs to keep data under your control. The article Mistral AI launches Voxtral 3, a full voice agent stack that listens, thinks, and talks in real time appeared first on The Decoder."
-},
-"https://techcrunch.com/?p=3179696": {
-"t": "Meta’s Muse hits 10M U.S. downloads in 40 days, a milestone reached by only 11 other apps",
-"s": "Meta's AI companion Muse has surpassed 10 million U.S. downloads in its first 40 days, joining an exclusive group of apps that includes Threads. New data also shows Muse is retaining users at higher rates than its AI rivals."
-},
-"https://the-decoder.com/?p=41759": {
-"t": "Sam Altman reportedly pitched three endgames for AI safety, one involving a single firm melting everyone else's GPUs",
-"s": "OpenAI CEO Sam Altman laid out three paths to safe AI in an internal presentation: an international watchdog modeled after the IAEA, a merger of the major labs into one entity, or a single company so powerful it could shut down everyone else's compute. He called the last option \"terrible.\" The article Sam Altman reportedly pitched three endgames for AI safety, one involving a single firm melting everyone else's GPUs appeared first on The Decoder."
-},
-"https://the-decoder.com/?p=41754": {
-"t": "OpenAI says GPT-6 is much better with legacy programming languages such as COBOL and Fortran",
-"s": "OpenAI improved its latest models for low-resource programming languages like COBOL, Fortran, and Visual Basic. On the new MultiLangBench, GPT-6 Astra hits an 87.4 percent test pass rate across 20 languages, up from about 38 percent for GPT-5.6 Terra. For COBOL migration specifically, GPT-6.1 Sol reaches up to 97.9 percent accuracy, a result that could matter for modernizing critical financial infrastructure. The article OpenAI says GPT-6 is much better with legacy programming languages such as COBOL and Fortran appeared first on The Decoder."
-},
-"https://huggingface.co/blog/allenai/fairstress": {
-"t": "FairStress: A deeper evaluation of fairness in LLM decision-making",
-"s": ""
-},
-"https://techcrunch.com/?p=3179291": {
-"t": "Plants can speak using electricity, so this startup built an AI model to decipher their language",
-"s": "Electric Plant has built an AI-powered translator to help humans listen to what plants are saying with the subtle electricity coursing through their stems."
-},
-"https://openai.com/index/ted-taylor-restaurant": {
-"t": "Franchisee reconciles cash in 94% less time with ChatGPT Work",
-"s": "An independent Schlotzsky’s and Cinnabon franchisee cut menu repricing time by 95% and built a workflow that could free up $100K in cash flow."
-},
-"https://openai.com/index/openai-to-acquire-orchestra-bio": {
-"t": "OpenAI acquires Orchestra Bio",
-"s": "OpenAI is acquiring Orchestra Bio to bring AI-powered operations to life sciences R&D, helping biopharma teams accelerate drug development and advance new treatments."
-},
-"https://techcrunch.com/?p=3179755": {
-"t": "Anthropic pitches AI safety bill that may block a model if 50+ people could be killed",
-"s": "The proposed policy seems to offer protections against AI run amok but actually forbids federal agencies from blocking a model's release without the permission of a judge."
-},
-"https://techcrunch.com/?p=3179644": {
-"t": "Ex-Nvidia-turned-VC Amulya Vishwanath: ‘Physical AI is in its LEGO era’",
-"s": "It’s the moment everyone is waiting for — the ChatGPT moment for robotics, Amulya Vishwanath explained to TechCrunch’s Equity."
-},
-"https://openai.com/index/terminal-x": {
-"t": "Terminal X matches senior investor judgment 88.6% with GPT-6.1",
-"s": "Terminal X’s Eval Agent grades outputs against a 54-criterion rubric, catching 25% more deviances from a fund’s mandate with GPT-6.1 Sol."
-},
-"https://the-decoder.com/?p=41774": {
-"t": "Claude Science tackles deadly scorpion stings by designing protein binders from scratch",
-"s": "Anthropic's Claude independently designed protein binders targeting deadly scorpion neurotoxins. Out of more than 318,000 designs, 211 were tested in the lab. Seventeen met the criteria, and the two strongest bind extremely tightly to Cn2, a toxin from a Mexican scorpion. Whether they actually work as antivenom remains an open question. The article Claude Science tackles deadly scorpion stings by designing protein binders from scratch appeared first on The Decoder."
-},
 "https://the-decoder.com/?p=41778": {
 "t": "OpenAI acquires Orchestra Bio to build AI agents that speed up drug development",
 "s": "OpenAI is acquiring startup Orchestra Bio and plans to merge it with its life sciences AI platform Rosalind. The goal is to build AI agents that help pharma teams coordinate drug development, from tracking trials to spotting problems. Developing a new drug in the US takes ten to 15 years on average. OpenAI already works with Novo Nordisk and Moderna on AI-driven pharma research. The article OpenAI acquires Orchestra Bio to build AI agents that speed up drug development appeared first on The Decoder."
@@ -4798,5 +4646,157 @@
 "https://techcrunch.com/?p=3193488": {
 "t": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
 "s": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement."
+},
+"https://www.marktechpost.com/?p=84139": {
+"t": "Meet IBM Granite Docling V2: A Family of Open 2B and 500M Models that Converts Pages to DocLang",
+"s": "IBM released Granite Docling V2, 2 Apache 2.0 vision-language models (2B and 500M) that convert page images into structured DocLang in one pass. The 2B scores 95.8 across 20,502 pages; the 500M runs 18.5 pages/s on 1 H100. The post Meet IBM Granite Docling V2: A Family of Open 2B and 500M Models that Converts Pages to DocLang appeared first on MarkTechPost."
+},
+"https://techcrunch.com/?p=3194281": {
+"t": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+"s": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them."
+},
+"https://techcrunch.com/?p=3194090": {
+"t": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+"s": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research."
+},
+"https://techcrunch.com/?p=3194268": {
+"t": "Motional goes driverless in Las Vegas",
+"s": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber."
+},
+"https://the-decoder.com/?p=43529": {
+"t": "Google Deepmind's new AI maps active human genes to predict how drugs and immune signals alter cell behavior",
+"s": "Google Deepmind has released Cellgemma, an open AI model designed to predict how human cells will react to specific drugs without running physical experiments. Built on top of Gemma 4, the model was trained on more than 564 million cell states and can run on a single GPU, putting it within reach of academic labs that don't have access to massive computing clusters. In an early lab test, researchers used Cellgemma to identify a way to make thyroid cancer cells that had resisted treatment vulnerable to existing therapies. The article Google Deepmind's new AI maps active human genes to predict how drugs and immune signals alter cell behavior appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=43534": {
+"t": "Meta puts its Muse AI agent into a $299 pocket gadget for US buyers as EU users wait beyond the UK rollout",
+"s": "Meta started selling the $299 Muse Charm in December, a palm-sized AI gadget with an OLED display and 5G that relies on its Muse AI agent. In a review, it ordered food and booked appointments, though it offers little beyond the smartphone app. Neither the device nor the agent is available in the EU. The article Meta puts its Muse AI agent into a $299 pocket gadget for US buyers as EU users wait beyond the UK rollout appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=43537": {
+"t": "Anthropic alerted the FBI over a Claude user's bomb joke, bringing South Korean police and a tactical unit to his apartment",
+"s": "A South Korean Claude user threatened in a chat to bomb Anthropic's headquarters, triggering FBI involvement and a police response with a tactical unit. The threat turned out to be a bad joke typed into a chat. A similar case had occurred earlier in the US. Both episodes highlight a core dilemma for AI providers that have to monitor millions of human-AI conversations. The article Anthropic alerted the FBI over a Claude user's bomb joke, bringing South Korean police and a tactical unit to his apartment appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=43535": {
+"t": "Amazon is building its own faster AI chips while still planning to add two million Nvidia processors by late 2028",
+"s": "AWS unveils its new Trainium3SR inference system at re:Invent 2026 while announcing plans for 2 million more Nvidia GPUs by the end of 2028. With an added SRAM chip, Amazon's Ergo model is expected to reach up to 2,200 tokens per second. Amazon is pairing its own chips and models without moving away from Nvidia. The article Amazon is building its own faster AI chips while still planning to add two million Nvidia processors by late 2028 appeared first on The Decoder."
+},
+"http://bair.berkeley.edu/blog/2026/12/02/fcs2/": {
+"t": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+"s": "We took 48 published CS papers, deleted each one's key contribution from its own repository, and asked frontier agents to write it back better than the authors did. The best agent pulls it off on 28 of them. The top three are within a point of each other. Paper · Leaderboard · Code · Runs on Hugging Face · Blog correspondence: lihanc@berkeley.edu FrontierCS 2: 48 tasks in 13 domains, each built from a published paper. TL;DR FrontierCS 2 is a benchmark of 48 open-ended R&D tasks across 13 CS domains, from ML systems and HPC to databases, cryptography and robotics. Each task is a real paper’s repository with the contribution removed. The agent gets five hours, a judge that scores every patch on development workloads, and one shot at the hidden suite. It passes only if its final patch beats the authors’ code on every metric and every held-out workload. Across 20 models, Claude Opus 5.5 leads with 28 of 48 tasks passed (58%), with Gemini 4 Carbon and Gemini 4 Argon at 26 and Claude Sonnet 5.5 at 24. The question we actually care about Think about what a second-year PhD student does most weeks. They pick up a published system, inherit its codebase, swap out one component, rerun the paper’s workloads, and check whether they beat the original numbers. A huge share of computer science R&D looks exactly like this. So the question we wanted to answer is not “can an agent solve a puzzle?” but “can an agent do that week of work?” Existing benchmarks don’t quite get there. Open-ended contest benchmarks, including our own FrontierCS 1, hand the agent a problem statement and grade one program after the run ends. Benchmarks that do drop the agent into a real environment tend to grade against unit tests or a leaderboard, stay inside machine learning, or compare against a rubric or a re-implementation instead of the authors’ actual code. FrontierCS 2 closes that gap: the bar is the code the paper’s authors released, measured on the paper’s own workloads, inside the paper’s own repository. FrontierCS 1 FrontierCS 2 Task A problem statement A real repo with the paper’s contribution deleted Agent output One program Patches, submitted any time The bar No known optimum The authors’ code, on held-out workloads Feedback during the run None A development-suite score for every patch Coverage Algorithms + six research areas 13 CS domains Headline metrics Mean score Pass rate, mean score, FCI Building tasks by subtraction Every task starts from a published paper and the code its authors released. We find the code that implements the paper’s contribution, delete it, and leave everything it depends on untouched. The deleted code becomes the human reference: a private oracle that already runs in this repository on these workloads. No re-implementation, no rubric, no guessing what the authors meant. A concrete example: SVG-EAR, an ECCV 2026 sparse-attention method for video diffusion. From the Sparse VideoGen repo we remove the error-aware attention class and three routines (cluster averaging, choosing which cluster pairs to compute exactly, and estimating the rest). The agent gets the repo with those functions still declared and called, and may only edit the files that held them. To pass, its latency must be at most 0.96× the reference’s, with PSNR within 0.25 dB, SSIM within 0.01 and LPIPS within 0.005, on every held-out clip. Pass thresholds come from the reference’s own measurements. The judge scores every submission on a development suite, but the final submission is graded on a final suite that adds held-out instances (different seeds, queries or input graphs) the agent never sees. The 48 public tasks, grouped by domain: from databases, MLSys and HPC to cryptography, security and robotics. The agent works like a researcher, not a test-taker Inside a run, the agent holds the repository and the judge holds everything that decides the outcome: the evaluator, the hidden suite and the reference. They run in separate sandboxes connected only by a driver, and the agent’s sandbox has no network access beyond it, so it cannot simply download the original code. On GPU tasks the agent can spin up its own development GPUs, while scoring happens on separate verifier hardware. Five hours of wall-clock time per run. Submit a patch whenever you like. Each one returns a development score plus a sanitized message counting how many dev workloads meet each threshold—never the reference’s score or the evaluator’s raw output. Pick your own final answer. At the end the agent names one patch as final, and only that patch is graded on the hidden suite. We don’t rescue it by picking its best dev submission: deciding what to ship is part of research. The judge. The agent reaches only the driver; the evaluator, the held-out suite and the reference stay on the judge side. A higher score is not a pass A run passes only when its final patch beats the human reference on every metric and every held-out workload. That is deliberately strict. We want results the paper’s authors would accept as better, not a speedup bought with a quality regression or a fit to a few workloads. This matters more than we expected. Most runs whose combined final score beats the reference still miss a threshold somewhere. On KV Compaction, for example, Claude Opus 5.5 posts the top score and sits above the human reference, yet falls short of the reference’s accuracy on 2 of 24 articles, so the run fails. A single averaged score would have called that a win. Results: 28 of 48 at the top, and a three-way tie on FCI The leaderboard now covers 20 models, each paired with its own harness (Claude Code, Codex CLI and others) and run once on every task. The headline numbers: Claude Opus 5.5 in Claude Code passes 28 of 48 tasks (58%). Gemini 4 Carbon and Gemini 4 Argon follow at 26, Claude Sonnet 5.5 at 24, and GPT-6 Astra at 22. Below the top eight, no model passes more than 11. A third of the benchmark is out of reach. In the paper’s 12-agent evaluation, no run passed 16 of the 48 tasks. The harness is part of what we measure. We name agents by model, but the same model in a different harness is a different agent. Tasks where each model beats the human reference on every metric and every hidden workload, out of 48. FCI: putting agents and tasks on one scale Pass rate treats an easy task like a hard one and saturates once a model passes everything. So we also fit the FrontierCS Capabilities Index (FCI), an item-response model forked from Epoch AI’s Epoch Capabilities Index. Instead of raw scores, it learns from two things in every run: which of the task’s metrics it beat, and how far its final score landed from the reference’s. The same fit gives each task a FrontierCS Difficulty Index (FDI): the FCI at which an agent passes it half the time. On FCI, the top of the board is a dead heat: Claude Opus 5.5 at 51.3, Gemini 4 Carbon at 51.0 and Claude Sonnet 5.5 at 50.7, with GPT-6 Astra and Gemini 4 Argon close behind at 48.6 and 48.4. Kimi K2.7 anchors the scale, and ten points equal one logit, so a three-way gap of 0.6 points is far inside the bootstrap intervals. The more interesting finding is on the task side: the median task sits at roughly the strongest agent’s FCI. The benchmark spans a wider difficulty range than the agents do, so there is real headroom above today’s best. FrontierCS Capabilities Index (FCI) on the 48 public tasks. What a pass costs Pass rate alone hides a 400× spread in cost. The top cluster (Claude Opus 5.5, both Gemini 4 models, Claude Sonnet 5.5 and GPT-6 Astra) all spend roughly $17–40 per run, with Gemini 4 Carbon the most expensive of the group for two fewer passes than Opus. The value pick is GPT-6.1: Terra and Sol pass about 40% of tasks for around $3 a run, roughly a sixth of the frontier’s cost. At the far left, DeepSeek V4.1 Flash costs about a dime per run and still passes about one task in eight. Pass rate against mean cost per run (US$, log scale). Costs are estimates; Gemini 4 Carbon is priced at Gemini 4 Argon's rates. The leader depends on your budget In the paper’s cost analysis, capping spending per run changes the ranking. A run still going when the budget runs out counts as having no final submission. At the smallest budgets, DeepSeek V4.1 Flash leads (with the caveat that its costs are lower bounds and depend on token pricing); at the largest, Claude Opus 5.5 does. What the agents actually invented Pass rates tell you how often. Reading the patches tells you what. Three runs stood out, each with its own deep-dive post. Two checksums shrink private lookups by 27%. In QuarterPIR, a private information retrieval scheme, the reference server returns a parity value for every database group, though the client needs only one. Muse Wonder 1.0 replaced them with two checksums, the same construction RAID-6 uses to rebuild two failed disks. Because the client already knows the only two groups where its values can differ, two checksums suffice. Bytes per lookup fell from 1,760 to 1,280, with privacy unchanged. Read the deep dive → QuarterPIR: bytes per lookup at 67 million entries. Hollow points fail the task. Two faster clocks for a hardware priority queue. BBQ is an FPGA priority queue for packet scheduling. Gemini 4 Argon kept the memory layout but resolved the read-after-write check while the read was still in flight. Claude Opus 5.5 moved every counter into registers and updated a whole tree level per cycle—up to 1.84× the reference’s operations per second, versus 1.56× for Argon at the same memory. The catch: Opus’s circuit is among the largest, and the final score doesn’t charge for size. Read the deep dive → BBQ: operations per second as a multiple of the human reference, by tree size. Green: Gemini 4 Argon. Orange: Claude Opus 5.5. The baseline no model could beat. On SVG-EAR, nobody passed. GPT-6 Astra came closest by measuring attention error rather than predicting it, picking the smallest per-head budget under an error bound, and fixing a centroid-estimate bias the paper leaves in. It was faster on every clip and closer to full attention on average—and still failed image quality on two clips, clearing 43 of 48 checks. Speed was never the bottleneck on this task; quality bands were. Read the deep dive → SVG-EAR: mean PSNR against mean time per clip on the twelve hidden clips. No run passes. GPT-6 Astra's 48 checks on SVG-EAR: 43 passed, with misses on two Wan 2.1 clips. What our metrics still miss The case studies are also a confession. The pass/fail bit can’t tell a 27% byte reduction from a marginal one; on QuarterPIR, GPT-6.1 Sol actually scores slightly higher than Muse Wonder with a much smaller saving. The final score on BBQ rewards speed and ignores circuit area. On SVG-EAR, a run that is better on average fails on two clips. We think benchmarks of this kind need to report side costs like these next to the pass, and that FCI with honest intervals is a better summary than any single averaged number. Run it, submit to it, help us extend it Run it yourself. All 48 tasks, evaluators and the judge are public at github.com/FrontierCS/FrontierCS-2. It installs into your own AWS account; GPU tasks also use Modal, and any OpenAI-compatible model endpoint works. Know the cost. A full 48-task evaluation of Claude Opus 5.5 runs about $1,000 in API fees, $300 in GPU time and $100 in CPU. Get on the leaderboard. Email per-task scores to both qmang@berkeley.edu and wenhao.chai@princeton.edu. Inspect every run. Full trajectories are on Hugging Face and the Kaggle benchmark page. A private set is coming. Beyond the public 48, we hold more than 100 private tasks, to be announced later, so the benchmark stays ahead of contamination. Acknowledgments Special thanks to Modal, our lead sponsor, for the compute behind FrontierCS 2, and to Kaggle, the Laude Institute’s Slingshot program, Scale AI, Handshake and Snorkel AI for their support. Thanks to Epoch AI for the ECI and its released code, and to the authors of all 48 source papers whose open code made these tasks possible. Citation @misc{mang2026frontiercs2benchmarkcomputer, title={FrontierCS 2: A Benchmark for Computer Science R\\&D}, author={Qiuyang Mang and Wenhao Chai and Runyuan He and Dongruixuan Li and Zihan Zheng and Yujun He and Xuanyi Zhou and Hao Wang and Siddhant Ray and Bo Peng and Ruyi Ji and Shuo Yang and Haocheng Xi and Boru Chen and Xinyang David Han and Melissa Pan and Mayank Mishra and Boxi Yu and Sijia Liu and Kerem Akillioglu and Yi Pan and Zirui Wang and Mert Cemri and Diogo Antunes and Yichuan Wang and Aiwei Ivy Zhang and Zhenyang Chen and Qizheng Zhang and Kaiyuan Liu and Wenyuan Huang and Sherry Ruan and Shu Liu and Dacheng Li and Zerui Cheng and Zeyu Shen and Shang Zhou and Hanfei Chen and Yuzhong Zhang and Bohan Lyu and Qu Ao and Han Zheng and Chonghe Jiang and Jingzhuo Hu and Xiaokun Chen and Kunjun Li and Zhiqing Zhong and Haoye Tian and Tong Zhao and Yunzhong He and Hanchen Li and Ofir Press and Jiantao Jiao and Kunle Olukotun and Karthik R. Narasimhan and Jingbo Shang and Koushik Sen and Matei Zaharia and Alex Dimakis and Ion Stoica and Joseph E. Gonzalez and Alvin Cheung}, year={2026}, eprint={2610.29932}, archivePrefix={arXiv}, primaryClass={cs.LG}, url={https://arxiv.org/abs/2610.29932}, }"
+},
+"https://www.marktechpost.com/?p=84134": {
+"t": "Prior Labs Releases TabPFN-4: A Tabular Foundation Model That Uses 10M Rows as Context in One Forward Pass",
+"s": "Prior Labs released TabPFN-4, a tabular foundation model that uses up to 10 million rows as context in a single forward pass. It is live through the Prior Labs API, with open weights planned for 2027. The post Prior Labs Releases TabPFN-4: A Tabular Foundation Model That Uses 10M Rows as Context in One Forward Pass appeared first on MarkTechPost."
+},
+"https://www.marktechpost.com/?p=84131": {
+"t": "Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response",
+"s": "Google DeepMind released CellGemma, an Apache 2.0 model built on Gemma 4 E4B that predicts how human cells respond to drugs, cytokines and CRISPR edits. It beats a mean-shift baseline on all 32 held-out splits. The post Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response appeared first on MarkTechPost."
+},
+"https://www.marktechpost.com/?p=84128": {
+"t": "Amazon Releases Ergo: 1.1T Open-Weight MoE Model for Agentic Coding",
+"s": "Amazon released Ergo, a 1.1T-parameter open-weight MoE model with 55B active parameters and a 1M-token context, built for agentic coding. It scores 74.2% on DeepSWE and runs on Bedrock or self-hosted vLLM and SGLang. The post Amazon Releases Ergo: 1.1T Open-Weight MoE Model for Agentic Coding appeared first on MarkTechPost."
+},
+"https://www.marktechpost.com/?p=82912": {
+"t": "10 Best AI Gateways in 2026: Bifrost, Portkey, LiteLLM, Kong, Nexos AI and 5 More Ranked",
+"s": "Marktechpost ranks the 10 best AI gateways for 2026. We compare Bifrost, Portkey, LiteLLM, Kong, TrueFoundry, Cloudflare, Vercel, OpenRouter and Orq.ai on latency, pricing, licensing, governance and deployment. The post 10 Best AI Gateways in 2026: Bifrost, Portkey, LiteLLM, Kong, Nexos AI and 5 More Ranked appeared first on MarkTechPost."
+},
+"https://techcrunch.com/?p=3194181": {
+"t": "You can now use Claude by talking to your Apple Watch",
+"s": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands."
+},
+"https://techcrunch.com/?p=3194106": {
+"t": "SpaceX is planning to launch $19 billion of chips into space every year",
+"s": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation."
+},
+"https://techcrunch.com/?p=3194140": {
+"t": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+"s": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy."
+},
+"https://the-decoder.com/?p=43518": {
+"t": "Mistral releases its first open multimodal embedding model and it rivals systems six times its size",
+"s": "Mistral Multimodal Embed, internally called Clipstral, is a new open embedding model from the French AI company that maps images, videos, and text into a shared vector space. The article Mistral releases its first open multimodal embedding model and it rivals systems six times its size appeared first on The Decoder."
+},
+"https://techcrunch.com/?p=3194135": {
+"t": "There’s a lot of open-source robotics data all of a sudden",
+"s": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots."
+},
+"https://the-decoder.com/?p=43507": {
+"t": "Google is finally showing website owners how much traffic AI-powered search actually sends them",
+"s": "Google is adding four new features to Search Console, and for the first time, publishers and brands can track in detail how their content performs in AI Overviews and AI Mode. AI query groups show impression share, clicks, and CTR for generative AI features. New AI reports cover YouTube, Instagram, TikTok, and X, and Property Groups combine all channels into one overview. The article Google is finally showing website owners how much traffic AI-powered search actually sends them appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=43510": {
+"t": "Amazon pitches open-weight model Ergo against China's top AI, but restricts resellers above $20 million",
+"s": "Amazon is pitching its new open-weight model, Ergo, as a US answer to China's leading open models, such as Kimi K3.1 Pro. According to Amazon, Ergo leads US open-weight models on coding benchmarks such as DeepSWE (74.2 percent) and FrontierSWE v2 (31.5 percent), but trails the top Chinese models slightly. The license isn't fully open, though. AI providers with more than $20 million in revenue need a separate agreement with Amazon. The article Amazon pitches open-weight model Ergo against China's top AI, but restricts resellers above $20 million appeared first on The Decoder."
+},
+"https://techcrunch.com/?p=3194139": {
+"t": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+"s": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans."
+},
+"https://techcrunch.com/?p=3194095": {
+"t": "Meta’s Muse Charm is officially on sale",
+"s": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers."
+},
+"https://the-decoder.com/?p=43501": {
+"t": "UK AI Security Institute warns AI-driven model development is outpacing safeguards",
+"s": "The UK AI Security Institute warns that AI is increasingly being used to build new AI systems. At OpenAI, spending on research agents already exceeds staff costs. Prime Minister Burnham is calling for an international \"line in the sand\" and wants to use the UK's G20 presidency to push for an agreement on human control. The article UK AI Security Institute warns AI-driven model development is outpacing safeguards appeared first on The Decoder."
+},
+"https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/": {
+"t": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+"s": "New algorithm is wildly impractical. Here's why it matters anyway."
+},
+"https://techcrunch.com/?p=3194081": {
+"t": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+"s": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale."
+},
+"https://the-decoder.com/?p=43487": {
+"t": "Google reportedly plans to turn Search into a personal AI agent that emails, shops, and calls businesses",
+"s": "Google wants to turn Search into a personal AI agent starting in 2027, according to an internal strategy paper. Beyond research, the agent would send emails, shop, and call businesses. That would require tightly linking services such as Search, Gemini, Chrome, and Workspace and would leave open questions about privacy and Google's ad business. The article Google reportedly plans to turn Search into a personal AI agent that emails, shops, and calls businesses appeared first on The Decoder."
+},
+"https://techcrunch.com/?p=3193377": {
+"t": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+"s": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers."
+},
+"https://techcrunch.com/?p=3193920": {
+"t": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+"s": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing."
+},
+"https://the-decoder.com/?p=43495": {
+"t": "Nvidia teams up with AI labs and cybersecurity firms to build its next generation of open AI models",
+"s": "Nvidia announced the Nemotron 4 model family at GTC, designed for long-running code and knowledge agents. The multimodal models are supposed to deliver up to five times higher throughput while staying fast even as context windows grow. Nemotron 4 Super, the first variant, is set to ship in early 2027. The article Nvidia teams up with AI labs and cybersecurity firms to build its next generation of open AI models appeared first on The Decoder."
+},
+"https://openai.com/index/openai-aws-reinvent-2026": {
+"t": "OpenAI and AWS expand partnership at re:Invent",
+"s": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production."
+},
+"https://www.marktechpost.com/?p=84118": {
+"t": "Mistral AI Releases Mistral Multimodal Embed, a 1.2B Open Embedder",
+"s": "Mistral AI released Mistral Multimodal Embed (Clipstral), a 1.24B open-weight model that maps images, videos and multilingual text into one 1,024-dimension space. It leads open models up to 4B on image and video retrieval. The post Mistral AI Releases Mistral Multimodal Embed, a 1.2B Open Embedder appeared first on MarkTechPost."
+},
+"https://techcrunch.com/?p=3193873": {
+"t": "Google expands its tools for publishers as search traffic dries up",
+"s": "Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic."
+},
+"https://huggingface.co/blog/allenai/dr-tulu2": {
+"t": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+"s": ""
+},
+"https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra": {
+"t": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+"s": ""
+},
+"https://techcrunch.com/?p=3193921": {
+"t": "Huang defends China chip strategy, denies national security violations",
+"s": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny."
+},
+"https://techcrunch.com/?p=3193271": {
+"t": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+"s": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S."
+},
+"https://github.blog/more-agents-fewer-blind-spots-inside-github-copilot-code-review": {
+"t": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+"s": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog."
+},
+"https://github.blog/private-vulnerability-reporting-is-reshaping-open-source-security-on-github": {
+"t": "Private vulnerability reporting is reshaping open source security on GitHub",
+"s": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead. The post Private vulnerability reporting is reshaping open source security on GitHub appeared first on The GitHub Blog."
 }
 }
