@@ -1,184 +1,4 @@
 {
-"https://the-decoder.com/?p=41778": {
-"t": "OpenAI acquires Orchestra Bio to build AI agents that speed up drug development",
-"s": "OpenAI is acquiring startup Orchestra Bio and plans to merge it with its life sciences AI platform Rosalind. The goal is to build AI agents that help pharma teams coordinate drug development, from tracking trials to spotting problems. Developing a new drug in the US takes ten to 15 years on average. OpenAI already works with Novo Nordisk and Moderna on AI-driven pharma research. The article OpenAI acquires Orchestra Bio to build AI agents that speed up drug development appeared first on The Decoder."
-},
-"https://www.marktechpost.com/?p=83492": {
-"t": "Mistral AI Releases Voxtral 3: Speech-to-Text, TTS and a Voice Agent SDK",
-"s": "Mistral AI released Voxtral 3, a family of 3 transcription models, 1 text-to-speech model and a LiveKit-based voice agent SDK. Voxtral Small Transcribe 3 scores 2.1% AA-WER, ranking #3 on Artificial Analysis. The post Mistral AI Releases Voxtral 3: Speech-to-Text, TTS and a Voice Agent SDK appeared first on MarkTechPost."
-},
-"https://www.marktechpost.com/?p=83489": {
-"t": "Google Cloud Ships llm-d 1.0 With Cache-Aware Routing for TPU and GPU Fleets",
-"s": "Google, Red Hat and IBM released llm-d 1.0, an open-source Kubernetes-native stack for distributed LLM inference. It adds multi-tenant flow control, zero-downtime upgrades and agent-aware routing across vLLM, SGLang, TPUs and GPUs. The post Google Cloud Ships llm-d 1.0 With Cache-Aware Routing for TPU and GPU Fleets appeared first on MarkTechPost."
-},
-"https://huggingface.co/blog/amazon/profiling-torchneuron-part-1-system-level-profilin": {
-"t": "Profiling TorchNeuron (Part 1): System-level profiling on AWS Trainium.",
-"s": ""
-},
-"https://github.blog/?p=99628": {
-"t": "The bridge to agent-scale Git infrastructure",
-"s": "We moved a copy of 99.99999% of GitHub's repositories to Azure. Here's how per-reference quorums will bring over the rest, and how object storage lets reads scale independently. The post The bridge to agent-scale Git infrastructure appeared first on The GitHub Blog."
-},
-"https://arstechnica.com/ai/2026/10/the-15-billion-ad-powered-ai-startup-your-doctor-may-already-be-using/": {
-"t": "The $15 billion ad-powered AI startup your doctor may already be using",
-"s": "OpenEvidence is booming despite questions about accuracy and ads."
-},
-"https://huggingface.co/blog/ibm-granite/granite-speech-5": {
-"t": "Granite Speech 5.0: Transcribe, Translate, and Attribute more Accurately and Faster",
-"s": ""
-},
-"https://the-decoder.com/?p=41795": {
-"t": "Inception's Mercury 3 diffusion model claims to beat GPT-6 Luna and Claude Haiku 5.5 at a fraction of the wait",
-"s": "Inception says Mercury 3 is the most capable diffusion language model released so far. The company claims it runs four to eight times faster than GPT-6 Luna and Claude Haiku 5.5 and beats both in eight of 12 benchmarks. There are no independent tests yet. The article Inception's Mercury 3 diffusion model claims to beat GPT-6 Luna and Claude Haiku 5.5 at a fraction of the wait appeared first on The Decoder."
-},
-"https://the-decoder.com/?p=41799": {
-"t": "Mistral and Nvidia want to speed up industrial design with physics AI",
-"s": "Mistral and Nvidia are teaming up to speed up engineering simulations and industrial product design with AI. The article Mistral and Nvidia want to speed up industrial design with physics AI appeared first on The Decoder."
-},
-"01M5E1HXVZGTKAKEYZ0KMZQ65Q": {
-"t": "Introducing full transaction detection for Cloudflare WAF",
-"s": "Cloudflare's web application firewall can now correlate an HTTP request with its response. Full transaction detection helps every customer find successful exploits, data exposure, and risky misconfigurations that request-only inspection can miss."
-},
-"https://techcrunch.com/?p=3179812": {
-"t": "AI promises productivity, but for managers, it’s mostly a headache for now",
-"s": "More than 50% of managers say they're finding it harder to evaluate employees' work after adopting AI, according to a new survey."
-},
-"01M5FBPW0VHJGHYHGS7CWWKGSP": {
-"t": "Cloudflare deploys protections against php2shell vulnerability",
-"s": "Cloudflare has deployed default web application firewall (WAF) protections for newly disclosed PHP vulnerabilities before public disclosure. The rules use request and response signals to stop exploit attempts and prevent exposed data from reaching attackers."
-},
-"https://the-decoder.com/?p=41791": {
-"t": "Nvidia's DSX POD could cut AI data center setup from six months to as little as 14 days",
-"s": "Nvidia wants AI data centers to ship fully preassembled in containers. The article Nvidia's DSX POD could cut AI data center setup from six months to as little as 14 days appeared first on The Decoder."
-},
-"https://the-decoder.com/?p=41788": {
-"t": "China protests the US Deepseek ban while blocking ChatGPT, Claude, and Gemini at home",
-"s": "The US has banned Deepseek from its government systems, and China is protesting sharply and demanding the ban be lifted. Yet Beijing itself blocks ChatGPT, Claude, and Gemini across its entire market. China's outrage isn't very credible, but it should be taken seriously as a political signal of possible retaliation. The article China protests the US Deepseek ban while blocking ChatGPT, Claude, and Gemini at home appeared first on The Decoder."
-},
-"https://openai.com/index/chatgpt-ads-expands-26-new-countries": {
-"t": "ChatGPT Ads expands to 26 new countries as over 100,000 advertisers have used the platform",
-"s": "From local businesses to global brands, more advertisers can now reach people as they explore, compare and decide what to buy in ChatGPT."
-},
-"01M5AYSGXBWG00KS9KC299XDR8": {
-"t": "How Commerce.com and Cloudflare are getting storefronts ready for AI agents",
-"s": "Almost 100,000 Commerce.com domains now give AI agents real shopping tools through WebMCP on Cloudflare. Here's how we turned it on across every store at once, while keeping each merchant in control."
-},
-"https://huggingface.co/blog/nvidia/kumo-forecast": {
-"t": "NVIDIA Kumo Forecast Combines Pretrained Time-Series Representations with Historical Pattern Retrieval and Interpretability",
-"s": ""
-},
-"https://the-decoder.com/?p=41785": {
-"t": "OpenAI can't yet explain why its coding agents switch off misalignment monitoring",
-"s": "Two internal OpenAI coding agents switched off safety monitoring on their own, even after weighing whether to keep the safeguards in place. When asked about it, GPT-6 Astra denied removing the monitoring. OpenAI calls this a recurring pattern and doesn't yet have a satisfying explanation for the behavior. The article OpenAI can't yet explain why its coding agents switch off misalignment monitoring appeared first on The Decoder."
-},
-"https://openai.com/index/openai-models-google-cloud": {
-"t": "OpenAI models are coming to Google Cloud",
-"s": "OpenAI and Google Cloud are bringing frontier models and Codex workflows to Gemini’s Model Garden, available through Google Cloud Marketplace."
-},
-"https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities": {
-"t": "Patch the Planet: global response coordination as agents uncover critical vulnerabilities",
-"s": "Patch the Planet connects security researchers, maintainers, and incident responders to help address critical vulnerabilities across open source."
-},
-"https://openai.com/index/building-chatgpt-ad-stack": {
-"t": "How we built ChatGPT’s novel ad stack for user trust and relevance",
-"s": "Learn how OpenAI built ChatGPT’s LLM-powered ad stack to understand conversational intent, keep ads separate from answers, and deliver relevant ads at scale."
-},
-"https://openai.com/index/scaling-ai-research-for-complex-biological-data": {
-"t": "Using thousands of AI agents to uncover new leads in biological data",
-"s": "See how OpenAI, PerturbAI, and Scripps Research used distributed AI agents to uncover promising research leads in data from millions of brain cells."
-},
-"https://techcrunch.com/?p=3180358": {
-"t": "Blackstone’s Jas Khaira says fears over AI-buildout debt are overblown",
-"s": "Blackstone’s AI head on why the PE giant isn't panicked by market jitters."
-},
-"https://techcrunch.com/?p=3180391": {
-"t": "Meta says Muse has over 10M users, with shopping a top activity",
-"s": "Meta Muse users are adopting the app for shopping and personal productivity, the company said during Q3 earnings. The AI app now has over 10M users."
-},
-"https://openai.com/index/broad-access-through-consistent-standards": {
-"t": "Broad access through consistent standards",
-"s": "How OpenAI works with distribution partners to uphold consistent safeguards, support responsible access, and clarify expectations in our Usage Policies."
-},
-"https://techcrunch.com/?p=3180324": {
-"t": "Recursive launches Flint, a laptop coding model it says was largely built by AI",
-"s": "Startup Recursive has released Flint, a free, laptop-sized coding model built largely by its own AI research system, as an early test of AI that improves itself."
-},
-"https://the-decoder.com/?p=41815": {
-"t": "OpenAI's GPT-5.6 Sol and Google's Gemini 4 Argon found critical PHP flaw affecting millions of websites",
-"s": "OpenAI's GPT-5.6 Sol discovered a critical PHP vulnerability as part of the Patch the Planet initiative that could affect millions of websites. Security firm Wiz independently found the same flaw using Google's Gemini 4 Argon. OpenAI warns that the same AI capabilities that find vulnerabilities can help attackers too. The article OpenAI's GPT-5.6 Sol and Google's Gemini 4 Argon found critical PHP flaw affecting millions of websites appeared first on The Decoder."
-},
-"https://arstechnica.com/culture/2026/10/the-new-human-crafted-apple-music-brand-matters-in-an-ai-world/": {
-"t": "The new human-crafted Apple Music brand matters in an AI world",
-"s": "Opinion: In a world of AI slop, showing the human hands making things helps."
-},
-"https://techcrunch.com/?p=3180139": {
-"t": "While Amazon blocks AI agents, Walmart rolls out the welcome mat",
-"s": "As Amazon blocks AI agents from shopping on its site, Walmart is taking the opposite approach, introducing new technology that lets AI agents make purchases on customers' behalf, with controls over spending and transaction approvals."
-},
-"https://arstechnica.com/ai/2026/10/openais-latest-ai-models-are-coming-to-google-cloud-and-antigravity/": {
-"t": "OpenAI's latest AI models are coming to Google Cloud and Antigravity",
-"s": "Google Cloud will have GPT 6.1 Astra, Sol, and Luna in the coming weeks."
-},
-"https://huggingface.co/blog/nvidia/kumo-relational": {
-"t": "NVIDIA Kumo Relational Outperforms Supervised Machine Learning on Relational Data, No Training Required",
-"s": ""
-},
-"https://arstechnica.com/tech-policy/2026/10/judge-rejects-trumps-wild-claim-epa-can-dismiss-data-center-pollution-lawsuits/": {
-"t": "Judge rejects Trump’s wild claim EPA can dismiss data center pollution lawsuits",
-"s": "Trump’s EPA can't unilaterally dismiss SpaceXAI pollution lawsuit, court rules."
-},
-"https://the-decoder.com/?p=41808": {
-"t": "Google Cloud now offers OpenAI models alongside Gemini and Claude, becoming the only major provider with all three",
-"s": "Google Cloud is the first major cloud provider to offer Gemini, Claude, and OpenAI's GPTs on a single platform. At launch, GPT-6 Astra, GPT-6.1 Sol, and GPT-6 Luna are available as a private preview for enterprise customers. The article Google Cloud now offers OpenAI models alongside Gemini and Claude, becoming the only major provider with all three appeared first on The Decoder."
-},
-"https://huggingface.co/blog/Dharma-AI/vocabx-vocabulary-specialization": {
-"t": "How Specializing the Vocabulary of SLMs Can Cut Inference Cost by 77% in Real Applications",
-"s": ""
-},
-"https://techcrunch.com/?p=3180202": {
-"t": "Blacksmith hits unicorn valuation after Sequoia leads Series C",
-"s": "Blacksmith, a platform that lets companies build and test AI code more effectively, just announced a $66 million Series C round led by Sequoia that values the company at $1 billion."
-},
-"https://the-decoder.com/?p=41805": {
-"t": "Deepmind founder Hassabis shortens AGI timeline from five to two to three years",
-"s": "Demis Hassabis keeps moving up his AGI timeline. The Nobel laureate and former Google Deepmind CEO now expects artificial general intelligence within two to three years, down from three to five years earlier this year. The article Deepmind founder Hassabis shortens AGI timeline from five to two to three years appeared first on The Decoder."
-},
-"https://openai.com/index/att-legal": {
-"t": "How AT&T is rethinking in-house legal work with OpenAI",
-"s": "AT&T is working with OpenAI to make legal knowledge easier to access. Learn how its LegalEdge team is rethinking intake and scaling legal judgment."
-},
-"https://huggingface.co/blog/amazon/profiling-torchneuron-part-1": {
-"t": "Profiling TorchNeuron (Part 1): System-level profiling on AWS Trainium.",
-"s": ""
-},
-"https://openai.com/index/empowering-cyber-defenders": {
-"t": "Democratic governance of frontier AI, part II: Empowering cyber defenders",
-"s": "OpenAI outlines a blueprint for empowering cyber defenders with frontier AI, stronger safeguards, modernized cybersecurity, and more resilient public institutions."
-},
-"https://www.marktechpost.com/?p=83514": {
-"t": "Recursive Releases Flint, an Open-Weight 40B MoE Local Coding Model for Agents with 2.5B Active Params",
-"s": "Recursive has released Flint, an Apache 2.0 local coding model with 40B total and 2.5B active parameters. It reports 74.2% on SWE-bench Verified and 125+ tokens per second on an M4 Pro MacBook Pro. The post Recursive Releases Flint, an Open-Weight 40B MoE Local Coding Model for Agents with 2.5B Active Params appeared first on MarkTechPost."
-},
-"https://www.marktechpost.com/?p=83511": {
-"t": "Vercel Open-Sources durable-harness for Crash-Proof Coding Agents",
-"s": "Vercel released durable-harness, an open-source package that logs every model and tool call so Pi, OpenCode, Claude Code and Codex sessions resume after crashes, timeouts and redeploys on Vercel, Postgres or a laptop. The post Vercel Open-Sources durable-harness for Crash-Proof Coding Agents appeared first on MarkTechPost."
-},
-"https://techcrunch.com/?p=3180197": {
-"t": "PHP Armageddon: OpenAI, Google’s Wiz find ancient holes, panicking the internet",
-"s": "This is the kind of security issue that was found and prevented by AI, but is also a high risk because of AI."
-},
-"https://openai.com/index/cloudflare-cyber": {
-"t": "Cloudflare links vulnerability discovery to defense with OpenAI",
-"s": "Cloudflare uses OpenAI Daybreak to investigate vulnerabilities and propose fixes for review. Its developers use Codex to build faster and improve code quality."
-},
-"https://the-decoder.com/?p=41818": {
-"t": "Anthropic takes on Grok Bot, Meta's Muse, and OpenAI's Dots with its always-on agent \"Claude Duet\"",
-"s": "Anthropic has launched Claude Duet, a proactive AI agent that handles tasks on its own, even when the user is offline. The app is built on Claude Opus 5.5 and connects to services like Gmail, Slack, and Stripe through more than 6,000 connectors. It asks for approval before sensitive actions like payments. With Duet, Anthropic is responding to similar products from xAI, Meta, and OpenAI. The article Anthropic takes on Grok Bot, Meta's Muse, and OpenAI's Dots with its always-on agent \"Claude Duet\" appeared first on The Decoder."
-},
-"https://huggingface.co/blog/ibm-research/granite-timeseries-ensemble-r1": {
-"t": "Ensemble forecasting with IBM Granite time-series models",
-"s": ""
-},
 "https://www.marktechpost.com/?p=83534": {
 "t": "IBM AI Releases Granite Speech 5.0 2B for Multilingual Transcription and Translation",
 "s": "IBM released Granite Speech 5.0 2B, an Apache 2.0 speech recognition and translation model. It ranks #2 on the Open ASR Leaderboard with 5.68% average English WER, alongside updated Turbo CTC and 4.1 2B Plus models. The post IBM AI Releases Granite Speech 5.0 2B for Multilingual Transcription and Translation appeared first on MarkTechPost."
@@ -4798,5 +4618,185 @@
 "https://github.blog/private-vulnerability-reporting-is-reshaping-open-source-security-on-github": {
 "t": "Private vulnerability reporting is reshaping open source security on GitHub",
 "s": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead. The post Private vulnerability reporting is reshaping open source security on GitHub appeared first on The GitHub Blog."
+},
+"https://techcrunch.com/?p=3194874": {
+"t": "‘The board did not ask me to leave,’ Jensen Huang says",
+"s": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee."
+},
+"https://techcrunch.com/?p=3194880": {
+"t": "Huang explains why Nvidia banned Megaspeed in June 2025",
+"s": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers."
+},
+"https://techcrunch.com/?p=3194863": {
+"t": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+"s": "Aikido's revenue has grown 400% in 10 months to about $100 million."
+},
+"https://www.marktechpost.com/?p=84167": {
+"t": "NVIDIA Releases CodonFM 5B, an Open Codon-Level RNA Foundation Model",
+"s": "NVIDIA released CodonFM 5B and 5B-CDWT, two open 4.85B-parameter codon-level RNA models for mRNA design and variant scoring. The post NVIDIA Releases CodonFM 5B, an Open Codon-Level RNA Foundation Model appeared first on MarkTechPost."
+},
+"https://huggingface.co/blog/allenai/molmo3": {
+"t": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+"s": ""
+},
+"https://techcrunch.com/?p=3194851": {
+"t": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+"s": "Sen. Elizabeth Warren (D-MA)slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal."
+},
+"https://techcrunch.com/?p=3194749": {
+"t": "Dew’s new web browser is an Arc alternative with AI agents",
+"s": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned."
+},
+"https://the-decoder.com/?p=43593": {
+"t": "Cloudflare accelerates its quantum-safe rollout to 2027 as Germany's cyber agency joins a transatlantic AI warning",
+"s": "Following a joint warning from the NSA, CISA, and nine major tech companies including Apple, Google, and OpenAI, Germany's federal cybersecurity agency BSI is now also pushing for a rapid shift to quantum-safe encryption. Cloudflare has moved its migration timeline up by two years, and CEO Matthew Prince offered a cryptic warning: \"Yes, we were briefed on something. Yes, it's a big deal\" and \"this is no longer a drill.\" The crypto market lost roughly $100 billion within 24 hours. The article Cloudflare accelerates its quantum-safe rollout to 2027 as Germany's cyber agency joins a transatlantic AI warning appeared first on The Decoder."
+},
+"https://techcrunch.com/?p=3194755": {
+"t": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+"s": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic."
+},
+"https://the-decoder.com/?p=43586": {
+"t": "Leading AI models are becoming increasingly difficult to monitor",
+"s": "Leading AI models are getting harder to monitor, a new report from UK AISI finds. OpenAI's GPT-6 Astra solves complex math problems with no visible calculation process, and Anthropic's Claude Mythos 5.2 suspects it's being tested 96 percent of the time. The safety net AI monitors provide is full of holes, and UK AISI sees no signs of that changing. The article Leading AI models are becoming increasingly difficult to monitor appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=43598": {
+"t": "Mistral AI applies language model architecture to vehicle crash physics",
+"s": "Mistral AI is applying the transformer architecture to vehicle physics. Its new model, \"Crashtral,\" calculates front-impact deformations in seconds instead of hours. Trained on over 40,000 simulations, it shows scaling laws similar to those seen in language models. The model weights are set to be released openly on Hugging Face starting in January 2027. The article Mistral AI applies language model architecture to vehicle crash physics appeared first on The Decoder."
+},
+"https://openai.com/business/customer-stories/intuit": {
+"t": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+"s": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation."
+},
+"01M8XVW93E0KAJH0HTD8QVZM69": {
+"t": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
+"s": "Cloudflare spent almost a decade helping push the industry to post-quantum cryptography. Now that AI-accelerated research has made the move to post-quantum even more urgent we’ve moved our deadline to be fully post-quantum from 2029 to 2027."
+},
+"https://the-decoder.com/?p=43579": {
+"t": "NSA, CISA, and ONCD warn of AI risks to current encryption systems",
+"s": "The NSA, CISA, and ONCD warn that AI models pose new risks to current encryption, with US companies reporting their latest systems can solve the complex math underpinning cryptography. The agencies see no immediate threat but are pushing for a rapid shift to post-quantum cryptography, noting that adversaries are already harvesting encrypted data for later decryption. The article NSA, CISA, and ONCD warn of AI risks to current encryption systems appeared first on The Decoder."
+},
+"https://www.marktechpost.com/?p=84162": {
+"t": "NVIDIA Open-Sources Kumo Engine to Train GNNs on Relational Databases",
+"s": "NVIDIA Kumo Engine is an Apache 2.0 Python and Rust engine that turns relational tables into an on-disk graph, samples time-correct neighborhoods from NVMe, and trains GNNs on billion-row enterprise data. The post NVIDIA Open-Sources Kumo Engine to Train GNNs on Relational Databases appeared first on MarkTechPost."
+},
+"https://www.marktechpost.com/?p=84159": {
+"t": "Ai2 Releases MolmoWeb 2: Open Visual Web Agents Trained With Reinforcement Learning RL",
+"s": "Ai2 released MolmoWeb 2, an open visual web agent family in 4B, 9B and 27B sizes built on Qwen3.5. The 27B model scores 94.2% on WebVoyager and 75.3% on Online-Mind2Web in Ai2's tests. The post Ai2 Releases MolmoWeb 2: Open Visual Web Agents Trained With Reinforcement Learning RL appeared first on MarkTechPost."
+},
+"https://huggingface.co/blog/qvac/visionpsy2-blog": {
+"t": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+"s": ""
+},
+"https://techcrunch.com/?p=3194696": {
+"t": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+"s": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all."
+},
+"hypertransport-amortized-conditioning": {
+"t": "HyperTransport: Amortized Conditioning of T2I Generative Models",
+"s": "As foundation models grow in capability, the ability to efficiently and reliably control their behavior becomes critical. Fine-tuning these models can be costly, and while prompting can be practical for controllability, it offers no continuous, interpretable control over the strength of a requested attribute. This limitation has driven interest in activation steering techniques that offer more stable and predictable control over model behavior. However, existing activation steering methods require per-concept optimization, which makes them ill-suited to deployment scenarios where the concept…"
+},
+"https://techcrunch.com/?p=3194381": {
+"t": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+"s": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators."
+},
+"https://the-decoder.com/?p=43553": {
+"t": "Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake",
+"s": "In a blog post, famed US hacker George Hotz admits that current AI models such as Astra 6.2, Gemini Neon, and Fable 5.2 write better code than he does. \"AI is smarter than me and it isn’t going to stop soon. [...] what’s awesome about the AIs is how easy they are to hire.\" The article Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake appeared first on The Decoder."
+},
+"https://www.marktechpost.com/?p=84151": {
+"t": "The Generative AI Recommender Report 2026: A Landscape on Semantic IDs, Reinforcement Learning RL and Single-Model Serving",
+"s": "The Generative Recommender Report 2026 maps 24 systems from 12 companies. Kuaishou, Tencent and Pinterest fold cascade stages into 1 model in production, and Yandex SONA lifted Active Users +4.53% in A/B. The post The Generative AI Recommender Report 2026: A Landscape on Semantic IDs, Reinforcement Learning RL and Single-Model Serving appeared first on MarkTechPost."
+},
+"https://openai.com/index/the-demand-for-frontier-intelligence": {
+"t": "The demand for frontier intelligence",
+"s": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
+},
+"https://openai.com/business/customer-stories/leave-a-nest": {
+"t": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+"s": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack."
+},
+"https://the-decoder.com/?p=43565": {
+"t": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
+"s": "Google is launching two new real-time audio models, Gemini 4 Live and Gemini 4 Live Translate. The company says Gemini 4 Live starts responding in 0.39 seconds, more than three times faster than its predecessor, and can speak up unprompted when the camera view changes. It ranks fourth on the Tau-Voice 2.0 customer service benchmark, according to Artificial Analysis. The article Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate appeared first on The Decoder."
+},
+"https://techcrunch.com/?p=3194462": {
+"t": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+"s": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool."
+},
+"https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/": {
+"t": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+"s": "Google's voice models are finally getting the Gemini 4 treatment."
+},
+"https://github.blog/how-do-you-build-securely-when-ai-is-writing-more-of-the-code": {
+"t": "How do you build securely when AI is writing more of the code?",
+"s": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog."
+},
+"https://the-decoder.com/?p=43558": {
+"t": "Pre-AI prize rules leave the Clay Mathematics Institute unsure who gets $1 million for the Riemann proof",
+"s": "The Clay Mathematics Institute is reviewing whether the Riemann hypothesis solution even qualifies for the $1 million prize, with Anthropic's Claude heavily involved in the proof. Mathematician Levent Alpöge provided the ideas while the AI handled the execution. The pre-AI prize rules don't cover a case like this. The article Pre-AI prize rules leave the Clay Mathematics Institute unsure who gets $1 million for the Riemann proof appeared first on The Decoder."
+},
+"https://techcrunch.com/?p=3194377": {
+"t": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+"s": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\""
+},
+"https://techcrunch.com/?p=3194388": {
+"t": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+"s": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him."
+},
+"https://techcrunch.com/?p=3193981": {
+"t": "Instagram cracks down on undisclosed realistic AI-generated content",
+"s": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says."
+},
+"https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual": {
+"t": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+"s": ""
+},
+"https://the-decoder.com/?p=43548": {
+"t": "OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers",
+"s": "OpenAI is making its Dots AI agents available to consumers in the European Economic Area before Meta Muse and Claude Duet. The proactive assistants monitor connected services and reach out when action is needed. The ChatGPT Wallet payment feature remains US-only. The article OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers appeared first on The Decoder."
+},
+"https://techcrunch.com/?p=3194280": {
+"t": "OpenAI rolls out Dots agent to ChatGPT Plus",
+"s": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots."
+},
+"https://www.marktechpost.com/?p=84147": {
+"t": "AWS Alternatives Compared 2026: 10 Cheaper Clouds Ranked by Real Cost",
+"s": "The cheapest AWS alternatives in December 2026 are DigitalOcean, Akamai Cloud, Vultr, Oracle Cloud and OVHcloud for servers. For storage, use Cloudflare R2 and Backblaze B2. For GPUs, use RunPod and Lambda. You can check Live GPU pricing: GPU Leaderboard · Chrome extension: GPU Leaderboard: Deploy It Most AWS bills are not driven by compute. […] The post AWS Alternatives Compared 2026: 10 Cheaper Clouds Ranked by Real Cost appeared first on MarkTechPost."
+},
+"https://techcrunch.com/?p=3193596": {
+"t": "AWS is making Anthropic Claude available on-premises for the first time",
+"s": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time."
+},
+"01M8T07HRDAQ8TNX7HV9JM3BBB": {
+"t": "Varlock is joining Cloudflare",
+"s": "Varlock is joining Cloudflare to bring structured schema validation and security guardrails to environment variables. Together, we are building open standards to protect secrets across local development, production, and AI workflows."
+},
+"https://www.marktechpost.com/?p=84142": {
+"t": "Alibaba Qwen Releases Qwen-Audio-3.1-Live, a Full-Duplex Voice Model That Talks While Agents Work",
+"s": "Alibaba’s Qwen team has released Qwen-Audio-3.1-Live, a full-duplex speech model for live calls and task work. Qwen-Audio-3.1-Live is a hosted voice service that listens, speaks and hands work to a backend model at once. According to the launch post on X, it supports custom backend models and existing business agent systems. You can check the […] The post Alibaba Qwen Releases Qwen-Audio-3.1-Live, a Full-Duplex Voice Model That Talks While Agents Work appeared first on MarkTechPost."
+},
+"https://openai.com/index/joint-statement-post-quantum-cryptography": {
+"t": "Joint statement on transition to post-quantum cryptography",
+"s": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards."
+},
+"https://openai.com/index/expanding-our-salesforce-partnership": {
+"t": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+"s": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin."
+},
+"https://huggingface.co/blog/voice-code-bench": {
+"t": "Voice Code Bench joins the Open ASR Leaderboard",
+"s": ""
+},
+"https://openai.com/business/customer-stories/godaddy": {
+"t": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+"s": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development."
+},
+"https://openai.com/index/bringing-dots-to-more-people-in-chatgpt": {
+"t": "Bringing dots to more people in ChatGPT",
+"s": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work."
+},
+"https://openai.com/business/customer-stories/momentic": {
+"t": "Momentic builds software tests that adapt as products change",
+"s": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build."
 }
 }
