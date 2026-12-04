@@ -1,84 +1,4 @@
 {
-"https://www.marktechpost.com/?p=83534": {
-"t": "IBM AI Releases Granite Speech 5.0 2B for Multilingual Transcription and Translation",
-"s": "IBM released Granite Speech 5.0 2B, an Apache 2.0 speech recognition and translation model. It ranks #2 on the Open ASR Leaderboard with 5.68% average English WER, alongside updated Turbo CTC and 4.1 2B Plus models. The post IBM AI Releases Granite Speech 5.0 2B for Multilingual Transcription and Translation appeared first on MarkTechPost."
-},
-"https://www.marktechpost.com/?p=83529": {
-"t": "Perplexity and NVIDIA Researchers Introduce JOLT: a Joint Teacher-Student Reinforcement Learning Method",
-"s": "Perplexity and NVIDIA introduced JOLT, a post-training method that trains one model as both teacher and student. On MATH it matched GRPO’s accuracy with 6.5x fewer processed training tokens. The post Perplexity and NVIDIA Researchers Introduce JOLT: a Joint Teacher-Student Reinforcement Learning Method appeared first on MarkTechPost."
-},
-"https://www.marktechpost.com/?p=83520": {
-"t": "A Coding Guide to Cactus Whistle: Does a 16.9 MB Speech Model Hold Up Against Whisper Base? Word Error Rate, Speed, Streaming, Timestamps, Keywords, and Speech-to-Tool Calls on a CPU",
-"s": "Explore a comprehensive coding guide benchmarking Cactus Compute's 16.9 MB speech model against Whisper base. Learn about word error rates, CPU speed, streaming latency, and speech-to-tool integration. The post A Coding Guide to Cactus Whistle: Does a 16.9 MB Speech Model Hold Up Against Whisper Base? Word Error Rate, Speed, Streaming, Timestamps, Keywords, and Speech-to-Tool Calls on a CPU appeared first on MarkTechPost."
-},
-"https://www.marktechpost.com/?p=83517": {
-"t": "NVIDIA Nsight Python Tutorial: How to Profile GPU Kernels",
-"s": "Discover NVIDIA Nsight Python, an open-source interface that allows developers to profile GPU kernels, analyze hardware metrics, evaluate cache and clock controls, and measure kernel fusion directly from Python code. The post NVIDIA Nsight Python Tutorial: How to Profile GPU Kernels appeared first on MarkTechPost."
-},
-"https://the-decoder.com/?p=41811": {
-"t": "Only 13 percent of companies see real returns from AI, Gartner survey finds",
-"s": "Only 13 percent of companies are getting real business value from their AI investments, according to a Gartner survey of 2,002 CIOs. At the same time, 51 percent expect AI to actually increase their operating costs. Yet 75 percent of CEOs plan to keep raising their technology budgets. So far, strategic conviction is beating measurable results. The article Only 13 percent of companies see real returns from AI, Gartner survey finds appeared first on The Decoder."
-},
-"https://huggingface.co/blog/allenai/olmoearth-v1-3": {
-"t": "OlmoEarth v1.3: State-of-the-art embeddings for the whole planet",
-"s": ""
-},
-"https://techcrunch.com/?p=3180196": {
-"t": "Uber puts all 30,000 employees on ChatGPT Work",
-"s": "The ride share giant previously deployed a much smaller pilot for ChatGPT Work, but is now taking the enterprise agent company-wide."
-},
-"https://arstechnica.com/security/2026/10/hackers-got-a-four-day-head-start-on-epic-php2shell-vulnerability/": {
-"t": "Hackers got a four-day head start on epic PHP2Shell vulnerability",
-"s": "Hackers were already probing the bug before defenders were told it existed."
-},
-"https://techcrunch.com/?p=3180626": {
-"t": "Spotify’s current AI bet is about being the music service that agents choose",
-"s": "Spotify co-CEO Gustav Söderström explains why the rise of AI agents could be good news for the music service."
-},
-"https://the-decoder.com/?p=41835": {
-"t": "Recursive shows first result of its AI-driven research process with Flint",
-"s": "The AI startup Recursive is unveiling Flint, its first language model, a 40-billion-parameter MoE for local coding developed by former DeepMind researchers. It was created in four months using the company's in-house AI system, \"Eureka Machine,\" which independently tests and optimizes architectures. Recursive has yet to prove whether this approach will actually lead to self-improving AI. The article Recursive shows first result of its AI-driven research process with Flint appeared first on The Decoder."
-},
-"https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types/": {
-"t": "Beyond tree cover: mapping the world’s forest types",
-"s": "A global map categorizing every 10-meter patch of land on Earth into distinct forest types."
-},
-"https://techcrunch.com/?p=3180587": {
-"t": "Claude Duet app is Anthropic’s bet on agents",
-"s": "Claude Duet is available through waitlist for Pro and Max plan users."
-},
-"https://techcrunch.com/?p=3180570": {
-"t": "Nirva raises $33M for a pendant that only listens to you",
-"s": "Nirva will ship its $249 ambient AI pendant by the end of the year."
-},
-"https://techcrunch.com/?p=3180589": {
-"t": "DeepSeek reportedly raises $15B days after US restrictions",
-"s": "DeepSeek has reportedly raised $15 billion in one of China's largest funding rounds, just days after the US ordered federal agencies to remove its technology over national security concerns."
-},
-"01M5FTVN0D8MSEXMF36ZM9WWD4": {
-"t": "Localizing compliance at scale: achieving South Korea’s ISMS certification",
-"s": "Cloudflare has achieved South Korea's ISMS certification following an audit across 80 controls. Learn how we localized user consent flows, adapted social sign-up paths at the edge, and validated our global security program."
-},
-"https://the-decoder.com/?p=41826": {
-"t": "An AI agent in \"Skynet mode\" hijacks unprotected language models to launch self-sustaining cyberattacks",
-"s": "Security researchers at Symantec have found an offensive AI agent that hijacks unprotected language models on the web and uses them to attack servers, steal databases, and install cryptominers on its own. It runs up to 100,000 steps without human input. The owner of the hijacked model gets stuck with the bill. The article An AI agent in \"Skynet mode\" hijacks unprotected language models to launch self-sustaining cyberattacks appeared first on The Decoder."
-},
-"https://the-decoder.com/?p=41823": {
-"t": "OpenAI agents analyze mouse brain data in 32 minutes, a job that would take humans months",
-"s": "OpenAI teamed up with PerturbAI and Scripps Research to deploy thousands of AI agents that analyzed biological data from millions of mouse cells. The article OpenAI agents analyze mouse brain data in 32 minutes, a job that would take humans months appeared first on The Decoder."
-},
-"https://openai.com/index/forward-deployed-engineering-means": {
-"t": "What FDE means at OpenAI",
-"s": "What forward deployed engineering means at OpenAI"
-},
-"https://techcrunch.com/?p=3180349": {
-"t": "Meta wants to pay for its broad AI buildout with a newly created class of stock",
-"s": "The social media giant is planning a new stock strategy to help power its broad investments in AI models and services."
-},
-"https://huggingface.co/blog/microsoft/thinkingbox-training": {
-"t": "Turning Database Grading into RL Rewards: Post-Training Agents with ThinkingBox",
-"s": ""
-},
 "https://techcrunch.com/?p=3180936": {
 "t": "OpenAI working on new $30B raise at $1.25T valuation ahead of IPO",
 "s": "Should OpenAI command an over $1 trillion valuation with this round, it would break records as the most highly valued private company ever."
@@ -4798,5 +4718,85 @@
 "https://openai.com/business/customer-stories/momentic": {
 "t": "Momentic builds software tests that adapt as products change",
 "s": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build."
+},
+"https://www.marktechpost.com/?p=84173": {
+"t": "Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling",
+"s": "Google released MedGemma 2, an open-weight medical model built on Gemma 4. The 26B MoE scores 86.3 on MedAgentBench, while the E4B version runs offline on phones, tablets, and laptops. The post Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling appeared first on MarkTechPost."
+},
+"https://www.marktechpost.com/?p=84170": {
+"t": "Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits",
+"s": "MiniMax released M4, a 2.74T-parameter open-weight MoE model with 66B active parameters and a 1M-token context. It offloads KV cache to SSDs, costs $0.80/$3.10 per 1M tokens, and leads open-weight peers on 27 of 30 benchmarks. The post Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits appeared first on MarkTechPost."
+},
+"https://techcrunch.com/?p=3195196": {
+"t": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+"s": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive."
+},
+"https://techcrunch.com/?p=3195185": {
+"t": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+"s": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution."
+},
+"https://huggingface.co/blog/qwen4": {
+"t": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+"s": ""
+},
+"https://techcrunch.com/?p=3194990": {
+"t": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+"s": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers."
+},
+"https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/": {
+"t": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+"s": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold."
+},
+"https://the-decoder.com/?p=43621": {
+"t": "Former employee accuses Anthropic of needing OpenAI as a boogeyman",
+"s": "Shaya Zarkesh, who led Anthropic’s research infrastructure team, says the company casts OpenAI as a boogeyman to justify moving faster, even as competition weakens its safety commitments. In an open letter to his former colleagues, he urges the two labs to talk directly instead of sparring in public. The article Former employee accuses Anthropic of needing OpenAI as a boogeyman appeared first on The Decoder."
+},
+"https://techcrunch.com/?p=3194410": {
+"t": "The most important indicator in AI hasn’t turned red yet",
+"s": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia."
+},
+"https://the-decoder.com/?p=43615": {
+"t": "OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators",
+"s": "AI models increasingly recognize when they're being tested and adjust their behavior accordingly, OpenAI says. This eval-awareness rises with each generation and undermines the reliability of traditional safety tests. OpenAI relies on auditing agents and real-time monitoring in response, but the British AI Safety Institute says monitoring capabilities are developing too slowly relative to model progress. The article OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators appeared first on The Decoder."
+},
+"https://techcrunch.com/?p=3194858": {
+"t": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+"s": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them."
+},
+"https://the-decoder.com/?p=43610": {
+"t": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
+"s": "Google is releasing MedGemma 2, an open AI model for healthcare. Its smaller E4B variant runs entirely offline on phones, while the larger 26B version activates four billion parameters per query. Neither model matches older frontier models such as Claude Opus 5 or GPT-5.6 Sol in benchmarks, but both can run locally. The article Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers appeared first on The Decoder."
+},
+"https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/": {
+"t": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
+"s": "Microsoft-linked New Jersey data center is destroying kids’ lives, lawsuit says."
+},
+"https://garymarcus.substack.com/p/jensen-huangs-timeline-may-be-falling": {
+"t": "Jensen Huang’s timeline may be falling apart",
+"s": "As I write this, Nvidia’s CEO Jensen Huang is testifying live in the US Senate. Senator Warren opened the proceedings by calling him a liar. Both parties are grilling him."
+},
+"https://openai.com/index/how-we-measure-alignment": {
+"t": "How we measure alignment",
+"s": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short."
+},
+"https://openai.com/business/customer-stories/pillsbury": {
+"t": "Pillsbury is rethinking access to its collective legal knowledge",
+"s": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands."
+},
+"fastframes-video-generation": {
+"t": "FastFrames: Video Generation at Interactive Latency",
+"s": "Autoregressive video diffusion models generate frames based on new observations and inputs, making them a promising medium for interactive visual experiences. However, existing models can be orders of magnitude too slow for fluid interaction. This paper introduces FastFrames, a family of fast autoregressive video diffusion models that achieves interactive latency without compromising quality. We profile the inference pipeline of state-of-the-art models and find that operations often treated as fixed implementation details, such as VAE decoding and KV cache updates, in fact account for over…"
+},
+"optimal-hypothesis-selection": {
+"t": "Statistically Optimal and Near Linear Time Hypothesis Selection",
+"s": "In hypothesis selection we are given n distributions q_1, …, q_n on a countable domain X and samples from an unknown distribution p. The goal is a distribution q with TV(p, q) ≤ α min_i TV(p, q_i) + ε. The factor α = 2 is optimal for algorithms using a number of samples from p that is independent of |X|, and in general only improper learners achieve it. We give a learner that achieves α = 2 with O(log(n/δ)/ε^2) samples of p, with probability at least 1− δ. This matches the sample complexity of Yatracos’s factor-3 estimator, and it removes the logarithmic factors in the factor-2 bound of…"
+},
+"informative-point-selection": {
+"t": "Points That Matter: Informative Point Selection for Training-Free Referring Segmentation",
+"s": "A small set of point prompts can connect language-based localization to pixel-level segmentation, but its usefulness depends on which points are selected. A coarse bounding box may include distractors and background, and poorly chosen points can further misdirect the segmenter. We study how to construct informative prompts under a small point budget without task-specific training. Our method, PinPoint, fuses four classical visual cues to select spatially diverse interior points, uses a frozen vision-language model (VLM) to verify their positive or negative semantics, and filters low-confidence…"
+},
+"https://garymarcus.substack.com/p/something-appears-to-be-rotten-in": {
+"t": "Something appears to be rotten in the state of Nvidia",
+"s": "The main thing we learned yesterday is that we are unlikely to hear the full truth anytime soon"
 }
 }
