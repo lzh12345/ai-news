@@ -1,72 +1,4 @@
 {
-"https://techcrunch.com/?p=3180936": {
-"t": "OpenAI working on new $30B raise at $1.25T valuation ahead of IPO",
-"s": "Should OpenAI command an over $1 trillion valuation with this round, it would break records as the most highly valued private company ever."
-},
-"https://techcrunch.com/?p=3180727": {
-"t": "1Password launches a way for AI agents to log in on your behalf without seeing your password",
-"s": "The new feature allows agents to log into a customer's personal accounts while still protecting the private credentials that secure those accounts."
-},
-"https://openai.com/index/decisions-api": {
-"t": "Build more responsive apps with the Decisions API",
-"s": "Fast, focused, low-cost decisions for any application."
-},
-"https://techcrunch.com/?p=3180617": {
-"t": "Canva releases its first image generation model",
-"s": "Canva is making its new image model available to all users, promising better, more customizable performance at lower costs."
-},
-"https://techcrunch.com/?p=3180667": {
-"t": "OpenAI makes its Jev competitor widely available as decision model competition heats up",
-"s": "OpenAI is launching its decision model to the world. Can it compete with the original Jev?"
-},
-"https://techcrunch.com/?p=3180761": {
-"t": "Microsoft’s Mustafa Suleyman says its AI outperforms doctors on hard cases as he chases ‘medical superintelligence’",
-"s": "Microsoft’s new AI diagnostic system beat generalist doctors on hard cases, according to a study in Science. But most of the improvement seems to come from the AI models underneath, not from Microsoft’s system itself."
-},
-"https://the-decoder.com/?p=41849": {
-"t": "Major US banks are locking out AI agents that log in with customer credentials",
-"s": "Customers are letting AI agents use their credentials to access accounts at Morgan Stanley, JPMorgan, and other major U.S. banks, sometimes without direct instructions. Morgan Stanley has blocked agents, while other banks are restricting access. Most plan to limit agents to read-only access. The article Major US banks are locking out AI agents that log in with customer credentials appeared first on The Decoder."
-},
-"https://the-decoder.com/?p=41846": {
-"t": "Google's Agent Compute Engine gives every Gemini agent its own hardware-isolated micro virtual machine",
-"s": "With Agent Compute Engine, Google is introducing a runtime environment designed specifically for AI agents, while also expanding the governance capabilities that enable companies to manage agents in cloud, hybrid, and on-premises environments. The article Google's Agent Compute Engine gives every Gemini agent its own hardware-isolated micro virtual machine appeared first on The Decoder."
-},
-"https://www.marktechpost.com/?p=83553": {
-"t": "Liquid AI Launches RIPL, a Real-Time Inference Engine for Sub-50 ms LFMs",
-"s": "Liquid AI released RIPL, a real-time inference engine for its LFM models. On one B200, LFM2.5-1.2B on RIPL showed 14.4 to 28.4x lower p95 latency than Qwen3.5-0.8B on vLLM. The post Liquid AI Launches RIPL, a Real-Time Inference Engine for Sub-50 ms LFMs appeared first on MarkTechPost."
-},
-"https://github.blog/?p=99645": {
-"t": "How bug bounty sharpens one researcher’s security skills",
-"s": "As Cybersecurity Awareness Month continues, the GitHub Bug Bounty team spotlights @r31n, diving into their research approach, favorite bug classes, and advice for aspiring hackers. The post How bug bounty sharpens one researcher’s security skills appeared first on The GitHub Blog."
-},
-"https://www.marktechpost.com/?p=83549": {
-"t": "Gradium Open-Sources Phonon, a 31M-Parameter On-Device TTS Model Under Apache 2.0",
-"s": "Gradium has open-sourced Phonon, a family of on-device text-to-speech models. The English Phonon 31m ships under Apache 2.0, fits in 64.5 MB, and starts speaking in about 7 ms on a laptop CPU. The post Gradium Open-Sources Phonon, a 31M-Parameter On-Device TTS Model Under Apache 2.0 appeared first on MarkTechPost."
-},
-"https://techcrunch.com/?p=3180678": {
-"t": "Chinese hackers spied on thousands of companies after breaching IT giant ConnectWise",
-"s": "Microsoft points the blame for ConnectWise's breach at a China-aligned hacker, which relied on AI agents to rapidly hack into thousands of its customers."
-},
-"https://www.marktechpost.com/?p=83546": {
-"t": "Cohere Releases Rerank 5 With Passage-Level Context Focus and Calibrated Scores",
-"s": "Cohere Rerank 5 ships in Pro and Fast tiers with a 32K context window, Context Focus passage extraction and calibrated relevance scores. Pro scores 82.2 on BRIGHT and costs $0.05 per 1M tokens. The post Cohere Releases Rerank 5 With Passage-Level Context Focus and Calibrated Scores appeared first on MarkTechPost."
-},
-"https://www.marktechpost.com/?p=83543": {
-"t": "A Developer’s Guide to OmniParseBench: Leaderboard Benchmarks and OCR Testing",
-"s": "Explore how to audit and rebuild Datalab's OmniParseBench, test parser ranking certainty with document-level bootstrapping, and evaluate Tesseract and Indra OCR performance on a custom sample. The post A Developer’s Guide to OmniParseBench: Leaderboard Benchmarks and OCR Testing appeared first on MarkTechPost."
-},
-"https://openai.com/index/uber-chatgpt-work-rollout": {
-"t": "Uber brings ChatGPT Work to all employees with OpenAI",
-"s": "Uber is rolling out ChatGPT Work to more than 30,000 employees, helping teams research, analyze data, create presentations, and complete complex workflows."
-},
-"https://techcrunch.com/?p=3181016": {
-"t": "Left alone with nothing to do, AI agents started playing",
-"s": "MIT researchers marooned 13 AIs on a virtual island, and they responded by inventing games, mourning a lost ring and, eventually, getting better at their jobs."
-},
-"https://www.marktechpost.com/?p=83559": {
-"t": "Google Cloud Launches Agent Compute Engine: A MicroVM per AI Agent",
-"s": "Google Cloud announced Agent Compute Engine, a compute service that gives every AI agent its own hardware-isolated microVM with no credentials inside. It already runs Gemini agents and enters preview in the coming months. The post Google Cloud Launches Agent Compute Engine: A MicroVM per AI Agent appeared first on MarkTechPost."
-},
 "https://www.marktechpost.com/?p=83556": {
 "t": "You.com Launches Inference Router: 12 Open-Weight Models With 99.9% Uptime SLA",
 "s": "You.com launched Inference Router, an OpenAI-compatible API for 12 open-weight models with a 99.9% uptime SLA, zero data retention, 100% US hosting, server-side web search and no platform fee. The post You.com Launches Inference Router: 12 Open-Weight Models With 99.9% Uptime SLA appeared first on MarkTechPost."
@@ -4798,5 +4730,73 @@
 "https://garymarcus.substack.com/p/something-appears-to-be-rotten-in": {
 "t": "Something appears to be rotten in the state of Nvidia",
 "s": "The main thing we learned yesterday is that we are unlikely to hear the full truth anytime soon"
+},
+"https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/": {
+"t": "Ars Live: How to make sure AI benefits society",
+"s": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights."
+},
+"https://the-decoder.com/?p=43680": {
+"t": "World's wealthiest investors are putting AI at the center of their riskiest future bets",
+"s": "According to the UBS Billionaire Ambitions Report, global billionaire wealth rose nearly 25 percent to a record $19.7 trillion. 440 so-called \"moonshot\" billionaires are investing nearly 40 percent of their capital in AI. Their wealth is growing twice as fast as that of billionaires overall, and nearly three-quarters plan to put even more into risky future projects. The article World's wealthiest investors are putting AI at the center of their riskiest future bets appeared first on The Decoder."
+},
+"https://techcrunch.com/?p=3195389": {
+"t": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+"s": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story. and had the opposite effect."
+},
+"https://the-decoder.com/?p=43674": {
+"t": "Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015",
+"s": "Black Forest Labs says FLUX 3.1 Image can generate or edit a 1-megapixel image in three seconds and handle up to 16 megapixels in under 15 seconds. Its two modes start at 1.5 cents per 1-megapixel image. Advertisers can use masks for targeted edits and keep people looking consistent across images. The article Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015 appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=43663": {
+"t": "Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model",
+"s": "Hugging Face's fall report puts open models two to five months behind proprietary rivals on benchmarks. Three of the platform's five most-liked models now come from China, with Alibaba's Qwen3.8-27B in first place. Coding agents created one in seven new repositories in September, and robotics dataset uploads are running at 15 times last year's pace. The article Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=43626": {
+"t": "EU and eight major corporations launch chip and industrial AI push to catch up with the US and China",
+"s": "At the Paris Tech Creators Summit, the EU and eight companies, including ASML, SAP, Siemens, and Mistral, announced eight chip and industrial AI projects. One, an industry-funded chipmaker, expects its first designs by 2028. Funding remains undisclosed, but participants project up to €150 billion in added annual output from 2030 to 2035. The article EU and eight major corporations launch chip and industrial AI push to catch up with the US and China appeared first on The Decoder."
+},
+"https://www.marktechpost.com/?p=84179": {
+"t": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model",
+"s": "Mistral AI released Crashtral, a 1.5B-parameter physics foundation model that predicts full-vehicle frontal crash deformation, stress and plastic strain. Fine-tuning needs 6.8x to 27x fewer simulations than training from scratch. Open weights arrive on Hugging Face in January. The post Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model appeared first on MarkTechPost."
+},
+"https://openai.com/index/expanding-ai-access-california-government": {
+"t": "Expanding AI access for California’s public servants",
+"s": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote."
+},
+"https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model": {
+"t": "Ash: a leading Physical AI model built for the edge",
+"s": ""
+},
+"https://the-decoder.com/?p=43657": {
+"t": "Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures them",
+"s": "AI-generated code will replace insecure human-written code within five to six years and restore stability to cybersecurity, Gates says. But until then, humanity has a problem. The article Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures them appeared first on The Decoder."
+},
+"https://techcrunch.com/?p=3195095": {
+"t": "The biggest obstacle to runaway AI is paying for compute",
+"s": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive."
+},
+"https://the-decoder.com/?p=43647": {
+"t": "Google is forcing websites to upgrade their encryption by March 2027 or face full-screen Chrome warnings",
+"s": "Starting March 15, 2027, Chrome plans to stop trusting certificate chains that use ECDSA P-256 keys in a root or intermediate certificate. Visitors to affected sites will see a full-page warning. Google says the change will speed up the shift to post-quantum cryptography. The NSA, CISA, and Germany’s BSI have warned that AI could put current encryption systems at risk, and tech companies including Anthropic, OpenAI, and Microsoft support the transition. The article Google is forcing websites to upgrade their encryption by March 2027 or face full-screen Chrome warnings appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=43574": {
+"t": "Meta blocks unlabeled AI content from Instagram recommendations as synthetic influencers flood the platform",
+"s": "Meta will block unlabeled, photorealistic AI content on Instagram from recommendations and is expanding its labeling requirement to AI-generated images. Repeat offenders will have their entire profile removed from recommendations. Meta acknowledges, however, that its own detection technology is error-prone. The article Meta blocks unlabeled AI content from Instagram recommendations as synthetic influencers flood the platform appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=43639": {
+"t": "Confidential Anthropic and OpenAI research prompted the call to move to post-quantum cryptography",
+"s": "Unpublished research from OpenAI and Anthropic triggered the latest encryption warnings from US agencies, according to the Financial Times. AI could threaten existing cryptography standards sooner than expected. Widely used RSA-2048 hasn't been affected so far, the paper says, but the NSA asked both companies to pause their research and limit future work to small teams. The article Confidential Anthropic and OpenAI research prompted the call to move to post-quantum cryptography appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=43638": {
+"t": "OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says",
+"s": "OpenAI is missing its internal revenue forecast by nearly 20 percent. Its annualized revenue has stalled at $50 billion, mainly because of GPT-6.2's weak launch. Meanwhile, rival Anthropic raised $81 billion in its IPO. The article OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says appeared first on The Decoder."
+},
+"https://www.marktechpost.com/?p=84176": {
+"t": "Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context",
+"s": "Alibaba's Qwen team released Qwen4-35B-A3B, an Apache 2.0 open-weight MoE model with 3B active parameters, native 1M-token context and text, image and video input. It beats Qwen3.8-27B on 8 charted benchmarks. The post Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context appeared first on MarkTechPost."
+},
+"https://the-decoder.com/?p=43630": {
+"t": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
+"s": "Qwen has released Qwen4-35B-A3B, an open language model with image processing that uses the flagship Qwen4-Max architecture with only 3 billion of its 35 billion parameters active. According to Artificial Analysis, it's the smartest model under 150 billion parameters and costs $0.55 per task, about 6 times less than Qwen3.8-27B. The weights run locally on Ollama, vLLM, and SGLang. The article Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor appeared first on The Decoder."
 }
 }
