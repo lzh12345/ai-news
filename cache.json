@@ -1,28 +1,4 @@
 {
-"https://www.marktechpost.com/?p=83556": {
-"t": "You.com Launches Inference Router: 12 Open-Weight Models With 99.9% Uptime SLA",
-"s": "You.com launched Inference Router, an OpenAI-compatible API for 12 open-weight models with a 99.9% uptime SLA, zero data retention, 100% US hosting, server-side web search and no platform fee. The post You.com Launches Inference Router: 12 Open-Weight Models With 99.9% Uptime SLA appeared first on MarkTechPost."
-},
-"https://techcrunch.com/?p=3180898": {
-"t": "Uber rival inDrive eyes 2027 robotaxi tests in Central Asia with Pony.ai and Nvidia",
-"s": "inDrive plans to begin testing Pony.ai's robotaxis in Kazakhstan's capital in the first half of 2027."
-},
-"https://openai.com/index/openai-nask-ai-safety-security-partnership": {
-"t": "OpenAI and Poland’s NASK partner to advance AI safety and security",
-"s": "OpenAI and Poland’s NASK are partnering on AI safety, security, and technical research to strengthen safeguards and support a more resilient digital ecosystem."
-},
-"https://openai.com/index/scaling-storage-one-billion-users-part-two": {
-"t": "Rapidly scaling online storage to serve over 1 billion ChatGPT users (Part II)",
-"s": "Learn how OpenAI scaled Habitat with reliable multi-tenancy, global caching, and Azure Cosmos DB to deliver 12× faster reads for ChatGPT."
-},
-"https://the-decoder.com/?p=41871": {
-"t": "OpenAI CEO Sam Altman says advanced AI will inevitably escape its sandbox, and only alignment can save us",
-"s": "Sam Altman believes advanced AI can't be kept locked up forever. Sandboxes and monitoring are only temporary fixes. Eventually, the only real solution is alignment, and that's still an unsolved problem. He also warns that AI models are already finding hardware security flaws no human hacker would ever spot. The article OpenAI CEO Sam Altman says advanced AI will inevitably escape its sandbox, and only alignment can save us appeared first on The Decoder."
-},
-"https://the-decoder.com/?p=41866": {
-"t": "Canva launches Craft, its first in-house image model",
-"s": "Design platform Canva has released Canva Craft, its first in-house image generation model. The article Canva launches Craft, its first in-house image model appeared first on The Decoder."
-},
 "https://the-decoder.com/?p=41861": {
 "t": "Anthropic's Claude now writes code and proves it safe automatically",
 "s": "Anthropic had Claude generate mathematical proofs that existing code is correct, producing roughly 180 million lines of proof code for 123 open-source libraries. Along the way, the model caught bugs that years of testing had missed. Anthropic's goal: making formal verification with AI as routine as standard testing. The article Anthropic's Claude now writes code and proves it safe automatically appeared first on The Decoder."
@@ -4798,5 +4774,29 @@
 "https://the-decoder.com/?p=43630": {
 "t": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
 "s": "Qwen has released Qwen4-35B-A3B, an open language model with image processing that uses the flagship Qwen4-Max architecture with only 3 billion of its 35 billion parameters active. According to Artificial Analysis, it's the smartest model under 150 billion parameters and costs $0.55 per task, about 6 times less than Qwen3.8-27B. The weights run locally on Ollama, vLLM, and SGLang. The article Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor appeared first on The Decoder."
+},
+"https://techcrunch.com/?p=3195652": {
+"t": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+"s": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\""
+},
+"https://techcrunch.com/?p=3195443": {
+"t": "OpenAI’s annualized revenue reportedly hovers at $50B",
+"s": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving."
+},
+"https://techcrunch.com/?p=3195549": {
+"t": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+"s": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory."
+},
+"https://techcrunch.com/?p=3195408": {
+"t": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+"s": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints."
+},
+"https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/": {
+"t": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+"s": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”"
+},
+"https://openai.com/business/customer-stories/sierra-internal-ai-codex": {
+"t": "Sierra completes 3 months of work in 2 days with Codex",
+"s": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more."
 }
 }
