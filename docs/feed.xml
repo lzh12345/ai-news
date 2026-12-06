@@ -5,8 +5,48 @@
 <link>https://lzh12345.github.io/ai-news/feed.xml</link>
 <description>外文 AI 资讯经 DeepSeek 自动翻译成中文的聚合源</description>
 <language>zh-CN</language>
-<lastBuildDate>Sun, 06 Dec 2026 01:21:54 +0000</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 12:46:20 +0000</lastBuildDate>
 <atom:link href="https://lzh12345.github.io/ai-news/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Pangram's own CEO says people trust the AI detector more than they should</title>
+<link>https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/</link>
+<guid isPermaLink="false">https://the-decoder.com/?p=43766</guid>
+<pubDate>Sun, 06 Dec 2026 11:44:43 +0000</pubDate>
+<source>the-decoder.com</source>
+<description><![CDATA[【the-decoder.com】Even Pangram CEO Max Spero says the detector isn't perfectly accurate. Its weakest spot is mixed human-AI writing, where it got the classification right only 65 percent of the time in the company's own tests. That's a problem, because mixed writing is likely how most people use AI. The article Pangram's own CEO says people trust the AI detector more than they should appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>AI models may be building Plato's vision of one shared factual world</title>
+<link>https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/</link>
+<guid isPermaLink="false">https://the-decoder.com/?p=43759</guid>
+<pubDate>Sun, 06 Dec 2026 11:10:17 +0000</pubDate>
+<source>the-decoder.com</source>
+<description><![CDATA[【the-decoder.com】Stanford researchers transferred internal signals between 12 language models from eight families without retraining them. A simple mathematical transformation let one model use another's lookup keys and even regain access to facts it had stored. The findings support the hypothesis that all the models tested share a compact, universal space for knowledge. The article AI models may be building Plato's vision of one shared factual world appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up</title>
+<link>https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/</link>
+<guid isPermaLink="false">https://the-decoder.com/?p=43746</guid>
+<pubDate>Sun, 06 Dec 2026 09:57:43 +0000</pubDate>
+<source>the-decoder.com</source>
+<description><![CDATA[【the-decoder.com】An OpenAI AI model reportedly disproved the generalized Poincaré conjecture, another Millennium Prize Problem. One proof approach has already been verified in the formal language Lean. Anthropic researcher Levent Alpöge appears to have reached similar results. The article An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web</title>
+<link>https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/</link>
+<guid isPermaLink="false">https://the-decoder.com/?p=43748</guid>
+<pubDate>Sun, 06 Dec 2026 09:47:05 +0000</pubDate>
+<source>the-decoder.com</source>
+<description><![CDATA[【the-decoder.com】Ai2 trained its DR Tulu 2 research agent in a search environment that cost $17.52 to build instead of paying for a commercial search API. With just 4 billion parameters, the agent beat larger open rivals on nine of 10 tests and finished just behind Qwen3.5-397B, a model 100 times its size. The article A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text</title>
+<link>https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/</link>
+<guid isPermaLink="false">https://www.marktechpost.com/?p=84185</guid>
+<pubDate>Sun, 06 Dec 2026 04:15:25 +0000</pubDate>
+<source>marktechpost.com</source>
+<description><![CDATA[【marktechpost.com】Amazon released Chronos-3, an Apache 2.0 time series foundation model family from 25M to 1.5B parameters. It forecasts zero-shot with 32K context and can be steered with plain-text notes about holidays or launches. The post Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text appeared first on MarkTechPost.<br/><br/><a href="https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/">阅读原文</a>]]></description>
+</item>
 <item>
 <title>OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’</title>
 <link>https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/</link>
@@ -86,38 +126,6 @@
 <pubDate>Sat, 05 Dec 2026 13:32:45 +0000</pubDate>
 <source>the-decoder.com</source>
 <description><![CDATA[【the-decoder.com】As OpenAI and Anthropic debate shared limits on increasingly powerful AI models, Anthropic has followed OpenAI in publishing its internal pretraining loss curve. It cautions that the metric alone can’t capture overall progress. The article Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half</title>
-<link>https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/</link>
-<guid isPermaLink="false">https://the-decoder.com/?p=43699</guid>
-<pubDate>Sat, 05 Dec 2026 13:10:04 +0000</pubDate>
-<source>the-decoder.com</source>
-<description><![CDATA[【the-decoder.com】Chinese AI company Minimax released M4, a new AI model for text and images that matches Kimi K3.1 Pro in benchmarks at less than half the cost, and it runs on Huawei chips. The article Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>OpenAI denies Martin Shkreli's unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption</title>
-<link>https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/</link>
-<guid isPermaLink="false">https://the-decoder.com/?p=43689</guid>
-<pubDate>Sat, 05 Dec 2026 10:50:03 +0000</pubDate>
-<source>the-decoder.com</source>
-<description><![CDATA[【the-decoder.com】Martin Shkreli claims OpenAI reported a proof of P=BQP to US intelligence agencies, a result that could call the security of crypto markets into question. OpenAI researchers Dan Roberts and Mark Chen immediately denied the claim. The unsubstantiated rumors alone could put further pressure on an already battered Bitcoin market and tech stocks. The article OpenAI denies Martin Shkreli's unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>OpenAI's latest AI models can now break into a complex simulated network without any human help</title>
-<link>https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/</link>
-<guid isPermaLink="false">https://the-decoder.com/?p=43523</guid>
-<pubDate>Sat, 05 Dec 2026 10:29:04 +0000</pubDate>
-<source>the-decoder.com</source>
-<description><![CDATA[【the-decoder.com】The UK AI Security Institute spent five months building its toughest simulated network yet. OpenAI’s GPT-6 Astra and GPT-6.2 Astra each breached it on the first try without human help. GPT-6.2 Astra succeeded in all 12 runs. Its fastest took just over five hours and cost about $50. GPT-5.6 Sol failed every time. The article OpenAI's latest AI models can now break into a complex simulated network without any human help appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>Anthropic refuses to give the UK Parliament an unredacted METR safety report</title>
-<link>https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/</link>
-<guid isPermaLink="false">https://the-decoder.com/?p=43684</guid>
-<pubDate>Sat, 05 Dec 2026 10:12:38 +0000</pubDate>
-<source>the-decoder.com</source>
-<description><![CDATA[【the-decoder.com】Anthropic refuses to give the UK Parliament an unredacted version of the METR safety report on AI acceleration, citing trade secrets that could benefit competitors. Committee chair Liam Byrne is requesting the report again on a confidential basis and sees the dispute as evidence that new AI safety laws are needed. The article Anthropic refuses to give the UK Parliament an unredacted METR safety report appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/">阅读原文</a>]]></description>
 </item>
 <item>
 <title>Fantastic ML Discoveries and Where to Find Them</title>
@@ -478,14 +486,6 @@
 <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
 <source>machinelearning.apple.com</source>
 <description><![CDATA[【machinelearning.apple.com】Autoregressive video diffusion models generate frames based on new observations and inputs, making them a promising medium for interactive visual experiences. However, existing models can be orders of magnitude too slow for fluid interaction. This paper introduces FastFrames, a family of fast autoregressive video diffusion models that achieves interactive latency without compromising quality. We profile the inference pipeline of state-of-the-art models and find that operations often treated as fixed implementation details, such as VAE decoding and KV cache updates, in fact account for over…<br/><br/><a href="https://machinelearning.apple.com/research/fastframes-video-generation">阅读原文</a>]]></description>
-</item>
-<item>
-<title>Statistically Optimal and Near Linear Time Hypothesis Selection</title>
-<link>https://machinelearning.apple.com/research/optimal-hypothesis-selection</link>
-<guid isPermaLink="false">optimal-hypothesis-selection</guid>
-<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-<source>machinelearning.apple.com</source>
-<description><![CDATA[【machinelearning.apple.com】In hypothesis selection we are given n distributions q_1, …, q_n on a countable domain X and samples from an unknown distribution p. The goal is a distribution q with TV(p, q) ≤ α min_i TV(p, q_i) + ε. The factor α = 2 is optimal for algorithms using a number of samples from p that is independent of |X|, and in general only improper learners achieve it. We give a learner that achieves α = 2 with O(log(n/δ)/ε^2) samples of p, with probability at least 1− δ. This matches the sample complexity of Yatracos’s factor-3 estimator, and it removes the logarithmic factors in the factor-2 bound of…<br/><br/><a href="https://machinelearning.apple.com/research/optimal-hypothesis-selection">阅读原文</a>]]></description>
 </item>
 </channel>
 </rss>

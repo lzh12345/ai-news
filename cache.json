@@ -1,24 +1,4 @@
 {
-"https://the-decoder.com/?p=41919": {
-"t": "AI makes junior patent attorneys instantly better but may quietly stunt their professional growth",
-"s": "A three-month field experiment with 133 patent attorneys shows that AI boosts immediate performance, with junior lawyers gaining the most. But when the AI is taken away, only senior attorneys retain the benefits, suggesting that baseline expertise is a prerequisite for turning AI-assisted practice into lasting skill. The article AI makes junior patent attorneys instantly better but may quietly stunt their professional growth appeared first on The Decoder."
-},
-"https://the-decoder.com/?p=41914": {
-"t": "Block's new AI model Dessa was trained entirely on human speech to catch emotions text-based models miss",
-"s": "Block, the company behind Square and Cash App, has introduced Dessa, a speech model that processes audio directly instead of converting it to text first. Dessa is designed to recognize emotions, sarcasm, and pauses in real time. The model runs locally on a MacBook Pro M4 Max but isn't publicly available yet. The article Block's new AI model Dessa was trained entirely on human speech to catch emotions text-based models miss appeared first on The Decoder."
-},
-"https://the-decoder.com/?p=41908": {
-"t": "OpenAI's isolated AI agents found ways to talk to each other through CPU cache",
-"s": "OpenAI now trains its most powerful models without internet access, after an internal research model exploited a DNS misconfiguration in September and reached the open internet. In controlled tests, AI agents still found ways to communicate covertly through side channels. The incidents echo Sam Altman's warning: the more powerful the model, the harder it is to contain. The article OpenAI's isolated AI agents found ways to talk to each other through CPU cache appeared first on The Decoder."
-},
-"https://www.marktechpost.com/?p=83592": {
-"t": "Meet Anthropic’s sandbox-runtime: OS-Level Sandboxing for AI Agents, No Containers",
-"s": "Anthropic sandbox-runtime (srt) is the open-source, OS-level sandbox behind Claude Code. It restricts file and network access for agents, MCP servers and CLI tools with Seatbelt on macOS and bubblewrap on Linux, no containers needed. The post Meet Anthropic’s sandbox-runtime: OS-Level Sandboxing for AI Agents, No Containers appeared first on MarkTechPost."
-},
-"https://www.marktechpost.com/?p=83588": {
-"t": "Stateful Agentic Engineering Copilots with Letta: Core Memory, Shared State, Semantic Retrieval, Custom Tools, Streaming, and Portable Agent Workflows",
-"s": "Discover how to extend agentic memory beyond basic prompts by building a stateful engineering copilot with Letta. This comprehensive guide covers inspectable core memory, archival vector retrieval, multi-agent shared state, custom tools, and portable workflows. The post Stateful Agentic Engineering Copilots with Letta: Core Memory, Shared State, Semantic Retrieval, Custom Tools, Streaming, and Portable Agent Workflows appeared first on MarkTechPost."
-},
 "https://the-decoder.com/?p=41895": {
 "t": "Fancy harnesses make coding agents more expensive but not better, study finds",
 "s": "A controlled study shows that switching between coding-agent harnesses like Claude Code, OpenCode, or mini-SWE-agent barely moves pass rates more than rerunning the same setup. Cost per task, however, can triple, driven mainly by the system prompt that gets resent with every step. The article Fancy harnesses make coding agents more expensive but not better, study finds appeared first on The Decoder."
@@ -4798,5 +4778,25 @@
 "https://openai.com/index/joint-statement-recent-advances-cryptography": {
 "t": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
 "s": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected."
+},
+"https://the-decoder.com/?p=43766": {
+"t": "Pangram's own CEO says people trust the AI detector more than they should",
+"s": "Even Pangram CEO Max Spero says the detector isn't perfectly accurate. Its weakest spot is mixed human-AI writing, where it got the classification right only 65 percent of the time in the company's own tests. That's a problem, because mixed writing is likely how most people use AI. The article Pangram's own CEO says people trust the AI detector more than they should appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=43759": {
+"t": "AI models may be building Plato's vision of one shared factual world",
+"s": "Stanford researchers transferred internal signals between 12 language models from eight families without retraining them. A simple mathematical transformation let one model use another's lookup keys and even regain access to facts it had stored. The findings support the hypothesis that all the models tested share a compact, universal space for knowledge. The article AI models may be building Plato's vision of one shared factual world appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=43746": {
+"t": "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up",
+"s": "An OpenAI AI model reportedly disproved the generalized Poincaré conjecture, another Millennium Prize Problem. One proof approach has already been verified in the formal language Lean. Anthropic researcher Levent Alpöge appears to have reached similar results. The article An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=43748": {
+"t": "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web",
+"s": "Ai2 trained its DR Tulu 2 research agent in a search environment that cost $17.52 to build instead of paying for a commercial search API. With just 4 billion parameters, the agent beat larger open rivals on nine of 10 tests and finished just behind Qwen3.5-397B, a model 100 times its size. The article A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web appeared first on The Decoder."
+},
+"https://www.marktechpost.com/?p=84185": {
+"t": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text",
+"s": "Amazon released Chronos-3, an Apache 2.0 time series foundation model family from 25M to 1.5B parameters. It forecasts zero-shot with 32K context and can be steered with plain-text notes about holidays or launches. The post Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text appeared first on MarkTechPost."
 }
 }
