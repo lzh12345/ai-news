@@ -1,32 +1,4 @@
 {
-"https://the-decoder.com/?p=41895": {
-"t": "Fancy harnesses make coding agents more expensive but not better, study finds",
-"s": "A controlled study shows that switching between coding-agent harnesses like Claude Code, OpenCode, or mini-SWE-agent barely moves pass rates more than rerunning the same setup. Cost per task, however, can triple, driven mainly by the system prompt that gets resent with every step. The article Fancy harnesses make coding agents more expensive but not better, study finds appeared first on The Decoder."
-},
-"https://techcrunch.com/?p=3181490": {
-"t": "Block’s new voice model sounds eerily human",
-"s": "Block said that the voice model can run locally on a MacBook M4 Max"
-},
-"https://the-decoder.com/?p=41928": {
-"t": "Three fired OpenAI safety researchers say they were never told what they actually leaked",
-"s": "The three OpenAI safety researchers who were fired, Tomek Korbak, Mikita Balesni, and Jasmine Wang, are publicly pushing back against allegations from their former employer. They deny sharing confidential information and see a connection to their advocacy for AI systems that are easier to scrutinize. The researchers say OpenAI never told them in writing which information they allegedly mishandled. The article Three fired OpenAI safety researchers say they were never told what they actually leaked appeared first on The Decoder."
-},
-"https://techcrunch.com/?p=3181243": {
-"t": "Forced to pick, Grok’s AI model chooses Republicans. OpenAI’s picks Democrats.",
-"s": "A new study found Grok's AI overwhelmingly recommends Republican candidates while OpenAI's GPT favors Democrats, with the two AI models disagreeing in more than 90% of nearly 500 election races."
-},
-"https://the-decoder.com/?p=41950": {
-"t": "Ex-Google CEO Eric Schmidt calls OpenAI and Anthropic modern colonial trading companies",
-"s": "In Foreign Affairs, historian Niall Ferguson, researcher Lisa Klaassen, and former Google CEO Eric Schmidt cast the US and China as AI empires and every other country as a dependency. The race won't be decided by breakthroughs but by who can bankroll it. US corporations alone plan to spend more than $600 billion in 2026. Yet mounting debt, protests against data centers, and a potential chip crisis over Taiwan could stall both superpowers. The article Ex-Google CEO Eric Schmidt calls OpenAI and Anthropic modern colonial trading companies appeared first on The Decoder."
-},
-"https://the-decoder.com/?p=41946": {
-"t": "OpenAI offers discounts up to 90 percent to poach Anthropic's biggest customers",
-"s": "OpenAI is poaching Anthropic's customers with steep discounts. Companies like Rippling, Replit, and DataCamp say they've cut AI costs by up to 90 percent after switching. Anthropic's growth has slowed, but OpenAI is trading its own margins for market share. Chinese rivals like Deepseek are piling on more price pressure. The article OpenAI offers discounts up to 90 percent to poach Anthropic's biggest customers appeared first on The Decoder."
-},
-"https://the-decoder.com/?p=41933": {
-"t": "OpenMobile-2 proves open-source smartphone agents can rival proprietary models",
-"s": "Smartphone agents don't get better by processing more data. They improve by training on as many different apps as possible. The researchers behind OpenMobile-2 built an open training environment with more than 110 applications, including 35 replicas of popular apps. On real Android devices, their model scores highest among open agents, the authors say. The article OpenMobile-2 proves open-source smartphone agents can rival proprietary models appeared first on The Decoder."
-},
 "https://www.marktechpost.com/?p=83601": {
 "t": "Microsoft Open-Sources Agensh: A Multi-Agent Harness for 1,024 Agents",
 "s": "Microsoft Research open-sourced Agensh, a multi-agent harness with no central orchestrator. Self-organizing workers share a Git repo, chat and a findings board, scaling from 1 to 1,024 agents on ProgramBench under a 6-hour budget. The post Microsoft Open-Sources Agensh: A Multi-Agent Harness for 1,024 Agents appeared first on MarkTechPost."
@@ -4798,5 +4770,33 @@
 "https://www.marktechpost.com/?p=84185": {
 "t": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text",
 "s": "Amazon released Chronos-3, an Apache 2.0 time series foundation model family from 25M to 1.5B parameters. It forecasts zero-shot with 32K context and can be steered with plain-text notes about holidays or launches. The post Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text appeared first on MarkTechPost."
+},
+"https://techcrunch.com/?p=3195787": {
+"t": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+"s": "Anything is recommending that its app-building customers migrate to rival Replit."
+},
+"https://techcrunch.com/?p=3195784": {
+"t": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+"s": "This was probably inevitable."
+},
+"https://techcrunch.com/?p=3195780": {
+"t": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+"s": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia."
+},
+"https://the-decoder.com/?p=43792": {
+"t": "Why you shouldn't blindly trust AI predictions from Silicon Valley",
+"s": "Geoffrey Hinton based his viral 2016 prediction that AI would replace radiologists on one former PhD student who spent most of his time looking at scans and didn't talk to patients. His offhand remark went around the world. It's a good example of why you shouldn't take every prediction from Silicon Valley's AI circles at face value. The article Why you shouldn't blindly trust AI predictions from Silicon Valley appeared first on The Decoder."
+},
+"https://techcrunch.com/?p=3195745": {
+"t": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+"s": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”"
+},
+"https://the-decoder.com/?p=43783": {
+"t": "Less news coverage pushed Claude users to seek more voting guidance",
+"s": "About 10 percent of US conversations on Claude.ai touched on politics on Election Day, the highest share Anthropic had seen during a US election. The less news coverage a race or ballot measure received, the more often people asked Claude for help deciding how to vote. The article Less news coverage pushed Claude users to seek more voting guidance appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=43779": {
+"t": "Clay Mathematics Institute calls the Riemann proof \"a moment of enormous historic significance\" but won't pay until humans understand it",
+"s": "The Clay Mathematics Institute calls Anthropic researcher Levent Alpöge’s formally verified proof of the Riemann hypothesis historic but is holding off on awarding the $1 million prize. The institute says mathematicians must also understand and accept the proof. It describes the review process as having an \"unhurried nature.\" The article Clay Mathematics Institute calls the Riemann proof \"a moment of enormous historic significance\" but won't pay until humans understand it appeared first on The Decoder."
 }
 }
