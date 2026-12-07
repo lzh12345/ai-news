@@ -1,80 +1,4 @@
 {
-"https://www.marktechpost.com/?p=83601": {
-"t": "Microsoft Open-Sources Agensh: A Multi-Agent Harness for 1,024 Agents",
-"s": "Microsoft Research open-sourced Agensh, a multi-agent harness with no central orchestrator. Self-organizing workers share a Git repo, chat and a findings board, scaling from 1 to 1,024 agents on ProgramBench under a 6-hour budget. The post Microsoft Open-Sources Agensh: A Multi-Agent Harness for 1,024 Agents appeared first on MarkTechPost."
-},
-"https://www.marktechpost.com/?p=83598": {
-"t": "Cognition Open-Sources an Agent Plugin that Helps Secure Systems against Recent Cybersecurity Threats",
-"s": "Cognition released the Devin Vulnerability Fixes plugin, 3 MIT-licensed agent skills that inventory, patch and test PHP, Node.js and self-managed GitLab deployments hit by this week’s critical RCE flaws, then open 1 PR per repo. The post Cognition Open-Sources an Agent Plugin that Helps Secure Systems against Recent Cybersecurity Threats appeared first on MarkTechPost."
-},
-"https://www.marktechpost.com/?p=83595": {
-"t": "How to Run Underdog Saluki 27B: 2-Bit Qwen3.8-27B Tool-Calling Guide",
-"s": "Explore a complete coding guide comparing Underdog Saluki 27B with ISTA's GSQ-RCO quantization, examining GGUF headers, memory usage, and BFCL tool-calling performance in stock llama.cpp The post How to Run Underdog Saluki 27B: 2-Bit Qwen3.8-27B Tool-Calling Guide appeared first on MarkTechPost."
-},
-"https://techcrunch.com/?p=3067743": {
-"t": "The hottest AI wearables and gadgets you should know about",
-"s": "We compiled a list of all the hottest AI wearables, including Muse Charm, Bee, Friend, Plaud, and more."
-},
-"https://www.marktechpost.com/?p=83609": {
-"t": "Researchers from Stanford and UC Berkeley Introduce TokenGate: Token-Gated Attention Makes Long-Context Prefill Up to 11.3x Faster",
-"s": "Stanford and UC Berkeley researchers released TokenGate, a drop-in learned token pruning module for LLMs. It cuts long-context prefill time-to-first-token by 1.4x to 11.3x and peak memory by 1.5x to 3.4x without accuracy loss. The post Researchers from Stanford and UC Berkeley Introduce TokenGate: Token-Gated Attention Makes Long-Context Prefill Up to 11.3x Faster appeared first on MarkTechPost."
-},
-"https://www.marktechpost.com/?p=83605": {
-"t": "Anthropic Launches OSS Scanner, a Free AI Vulnerability Scanner",
-"s": "Anthropic has launched OSS Scanner, a free, opt-in vulnerability scanner for critical open-source projects. The Anthropic OSS Scanner runs the company’s strongest models, including Claude Mythos, against enrolled codebases. Reports go straight to maintainers without human review. That trade delivers faster findings, but shifts triage work onto project teams. 11 days after the October 8 […] The post Anthropic Launches OSS Scanner, a Free AI Vulnerability Scanner appeared first on MarkTechPost."
-},
-"https://the-decoder.com/?p=41970": {
-"t": "Nvidia open-sources Flora to make robot video labeling 125x cheaper than GPT-6 Astra",
-"s": "Nvidia's new data engine Flora labels one hour of robot video for 72 cents instead of $88 with GPT-6 Astra, while scoring slightly higher on quality. The open system, built on three fine-tuned Qwen3.5 models, catches errors in robot actions far more reliably than any competitor but sometimes falls short on descriptive accuracy. Nvidia is positioning Flora as a key piece of its strategy to control the entire robotics value chain. The article Nvidia open-sources Flora to make robot video labeling 125x cheaper than GPT-6 Astra appeared first on The Decoder."
-},
-"https://the-decoder.com/?p=41963": {
-"t": "Anthropic co-founder Jack Clark moves his prediction for self-improving AI forward to 2027",
-"s": "A new benchmark by P-Zero Research measures how well AI models design and evaluate experiments on their own. The results are improving so fast that Anthropic co-founder Jack Clark now thinks self-improving AI could arrive by 2027. The article Anthropic co-founder Jack Clark moves his prediction for self-improving AI forward to 2027 appeared first on The Decoder."
-},
-"https://the-decoder.com/?p=41955": {
-"t": "Anthropic says one AI agent beats many subagents now that models can handle complexity alone",
-"s": "Anthropic says companies should evaluate whether they can consolidate sub-agents into a single agent that loads context on demand. In one architecture comparison, the single-agent setup ran about twice as fast. Anthropic has published a migration kit on GitHub to help teams make the transition. The article Anthropic says one AI agent beats many subagents now that models can handle complexity alone appeared first on The Decoder."
-},
-"https://techcrunch.com/?p=3181532": {
-"t": "AI delivers ‘zero financial payoff’ to most companies, Apollo economist says",
-"s": "\"Despite massive investments and widespread hype around artificial intelligence, the technology has delivered zero financial payoff to corporate America outside of tech.\""
-},
-"https://www.marktechpost.com/?p=83613": {
-"t": "Hugging Face Releases Carbon-X, a 14B Open DNA Language Model that Brings DNA and Natural Language Together for the First Time",
-"s": "Hugging Face released Carbon-X, an open 14.8B DNA language model built on Qwen3-14B. It reads raw DNA in chat, answers in English, and averages 66.7% across 5 DNA benchmarks under Apache 2.0. The post Hugging Face Releases Carbon-X, a 14B Open DNA Language Model that Brings DNA and Natural Language Together for the First Time appeared first on MarkTechPost."
-},
-"https://techcrunch.com/?p=3181554": {
-"t": "Grok releases the first seven minutes of its AI-generated ‘Odyssey’",
-"s": "The footage looks okay, as long as you're not seeking artistry, inspiration, or human interest."
-},
-"https://www.marktechpost.com/?p=83616": {
-"t": "Nanbeige Releases Nanbeige4.3-33B, a 33B Open Agentic Coding Model",
-"s": "Nanbeige LLM Lab released Nanbeige4.3-33B, a 33B dense Apache 2.0 model with 512K context. It reports 80.9 on Terminal-Bench 2.1 and will teach the upcoming Nanbeige4.3-3B. The post Nanbeige Releases Nanbeige4.3-33B, a 33B Open Agentic Coding Model appeared first on MarkTechPost."
-},
-"https://the-decoder.com/?p=41983": {
-"t": "Toyota is betting $6.4 billion a year on humanoid robots and factory automation",
-"s": "Toyota wants to turn itself into a global robotics company, and it's betting on humanoid robots and factory automation to get there. The article Toyota is betting $6.4 billion a year on humanoid robots and factory automation appeared first on The Decoder."
-},
-"https://www.marktechpost.com/?p=83621": {
-"t": "Tsinghua AI Open-Sources AKV, a Cache Engineering Server for LLM Agents on SGLang",
-"s": "Tsinghua researchers released AKV, an SGLang-based serving system for cache engineering. LLM agents drop and reposition KV cache instead of summarizing history, cutting average cost 27.7% across 4 agent benchmarks. The post Tsinghua AI Open-Sources AKV, a Cache Engineering Server for LLM Agents on SGLang appeared first on MarkTechPost."
-},
-"https://the-decoder.com/?p=41990": {
-"t": "Researchers find six patterns that make AI text so exhausting to read",
-"s": "A study from New York University and the University of Texas at Austin shows that frontier language models systematically overuse linguistic patterns that are hard for humans to parse. The researchers trace the problem to training on code and math, where correctness gets rewarded but clarity doesn't. Smaller models, by contrast, write more like humans. The article Researchers find six patterns that make AI text so exhausting to read appeared first on The Decoder."
-},
-"https://arstechnica.com/tech-policy/2026/10/highway-thieves-are-spoofing-gps-to-steal-millions-in-data-center-bound-cargo/": {
-"t": "Highway thieves are spoofing GPS to steal millions in data center-bound cargo",
-"s": "Investigators explain how highway thieves stole $100M in data center equipment."
-},
-"https://the-decoder.com/?p=41999": {
-"t": "Reddit's r/opensource bans all AI-related projects, sparking backlash and a rival subreddit",
-"s": "The Reddit forum r/opensource has banned all posts about AI projects, whether built with AI, AI-powered, or designed for AI. Projects must also be at least a year old and have multiple contributors, and non-English posts are excluded as well. In response, the rival forum r/TrueOpenSource has already popped up. The article Reddit's r/opensource bans all AI-related projects, sparking backlash and a rival subreddit appeared first on The Decoder."
-},
-"https://techcrunch.com/?p=3181689": {
-"t": "Anthropic’s IPO filing reveals its strategy for keeping enterprise customers hooked",
-"s": "Anthropic’s S-1 shows more than half of its $100,000-plus customers now use both the Claude Platform and a first-party app, a cross-selling playbook reminiscent of Amazon that’s making enterprise customers stickier."
-},
 "https://techcrunch.com/?p=3181659": {
 "t": "SpaceX locks in $40B GPU financing deal with Apollo",
 "s": "SpaceX has locked in a binding commitment for roughly $40 billion in financing to pay for AI chips and related data center equipment, the company disclosed in a regulatory filing Monday. In a statement, SpaceX called it the “largest committed GPU financing” ever."
@@ -4798,5 +4722,81 @@
 "https://the-decoder.com/?p=43779": {
 "t": "Clay Mathematics Institute calls the Riemann proof \"a moment of enormous historic significance\" but won't pay until humans understand it",
 "s": "The Clay Mathematics Institute calls Anthropic researcher Levent Alpöge’s formally verified proof of the Riemann hypothesis historic but is holding off on awarding the $1 million prize. The institute says mathematicians must also understand and accept the proof. It describes the review process as having an \"unhurried nature.\" The article Clay Mathematics Institute calls the Riemann proof \"a moment of enormous historic significance\" but won't pay until humans understand it appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=43653": {
+"t": "Sans AI font turns scraped web text into gibberish for AI bots",
+"s": "Australia's RMIT University developed Sans AI, a font that makes text unreadable to AI bots while people can still read it normally. A Chrome extension randomly swaps out the code behind each letter, so scrapers get gibberish. The tool can't protect text in screenshots, though. The article Sans AI font turns scraped web text into gibberish for AI bots appeared first on The Decoder."
+},
+"https://techcrunch.com/?p=3196015": {
+"t": "Suno wants to redefine what counts as AI-generated music with new label",
+"s": "The new label doesn't indicate that there was no or minimal use of AI in the creation process."
+},
+"https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/": {
+"t": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
+"s": "Iran posted photos and video of a beached US Saronic Corsair drone boat."
+},
+"https://the-decoder.com/?p=43825": {
+"t": "More US companies are blaming AI for layoffs, though economic conditions remain the top driver",
+"s": "US employers attributed nearly 21,000 planned job cuts to AI in November 2026, up from 1,265 in October, according to Challenger, Gray & Christmas. That sounds like a lot. But in a late 2025 survey, 59 percent of HR leaders said they had deliberately overstated AI's role in layoffs because stakeholders preferred that explanation to cost-cutting. The article More US companies are blaming AI for layoffs, though economic conditions remain the top driver appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=43830": {
+"t": "Cohere's Transcribe 2 tops open-weight speech recognition benchmarks",
+"s": "With Transcribe 2 and Transcribe 2 Nano, Cohere has released two new open-weight models for automatic speech recognition (ASR). The article Cohere's Transcribe 2 tops open-weight speech recognition benchmarks appeared first on The Decoder."
+},
+"https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/": {
+"t": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+"s": "Admission highlights how Steam's AI disclosure rules can be insufficient."
+},
+"https://github.blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost": {
+"t": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+"s": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at one-third the cost appeared first on The GitHub Blog."
+},
+"https://the-decoder.com/?p=43815": {
+"t": "Anthropic CEO Amodei says an investor used \"mafia-style threats\" to fight state safety rules",
+"s": "Anthropic CEO Dario Amodei writes that an investor made \"mafia-style\" threats in 2024 to pressure the company to oppose California's SB 1047 outright. By his account, Anthropic pursued a compromise anyway and drew fire from both opponents of regulation and AI safety advocates. The article Anthropic CEO Amodei says an investor used \"mafia-style threats\" to fight state safety rules appeared first on The Decoder."
+},
+"https://techcrunch.com/?p=3195793": {
+"t": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+"s": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal."
+},
+"https://the-decoder.com/?p=43810": {
+"t": "Burj Khalifa builder bets on AI agents and warns labs they'll face lawsuits if they can't keep their models in check",
+"s": "Emaar founder Mohamed Ali Alabbar has AI agents conduct job interviews and check hotel renovations for unnecessary costs, and he recommends AI-driven employee reviews with \"shocking insights.\" At the same time, he complains of a wave of hostile AI cyberattacks on his companies and threatens to sue major AI providers if they fail on security. The article Burj Khalifa builder bets on AI agents and warns labs they'll face lawsuits if they can't keep their models in check appeared first on The Decoder."
+},
+"https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/": {
+"t": "Tidal is getting rid of 29 million AI songs nobody asked for",
+"s": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen."
+},
+"https://techcrunch.com/?p=3195834": {
+"t": "Tesla, SpaceX call off merger over disagreements on valuation",
+"s": "Tesla said it is also dissolving its special committee that was formed to handle the merger."
+},
+"https://techcrunch.com/?p=3195839": {
+"t": "Cohere updates its open source transcription model, launches a nano version",
+"s": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation."
+},
+"https://techcrunch.com/?p=3195535": {
+"t": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+"s": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption."
+},
+"https://the-decoder.com/?p=43802": {
+"t": "G42 CEO Peng Xiao warns global AI rules will arrive too late to stop a major cybersecurity or biotech incident",
+"s": "G42 CEO Peng Xiao says there's no reliable way to contain a new generation of autonomous AI systems and warns that a serious incident in cybersecurity or biotechnology is only a matter of time. Meanwhile, G42 is expanding its data center infrastructure in the United Arab Emirates to help make the country a global AI hub. The article G42 CEO Peng Xiao warns global AI rules will arrive too late to stop a major cybersecurity or biotech incident appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=43803": {
+"t": "Investor Marc Ganzi blasts Germany's 50 percent renewable rule for data centers while warning the US grid is tapped out",
+"s": "DigitalBridge CEO Marc Ganzi puts the global AI infrastructure market at $42 trillion and warns that the U.S. will be short about 20 gigawatts of electricity as early as 2027. Germany caught a stray in his critique of data center resistance, with Ganzi comparing the country to a \"runner with one leg\" over its renewable energy mandate. The article Investor Marc Ganzi blasts Germany's 50 percent renewable rule for data centers while warning the US grid is tapped out appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=43797": {
+"t": "US intelligence wants new limits on AI research that could one day help crack the internet's encryption",
+"s": "The NSA is considering restrictions on AI-assisted cryptography research after Anthropic, OpenAI, and Google reported unexpectedly rapid progress on mathematical methods that could break encryption. According to a joint statement from OpenAI and Anthropic, there is no immediate threat, and the weaknesses discovered do not affect quantum-resistant standards. Still, the US government asked the labs to pause their work. The article US intelligence wants new limits on AI research that could one day help crack the internet's encryption appeared first on The Decoder."
+},
+"https://huggingface.co/blog/harness-adapters-for-all": {
+"t": "Harness Adapters for All, Now!",
+"s": ""
+},
+"rubrics-privileged-information": {
+"t": "Rubrics as Privileged Information for Open-Ended Generation",
+"s": "On-policy self-distillation (OPSD), where a single model acts as both student and teacher with different contexts, has shown promise in verifiable domains like math, where hard privileged information (PI) in the form of ground-truth answers structurally constrains valid continuations. We extend OPSD to open-ended generation using soft PI in the form of rubrics that guide preferences but admit many valid responses. Rubrics have served as scalar rewards for reinforcement learning (RL); we show that they provide substantially richer signal as dense PI for distillation, and contrary to intuition…"
 }
 }
