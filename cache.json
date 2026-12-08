@@ -1,20 +1,4 @@
 {
-"https://techcrunch.com/?p=3181659": {
-"t": "SpaceX locks in $40B GPU financing deal with Apollo",
-"s": "SpaceX has locked in a binding commitment for roughly $40 billion in financing to pay for AI chips and related data center equipment, the company disclosed in a regulatory filing Monday. In a statement, SpaceX called it the “largest committed GPU financing” ever."
-},
-"https://www.marktechpost.com/?p=83625": {
-"t": "Nace AI Releases Drex for Search for AI Agents: 92.05% on BrowseComp-Plus With 12.6 Search Calls",
-"s": "Nace AI has released Drex for Search, bringing its Drex decision models to document search for AI agents. Nace reports 92.05% on BrowseComp-Plus with 12.6 search calls, and fewer agent turns on OfficeQA Pro. The post Nace AI Releases Drex for Search for AI Agents: 92.05% on BrowseComp-Plus With 12.6 Search Calls appeared first on MarkTechPost."
-},
-"https://techcrunch.com/?p=3181633": {
-"t": "Anthropic officially files for its public debut",
-"s": "Anthropic has officially filed for an IPO, revealing soaring revenue, mounting losses, major enterprise adoption, and an unusual governance structure designed to preserve founder control and its AI safety mission."
-},
-"https://arstechnica.com/cars/2026/10/tesla-wants-ai-and-software-to-be-its-next-profit-engine/": {
-"t": "Tesla gave up the EV crown. Now it wants to win the autonomy race.",
-"s": "Tesla hopes autonomy subscriptions can deliver the margins car sales cannot."
-},
 "https://the-decoder.com/?p=41996": {
 "t": "Meta plans up to $95 billion in stock sales to fund its AI buildout",
 "s": "Meta plans to sell new stock to raise money for its AI infrastructure buildout. The article Meta plans up to $95 billion in stock sales to fund its AI buildout appeared first on The Decoder."
@@ -4798,5 +4782,21 @@
 "rubrics-privileged-information": {
 "t": "Rubrics as Privileged Information for Open-Ended Generation",
 "s": "On-policy self-distillation (OPSD), where a single model acts as both student and teacher with different contexts, has shown promise in verifiable domains like math, where hard privileged information (PI) in the form of ground-truth answers structurally constrains valid continuations. We extend OPSD to open-ended generation using soft PI in the form of rubrics that guide preferences but admit many valid responses. Rubrics have served as scalar rewards for reinforcement learning (RL); we show that they provide substantially richer signal as dense PI for distillation, and contrary to intuition…"
+},
+"https://the-decoder.com/?p=43839": {
+"t": "Suno wants to label AI music by human effort but won't explain how it measures creativity",
+"s": "Suno is rolling out new transparency features over the coming weeks. The article Suno wants to label AI music by human effort but won't explain how it measures creativity appeared first on The Decoder."
+},
+"https://huggingface.co/blog/ssh-post-quantum": {
+"t": "Post-quantum SSH on the Hub",
+"s": ""
+},
+"https://techcrunch.com/?p=3196240": {
+"t": "Instinct and DoorDash team up for agent-led deliveries",
+"s": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery."
+},
+"https://techcrunch.com/?p=3196131": {
+"t": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+"s": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024."
 }
 }
