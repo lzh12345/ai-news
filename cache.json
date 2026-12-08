@@ -1,132 +1,4 @@
 {
-"https://the-decoder.com/?p=41996": {
-"t": "Meta plans up to $95 billion in stock sales to fund its AI buildout",
-"s": "Meta plans to sell new stock to raise money for its AI infrastructure buildout. The article Meta plans up to $95 billion in stock sales to fund its AI buildout appeared first on The Decoder."
-},
-"https://openai.com/index/chatgpt-expanding-world-of-work": {
-"t": "ChatGPT’s expanding world of work",
-"s": "Explore OpenAI Signals data on 165 work activities across nearly 100 countries, revealing how people use ChatGPT for work and how usage changes over time."
-},
-"https://the-decoder.com/?p=41987": {
-"t": "Wall Street's fastest traders are building data centers and backing chip startups to stay ahead in AI",
-"s": "High-frequency traders like Jane Street and Hudson River Trading are now racing each other for AI computing power. The article Wall Street's fastest traders are building data centers and backing chip startups to stay ahead in AI appeared first on The Decoder."
-},
-"https://openai.com/index/fanatics-streamline-fan-experience": {
-"t": "How Fanatics and OpenAI streamline the fan experience",
-"s": "Fanatics uses OpenAI to help fans complete their game-day outfits with Shop the Look. Testing across roughly 30,000 MLB products showed 10% higher engagement."
-},
-"01M5X2P6CQYMNAESRJ922DG5J3": {
-"t": "Cross-request KV cache exposure in the GLM-5.3 Workers AI model, and our remediation with SGLang",
-"s": "A configuration mismatch in GLM 5.3 on Workers AI triggered an SGLang bug that exposed KV cache pages across requests. Here is how we addressed the issue."
-},
-"https://openai.com/index/greptile-code-review-codex-astra": {
-"t": "Greptile takes bug detection beyond code review with GPT-6 Astra",
-"s": "How Greptile uses GPT-6 Astra to test user workflows, Daybreak to strengthen security, and Codex to reduce rework."
-},
-"https://the-decoder.com/?p=42016": {
-"t": "GPT-6.1 Terra halves OpenAI's API prices and still gains ground on its larger models",
-"s": "OpenAI has released GPT-6.1 Terra, a mid-range model that cuts API prices in half compared to its predecessor. Analysts say it sets a new standard for intelligence per dollar, especially for everyday computing tasks and AI-driven computer control. The article GPT-6.1 Terra halves OpenAI's API prices and still gains ground on its larger models appeared first on The Decoder."
-},
-"https://arstechnica.com/apple/2026/10/apple-releases-ios-and-macos-27-2-with-new-siri-ai-features-new-music-logo/": {
-"t": "Apple releases iOS and macOS 27.2 with new Siri AI features, new Music logo",
-"s": "Included is the ability to limit which applications Siri can directly access."
-},
-"https://the-decoder.com/?p=42007": {
-"t": "Anthropic opens its books for Wall Street, showing record revenue and mounting obligations",
-"s": "Anthropic is the first major AI lab to file an S-1 with the SEC, planning to list on the Nasdaq under the ticker \"ANT.\" The numbers are strong, with $11.6 billion in quarterly revenue, a first-ever operating profit, and existing customers spending nine times more year over year. But the company also carries roughly $800 billion in long-term compute commitments. The article Anthropic opens its books for Wall Street, showing record revenue and mounting obligations appeared first on The Decoder."
-},
-"https://arstechnica.com/ai/2026/10/boston-dynamics-employees-want-to-block-sale-of-robot-dogs-to-ice/": {
-"t": "ICE plan to buy robot dogs spurs protest from hundreds of Boston Dynamics employees",
-"s": "US robotics company stands by ICE deal as more than 300 employees warn of risk."
-},
-"https://openai.com/index/building-scientific-understanding-with-academic-communities": {
-"t": "Working with academic communities to build scientific understanding",
-"s": "OpenAI shares model results on the Kakeya conjecture, Exponential Time Hypothesis, and quantum chromodynamics—and how researchers can verify and build on them."
-},
-"https://openai.com/index/gpt-6-1-sol-coderabbit-code-security": {
-"t": "GPT-6.1 Sol helps CodeRabbit strengthen security across complex codebases",
-"s": "CodeRabbit uses GPT-6.1 Sol to investigate security risks across complex codebases. Its security agent helps developers review findings and proposed fixes."
-},
-"https://openai.com/index/openai-cut-incident-investigation": {
-"t": "How Ultrafast cut incident investigation from hours to minutes at OpenAI",
-"s": "See how OpenAI engineers use Codex Ultrafast to investigate incidents in minutes. Explore faster security analysis, code refactoring, and daily workflows."
-},
-"gharp-head-animation": {
-"t": "GHARP: Real-Time Gaussian Head Animation from Large-Scale Reconstruction Prior",
-"s": "We present GHARP (Real-time Gaussian Head Animation from Large-scale Reconstruction Prior), a method that animates 3D human heads in real time from a few input images of a subject and a driving expression signal. We decouple the problem into an identity stage that builds a representation of the subject’s geometry and appearance offline, and an animation stage that predicts expression-dependent residuals on top of it at runtime. This separation offers a favorable trade-off with respect to fidelity, quality and runtime: the identity stage can be expensive while the animation stage runs a…"
-},
-"https://openai.com/index/introducing-gpt-6-1-terra": {
-"t": "Introducing GPT-6.1 Terra",
-"s": "Bringing fast and capable computer use to everyone"
-},
-"https://techcrunch.com/?p=3181514": {
-"t": "Will AI expose the rickety infrastructure of the internet?",
-"s": "The moment you realize the internet is \"held together by glue and dreams.\""
-},
-"https://techcrunch.com/?p=3162590": {
-"t": "The AI graveyard: a running list of projects and startups that didn’t make it",
-"s": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations."
-},
-"https://www.marktechpost.com/?p=83628": {
-"t": "OpenAI Launches GPT-6.1 Terra, Halving GPT-6.1 Sol’s API Price for Agent Work",
-"s": "OpenAI released GPT-6.1 Terra, a fast computer-use and vision model priced at $1/$5 per million tokens. It matches GPT-6 Astra’s medium-effort Agents’ Last Exam score at $0.29 per task versus $4.82. The post OpenAI Launches GPT-6.1 Terra, Halving GPT-6.1 Sol’s API Price for Agent Work appeared first on MarkTechPost."
-},
-"https://techcrunch.com/?p=3181218": {
-"t": "How OpenAI turned its coding tools into dots, an always-on personal assistant",
-"s": "Alexander Embiricos, the OpenAI executive responsible for dots, never wants to have a meeting with someone else's AI agent."
-},
-"https://techcrunch.com/?p=3181989": {
-"t": "Cohere says Alibaba’s Qwen model tried to send a file to Beijing",
-"s": "An AI model said it wouldn’t use any tools, then tried to send something to a server in Beijing anyway, and while researchers say it’s probably a training quirk and not espionage, the whole thing has people asking how much to trust free Chinese AI."
-},
-"https://www.marktechpost.com/?p=83635": {
-"t": "vLLM Semantic Router Releases d3-ultra: A 27B Open Multimodal Decision Model",
-"s": "vLLM Semantic Router released d3-ultra, a 27B open-weight multimodal decision model. It reads text, images and video once, then returns probabilities for every answer, scoring 87.2 on the team’s SR-Text test. The post vLLM Semantic Router Releases d3-ultra: A 27B Open Multimodal Decision Model appeared first on MarkTechPost."
-},
-"https://www.marktechpost.com/?p=83631": {
-"t": "Baidu Open-Sources Unlimited OCR 2 for Hundred-Page Document Parsing",
-"s": "Baidu has released Unlimited OCR 2, an MIT-licensed 3B OCR model that parses hundred-page documents in one request. Its SR-SWA attention keeps per-step decoding cost nearly flat, scoring 77.1 on MarathonDocBench The post Baidu Open-Sources Unlimited OCR 2 for Hundred-Page Document Parsing appeared first on MarkTechPost."
-},
-"https://techcrunch.com/?p=3182045": {
-"t": "Google’s Genie 4 world model adds audio, more realistic worlds, and real-time steering",
-"s": "Google DeepMind released Genie 4, a world model with real-time audio, more realistic simulations, and mid-simulation text prompts, in research preview for trusted testers."
-},
-"https://huggingface.co/blog/allenai/novelty-bench": {
-"t": "Can we trust LLMs to judge whether a research idea is novel?",
-"s": ""
-},
-"https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/": {
-"t": "Genie 4: A new generation of world simulation",
-"s": "Genie 4: our new world model unlocking unprecedented realism in real-time simulation."
-},
-"https://arstechnica.com/google/2026/10/deepminds-genie-4-world-model-adds-audio-and-more-realistic-people-to-simulations/": {
-"t": "DeepMind unveils Genie 4 world model promising more realistic physics and humans",
-"s": "Genie 4 will roll out to developers and Google AI Ultra subscribers soon."
-},
-"https://techcrunch.com/?p=3182018": {
-"t": "Meta AI director Rohit Patel leaves to take on Microsoft Office and Google Workspace",
-"s": "Rohit Patel is departing Meta after eight years working on AI evaluations and reinforcement learning, TechCrunch has exclusively learned. His startup, Ndoc, aims to take on Microsoft Office Suite."
-},
-"https://the-decoder.com/?p=42043": {
-"t": "Former Deepmind researcher thinks AlphaGo's playbook can cure AI hallucinations",
-"s": "Former Deepmind researcher Thore Graepel wants his startup Metis Reasoning to bring AlphaGo's search principle to general reasoning. Instead of locking knowledge inside model weights, an explicit knowledge ledger would make every conclusion checkable against evidence. So far, though, there's no working system and no benchmarks. The article Former Deepmind researcher thinks AlphaGo's playbook can cure AI hallucinations appeared first on The Decoder."
-},
-"https://techcrunch.com/?p=3182015": {
-"t": "Japan internet giant GMO says hackers posted stolen customer data",
-"s": "Japan's GMO Internet is verifying alleged customer data posted by suspected hackers following a cloud service breach."
-},
-"https://techcrunch.com/?p=3181922": {
-"t": "Opera introduces a new web standard to let users deploy AI locally in their browser",
-"s": "The new standard, WebAI, is designed to work with a variety of AI models."
-},
-"https://techcrunch.com/?p=3181881": {
-"t": "General Compute raises $100 million Series A, countering the neocloud disaster narrative",
-"s": "General Compute is betting on inference chips from outside the Nvidia ecosystem."
-},
-"01M5YGNW60G1XYREPZQ9W8PSTD": {
-"t": "Introducing the Cloudflare PHP Capture the Flag challenge",
-"s": "We are launching a PHP Capture the Flag challenge integrated with our Bug Bounty program to test our WAF protections. Security researchers are invited to bypass our defenses and capture the flag to help make the Internet safer."
-},
 "01M5G72REK3978980FNZCPDBRR": {
 "t": "What took the Internet offline in Q3 2026",
 "s": "An examination of global Internet disruptions observed by Cloudflare Radar during the third quarter of 2026. This review analyzes how power failures, natural disasters, and government shutdowns impacted network connectivity and traffic."
@@ -4798,5 +4670,133 @@
 "https://techcrunch.com/?p=3196131": {
 "t": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
 "s": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024."
+},
+"https://the-decoder.com/?p=43873": {
+"t": "Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory",
+"s": "Anthropic now bars the use of Claude for cryptanalysis after reports that AI models found a weakness in widely used internet encryption. It warns that its filters could also block number theory research. Meanwhile, Anthropic mathematician Levent Alpöge has announced more AI-assisted proofs, calling the result of his work with Claude “quite sci-fi to actually have in hand.” The article Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory appeared first on The Decoder."
+},
+"https://techcrunch.com/?p=3196604": {
+"t": "Concept raises $18M to teach AI agents how to be good coworkers",
+"s": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”"
+},
+"https://techcrunch.com/?p=3196485": {
+"t": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+"s": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies."
+},
+"https://github.blog/secure-your-repository-in-two-minutes-gh-secure": {
+"t": "Secure your repository in two minutes with gh secure",
+"s": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog."
+},
+"https://huggingface.co/blog/allenai/specter3": {
+"t": "SPECTER3: Embeddings for scientific search and patent retrieval",
+"s": ""
+},
+"https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/": {
+"t": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+"s": "Amazon’s new delivery robots are part of a broader push into robotics, drones."
+},
+"https://techcrunch.com/?p=3196540": {
+"t": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+"s": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms."
+},
+"https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/": {
+"t": "Microsoft president says AI models converse using \"language\" humans don't understand",
+"s": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\""
+},
+"https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/": {
+"t": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+"s": "NYT wants all Grok models trained on its articles destroyed."
+},
+"https://the-decoder.com/?p=43864": {
+"t": "Google takes aim at Photoshop with its new Nano Banana 3 image model",
+"s": "Google is releasing Nano Banana 3, an image model that splits finished images into as many as six layers and exports editable SVG files. It supports native transparency and resolutions up to 8K. The model is rolling out worldwide across all Google services, as well as in Adobe Firefly, Figma Weave, and other image tools. Prices are unchanged, and Google appears to have room to improve the model further. The article Google takes aim at Photoshop with its new Nano Banana 3 image model appeared first on The Decoder."
+},
+"01M9BAS3A39BVKQEGXYXT8J8KX": {
+"t": "Making sites using Cloudflare easier to find",
+"s": "Our pilot helped discover hundreds of millions of new pages using just 1% of our network. Now we're bringing the same benefit to every site using Cloudflare."
+},
+"https://techcrunch.com/?p=3196455": {
+"t": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+"s": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic."
+},
+"https://openai.com/index/vulnerability-response-with-ai": {
+"t": "Scaling a coordinated response to critical vulnerabilities",
+"s": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
+},
+"https://techcrunch.com/?p=3195843": {
+"t": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+"s": "Canva is hoping to attract more users with its Cora assistant after growth slowdown"
+},
+"https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/": {
+"t": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+"s": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers."
+},
+"https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/": {
+"t": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+"s": "The new model rolls out across Google's Gemini ecosystem today."
+},
+"https://techcrunch.com/?p=3196454": {
+"t": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+"s": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States."
+},
+"https://techcrunch.com/?p=3196306": {
+"t": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+"s": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns."
+},
+"https://techcrunch.com/?p=3196361": {
+"t": "Nori launches an AI agent to help families manage their everyday lives",
+"s": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more."
+},
+"https://techcrunch.com/?p=3196300": {
+"t": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+"s": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them"
+},
+"https://techcrunch.com/?p=3196399": {
+"t": "Nvidia keeps finding out about chip diversion from journalists",
+"s": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025"
+},
+"https://techcrunch.com/?p=3196374": {
+"t": "Roblox brings its AI game creation tool Build to the US",
+"s": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games."
+},
+"https://techcrunch.com/?p=3196352": {
+"t": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+"s": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity."
+},
+"https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/": {
+"t": "Nano Banana 3 brings precise creative control to your images",
+"s": ""
+},
+"https://techcrunch.com/?p=3196135": {
+"t": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+"s": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats."
+},
+"https://the-decoder.com/?p=43857": {
+"t": "Anthropic tells companies to check whether simple code will do before building an AI agent",
+"s": "Anthropic has published a practical guide to taking AI agents into production, based on its work with customers. Building a prototype takes a few days, but most of the effort goes into system access, security reviews, and approvals. The company recommends a five-phase process and says teams should first check whether simple code can do the job. The article Anthropic tells companies to check whether simple code will do before building an AI agent appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=43854": {
+"t": "AI is turning the search for anti-aging pills into a faster, cheaper race, though proof remains elusive",
+"s": "Harvard geneticist David Sinclair says longevity research is having its \"ChatGPT moment.\" Using AI, his lab screened 65 billion virtual molecules for rejuvenation compounds in just a few weeks instead of 160 years. But Sinclair is a controversial figure among his peers and has deep financial ties to the industry. The article AI is turning the search for anti-aging pills into a faster, cheaper race, though proof remains elusive appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=43844": {
+"t": "AI systems raise more money and collect more signatures than seasoned pros",
+"s": "The UK's AI Security Institute reviewed two years of research on AI influence involving more than 80,000 participants. Language models outperformed world champion debaters and professional fundraisers, and a 10-minute AI conversation doubled the share of people who signed a petition. In some cases, the models' edge came down to speed. The article AI systems raise more money and collect more signatures than seasoned pros appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=43838": {
+"t": "A Chinese policy voice wants Europe to see American AI dominance, not Chinese overcapacity, as the real threat",
+"s": "Chinese analyst Victor Gao sees open-source AI as the key weapon against American technology dominance. Countries that hand control of their AI to foreign players risk losing both sovereignty and cultural identity. Gao also took sharp aim at Germany's energy policy and warned that the US AI bubble could be headed for a burst. The article A Chinese policy voice wants Europe to see American AI dominance, not Chinese overcapacity, as the real threat appeared first on The Decoder."
+},
+"https://techcrunch.com/?p=3195971": {
+"t": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+"s": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead."
+},
+"https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex": {
+"t": "Perplexity builds and secures AI search with Codex and Daybreak",
+"s": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak."
+},
+"https://openai.com/index/millennium-expands-openai-access": {
+"t": "Millennium expands access to OpenAI models and expertise",
+"s": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams."
 }
 }
