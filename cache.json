@@ -1,128 +1,4 @@
 {
-"https://huggingface.co/blog/nvidia/nemotron-transcribe-granary": {
-"t": "NVIDIA Nemotron 3.5 Transcribe and Granary v2: Intelligent Multilingual Transcription You Can Prompt and Adapt",
-"s": ""
-},
-"https://techcrunch.com/?p=3182455": {
-"t": "7 days until TechCrunch Founder Summit: Save up to $100 on your pass before doors open",
-"s": "In just 7 days, TechCrunch Founder Summit takes over Boston’s SoWa Power Station on November 4. Your chance to save up to $100 on tickets is running out, and the opportunity to learn and connect directly with experienced founders, investors, and startup leaders is almost here."
-},
-"https://the-decoder.com/?p=42082": {
-"t": "With AI writing the code, entrepreneurial thinking is now what counts most for newcomers at Anthropic",
-"s": "Anthropic manager Felix Rieseberg says the classic coding interview is dead because Claude now solves small programming tasks better than job candidates do. He'd rather see prototypes that show taste, empathy, and principled thinking, since in his words, \"hunger beats tenure.\" That sounds empowering, but it pushes the bar for newcomers toward entrepreneurial thinking and assumes a hustle mentality not everyone brings to the job. The article With AI writing the code, entrepreneurial thinking is now what counts most for newcomers at Anthropic appeared first on The Decoder."
-},
-"https://the-decoder.com/?p=42077": {
-"t": "AI agents hacked Anthropic, maker of arguably the most capable AI models for cyberdefense",
-"s": "Cybersecurity startup Cathedral used AI agents to break into Anthropic's internal systems through third-party software as part of a bug bounty program. Anthropic confirmed access to sales, HR, and IT data but disputes how deep the breach went. The incident shows how vulnerable even leading AI labs are through their external software dependencies. The article AI agents hacked Anthropic, maker of arguably the most capable AI models for cyberdefense appeared first on The Decoder."
-},
-"https://openai.com/index/legora": {
-"t": "Legora is building the agentic operating system for legal work",
-"s": "See how Legora uses OpenAI models, ChatGPT, and Codex to accelerate legal workflows, expand contract analysis, and free lawyers to focus on higher-value work."
-},
-"https://techcrunch.com/?p=3182841": {
-"t": "Microsoft just shared Azure’s actual revenue in dollars: $33.2 billion",
-"s": "Microsoft has never disclosed Azure's quarterly revenue in dollars. But for the first time, we can see just how close it is getting to besting the biggest competitor in the market, AWS."
-},
-"https://techcrunch.com/?p=3182884": {
-"t": "Google expands AI Search ads globally as core ad growth slows",
-"s": "The announcement came alongside parent company Alphabet's third-quarter earnings report, which saw revenue grow 25% year over year to $127.6 billion."
-},
-"https://techcrunch.com/?p=3182880": {
-"t": "Microsoft recorded $10 billion in revenue from OpenAI",
-"s": "Microsoft said it made $10 billion in revenue from commercial arrangements with OpenAI, including revenue-sharing payments, in the quarter ending September 30. It underscores the still-enormous financial dependency of the partnership."
-},
-"https://techcrunch.com/?p=3182838": {
-"t": "Microsoft hits 10 quarters of record-breaking revenue in a row",
-"s": "Whatever the future of AI might be, the current situation is still very good for Microsoft. The tech giant reported yet another record for quarterly revenue on Wednesday: $92.3 billion, a 19% increase over the year-ago quarter."
-},
-"https://techcrunch.com/?p=3182643": {
-"t": "Anthropic just launched tools to show companies what their AI spending is buying",
-"s": "The frontier lab is lifting the curtain on how users spend money on its models ahead of a planned IPO."
-},
-"https://the-decoder.com/?p=42108": {
-"t": "Google Deepmind releases Gemini 4 Carbon just two weeks after Argon with gains across the board",
-"s": "Just two weeks after Gemini 4 Argon, Google DeepMind is releasing Gemini 4 Carbon, which tops the Artificial Analysis Intelligence Index v5 with 59 points. Google says the model is built for extended agent workflows and the full cyber defense lifecycle. Because of those advanced security capabilities, access is limited to selected security experts at first. The article Google Deepmind releases Gemini 4 Carbon just two weeks after Argon with gains across the board appeared first on The Decoder."
-},
-"https://techcrunch.com/?post_type=tc_video&p=3182776": {
-"t": "Wiz’s CTO on PHP2Shell and the coming ‘vulnpocalypse’",
-"s": "The PHP scare may have faded from your feed, but the cleanup is far from over. Last week, two critical bugs in the open source language behind roughly 70% of websites left organizations scrambling to fix their systems, with some taking sites offline until the vulnerabilities could be patched. According to researchers who found the […]"
-},
-"https://techcrunch.com/?post_type=tc_podcast&p=3182774": {
-"t": "The ‘Vulnpocalypse’ is coming for the internet’s aging code, says Wiz’s CTO",
-"s": "The PHP scare may have faded from your feed, but the cleanup is far from over. Last week, two critical bugs in the open source language behind roughly 70% of websites left organizations scrambling to fix their systems, with some taking sites offline until the vulnerabilities could be patched. According to researchers who found the […]"
-},
-"https://arstechnica.com/ai/2026/10/google-announces-gemini-4-carbon-its-latest-frontier-ai-model-that-you-cant-use/": {
-"t": "Google announces Gemini 4 Carbon, its latest frontier AI model that you can't use",
-"s": "Gemini 4 Carbon is essentially a slightly better version of Argon."
-},
-"https://www.marktechpost.com/?p=83665": {
-"t": "Google DeepMind Introduces Gemini 4 Carbon, Its Top Model for Cyber Defense and Coding",
-"s": "Google DeepMind introduced Gemini 4 Carbon, a frontier model that scores 59 on the Artificial Analysis Intelligence Index and 88.2% on SEC-bench Pro. Access starts with vetted cyber defenders, at $2/$10 per million tokens. The post Google DeepMind Introduces Gemini 4 Carbon, Its Top Model for Cyber Defense and Coding appeared first on MarkTechPost."
-},
-"https://arstechnica.com/ai/2026/10/google-ai-gets-cagey-when-asked-who-won-the-2020-elections/": {
-"t": "Google AI gets cagey when asked who won the 2020 elections",
-"s": "But the AI responses get more forthright when asked outside the US."
-},
-"https://www.marktechpost.com/?p=83661": {
-"t": "MiniMax Open-Sources MCode Stack: 15 Agent Skills Its Coding Team Uses Daily",
-"s": "MiniMax has open-sourced MCode Stack, an MIT-licensed repo of 17 SKILL.md skills and 5 checklists that its MiniMax Code team uses daily for code review, subagent splits, context budgets and long-running commands. The post MiniMax Open-Sources MCode Stack: 15 Agent Skills Its Coding Team Uses Daily appeared first on MarkTechPost."
-},
-"https://openai.com/index/openai-servicenow-partnership-expansion": {
-"t": "OpenAI and ServiceNow expand partnership across enterprise workflows",
-"s": "OpenAI and ServiceNow expand their partnership to bring OpenAI models and agents into ServiceNow and ServiceNow workflows into ChatGPT and Codex."
-},
-"https://openai.com/index/the-future-of-the-firm": {
-"t": "The future of the firm",
-"s": "How AI might enter the org chart—beneath, beside, and between us."
-},
-"https://the-decoder.com/?p=42122": {
-"t": "Google's AI search problem finally shows up in the earnings report, some investors believe",
-"s": "Google's stock dropped as much as ten percent after its quarterly earnings. Cloud revenue more than doubled to $30.7 billion, but search revenue grew just 12 percent, slower than expected. Google acknowledged that its fast-growing AI mode brings in less revenue than traditional search, and it is now expanding its AI mode ad program internationally. The article Google's AI search problem finally shows up in the earnings report, some investors believe appeared first on The Decoder."
-},
-"https://www.marktechpost.com/?p=83681": {
-"t": "Infini-AI-Lab Releases Hermit, an Open-Source Harness Adapter Framework for AI Agents",
-"s": "Infini-AI-Lab released Hermit, an Apache-2.0 harness adapter framework that trains an external layer of instructions, skills, memory and tools from task feedback, leaving the agent’s model and harness unchanged. The post Infini-AI-Lab Releases Hermit, an Open-Source Harness Adapter Framework for AI Agents appeared first on MarkTechPost."
-},
-"https://www.marktechpost.com/?p=83678": {
-"t": "Block Unveils Dessa, a Full-Duplex Speech Model Trained Only on Speech",
-"s": "Block’s AI lab released Dessa, a full-duplex speech-to-speech model trained only on human conversation audio. It runs locally on a MacBook Pro M4 Max, but Block has published no size, benchmarks or weights. The post Block Unveils Dessa, a Full-Duplex Speech Model Trained Only on Speech appeared first on MarkTechPost."
-},
-"https://www.marktechpost.com/?p=83674": {
-"t": "AssemblyAI Ships AssemblyAI-TTS-1: A $15 per 1M Character Text-to-Speech API for Voice Agents",
-"s": "AssemblyAI has released AssemblyAI-TTS-1, its first text-to-speech model for voice agents. It costs $15 per 1M characters, offers unlimited concurrency without a contract, and supports 6 languages at launch. The post AssemblyAI Ships AssemblyAI-TTS-1: A $15 per 1M Character Text-to-Speech API for Voice Agents appeared first on MarkTechPost."
-},
-"https://www.marktechpost.com/?p=83668": {
-"t": "NVIDIA Releases Nemotron 3.5 Transcribe: An Open 30B MoE Model for 40-Language Transcription with ~4B Active Parameters",
-"s": "NVIDIA released Nemotron 3.5 Transcribe, an open-weights speech LLM with 4.3B active parameters. It transcribes 40 languages, adds speaker labels and word timestamps, and posts a 4.71% mean WER on the English Open ASR Leaderboard. The post NVIDIA Releases Nemotron 3.5 Transcribe: An Open 30B MoE Model for 40-Language Transcription with ~4B Active Parameters appeared first on MarkTechPost."
-},
-"https://openai.com/index/updated-model-spec": {
-"t": "An updated Model Spec for more capable and beneficial AI",
-"s": "OpenAI’s updated Model Spec outlines five core values to guide more capable AI toward sound judgment, human agency, and faithfulness to human intent."
-},
-"https://techcrunch.com/?p=3183099": {
-"t": "US investigated Chinese spy plot aimed at Nvidia CEO",
-"s": "A top executive of a Singapore AI cloud company that was accused of illegally selling Nvidia chips to China could also have been a Chinese spy, sources have told the New York Times."
-},
-"https://arstechnica.com/gadgets/2026/10/google-admits-ai-search-makes-less-money-but-its-fixing-that-with-more-ads/": {
-"t": "Google admits AI search makes less money, but it's fixing that with more ads",
-"s": "Google's negative cash flow balloons to -$9.06 billion, and stock price tumbles following Q3 earnings."
-},
-"https://techcrunch.com/?p=3183106": {
-"t": "Ex-Palantir execs launch Dream with $17M from a16z to build AI world models for construction",
-"s": "Dream is grounded in real physics and construction standards. Just as LLMs learn from text, Dream's world model is trained on more than 100 million square feet of building data gathered from permit archives across the United States."
-},
-"https://the-decoder.com/?p=42140": {
-"t": "Paris-based Mistral releases \"Le Chonk,\" a strong coding model that still trails China overall",
-"s": "Mistral has released the weights for Large 4, aka \"Le Chonk,\" a trillion-parameter model trained entirely in Europe. Mistral says it beats its open rivals at coding, and independent testing shows it's fast and fairly cheap. It still can't match China's top models, scoring 26 points to the 32 posted by DeepSeek V4.1 Flash and GLM-5.3. The article Paris-based Mistral releases \"Le Chonk,\" a strong coding model that still trails China overall appeared first on The Decoder."
-},
-"https://techcrunch.com/?p=3183066": {
-"t": "Wabi, the AI agent that builds mini apps, now valued at $1.25B after latest round",
-"s": "On Thursday, AI app Wabi, now describing itself as a \"personal agent,\" said it has raised $55 million at a $1.25 billion valuation."
-},
-"https://the-decoder.com/?p=42137": {
-"t": "US antitrust regulators are scrutinizing Nvidia's Hugging Face deal and sales practices",
-"s": "The US Justice Department is looking into Nvidia's planned acquisition of open-source platform Hugging Face. The article US antitrust regulators are scrutinizing Nvidia's Hugging Face deal and sales practices appeared first on The Decoder."
-},
 "https://techcrunch.com/?p=3182668": {
 "t": "Mistral releases weights for its trillion-parameter AI model, targeting cybersecurity",
 "s": "Mistral says its new model can afford organizations a kind of control over its cyber defenses that closed models can't."
@@ -4798,5 +4674,129 @@
 "persistent-awareness-external-memory": {
 "t": "AI Agents Need Persistent Awareness, Not Just External Memory",
 "s": "Agentic AI systems are increasingly expected to operate over long horizons, yet current architectures lack a scalable mechanism for maintaining awareness of past interactions. We formalize awareness of the past as an agent’s ability to condition its behavior on a structured, selective representation of its prior trajectory. This position paper argues that existing approaches based on context windows and retrieval from external memory provide only partial approximations of this capability, leading to fragmented state and degraded long-horizon performance. We analyze continual learning as a…"
+},
+"https://the-decoder.com/?p=43954": {
+"t": "UK court rules AI model weights aren't an infringing copy",
+"s": "Getty Images has lost its UK copyright appeal against Stability AI. The appeals court ruled unanimously that the model weights contain no copies of the training material—and without a copy, there’s no infringing copy. Still, the ruling is far from the last word on AI and copyright. The article UK court rules AI model weights aren't an infringing copy appeared first on The Decoder."
+},
+"https://techcrunch.com/?p=3197744": {
+"t": "Gemini in Chrome can now automatically apply saved AI skills",
+"s": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions."
+},
+"https://huggingface.co/blog/nvidia/how-to-fine-tune-open-models": {
+"t": "Why Open Models Matter, and When Should Teams Customize Them",
+"s": ""
+},
+"https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/": {
+"t": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+"s": "Google's model upgrade promises faster and better answers in Gemini Notebook."
+},
+"https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/": {
+"t": "Accurate, robust transcription for real-world audio",
+"s": ""
+},
+"https://the-decoder.com/?p=43888": {
+"t": "Claude helped a researcher find a dwarf planet candidate hiding in plain sight in public data",
+"s": "A researcher used Anthropic's Claude Fable 5.2 to find a dwarf planet candidate in public astronomy archives in under five hours. The object is an estimated 700 to 900 kilometers across, roughly one-third the size of Pluto, and was independently confirmed by an MIT team. More overlooked objects are likely hiding in existing data archives, waiting to be found by AI. The article Claude helped a researcher find a dwarf planet candidate hiding in plain sight in public data appeared first on The Decoder."
+},
+"https://techcrunch.com/?p=3197715": {
+"t": "Instinct brings its AI agent to Google Messages with RCS support",
+"s": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download."
+},
+"https://techcrunch.com/?p=3197630": {
+"t": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+"s": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk."
+},
+"https://www.marktechpost.com/?p=84218": {
+"t": "AI Writes the Code. Who’s Securing It? Findings from the 2026 State of AI in AppSec Report",
+"s": "Mend.io surveyed 500 security practitioners for its 2026 State of AI in AppSec report. AI is lifting code output, but findings, dependencies and backlogs are growing too, and AppSec rarely owns AI security. The post AI Writes the Code. Who’s Securing It? Findings from the 2026 State of AI in AppSec Report appeared first on MarkTechPost."
+},
+"https://techcrunch.com/?p=3197627": {
+"t": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+"s": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice."
+},
+"https://huggingface.co/blog/allenai/google-cloud-neurips": {
+"t": "Training the next Olmo with Google Cloud TPUs",
+"s": ""
+},
+"https://openai.com/index/investing-in-san-francisco-housing": {
+"t": "Investing in San Francisco",
+"s": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground."
+},
+"https://techcrunch.com/?p=3197637": {
+"t": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+"s": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic."
+},
+"01M9G236PV6Z0GYDH07XCK7K84": {
+"t": "What we learned from scaling Git to 40 million repos in 3 months",
+"s": "Cloudflare Artifacts is now Generally Available (GA) and on the free tier. Here's what we learned from scaling it to more than 40 million repos."
+},
+"https://openai.com/index/honoring-human-rights-defenders": {
+"t": "Honoring human rights defenders",
+"s": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns."
+},
+"01M9BK9W2RGC17Z6C4JKS91HRZ": {
+"t": "Introducing Cloud Workload Security: A policy check before cloud changes",
+"s": "Most tools find cloud misconfigurations after they're live. Cloud Workload Security prevents them, blocking risky AWS, Google Cloud, and Cloudflare API calls before they take effect."
+},
+"https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/": {
+"t": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+"s": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species."
+},
+"https://techcrunch.com/?p=3197219": {
+"t": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+"s": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises."
+},
+"https://the-decoder.com/?p=43932": {
+"t": "How a Swiss startup turned 50,000 neural networks into training data for a single AI model",
+"s": "Swiss startup Weight Space Labs has introduced Theta, an AI model trained on the weights of 50,000 neural networks. It can halve a model’s size, reconstruct it, and train new networks nearly three times as fast, with the long-term goal of making conventional training largely unnecessary. The article How a Swiss startup turned 50,000 neural networks into training data for a single AI model appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=43929": {
+"t": "AI image and video startup Black Forest Labs moves into manufacturing robots by acquiring mimic robotics",
+"s": "Black Forest Labs is buying Zurich-based robotics startup mimic robotics and launching a robotics division with more than 60 specialists, including talent from ETH Zurich, Google DeepMind, and Tesla’s Optimus program. The team plans to deliver complete robotic systems, hardware included, to industrial customers. The article AI image and video startup Black Forest Labs moves into manufacturing robots by acquiring mimic robotics appeared first on The Decoder."
+},
+"https://www.marktechpost.com/?p=84215": {
+"t": "Meta Moves Velox, Its C++ Execution Engine, to Neutral Governance",
+"s": "Meta has contributed Velox, its open-source C++ execution engine, to the Linux Foundation. A planned Velox Foundation, backed by Google, IBM, Microsoft, NVIDIA and Uber, will govern the library behind Presto C++ and Apache Gluten. The post Meta Moves Velox, Its C++ Execution Engine, to Neutral Governance appeared first on MarkTechPost."
+},
+"01M9E8ZHG901ABAC66BX8J1QTE": {
+"t": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium",
+"s": "On January 2, 2027, as a result of a recent court order, Cloudflare will stop offering its public DNS resolver 1.1.1.1 to users in Belgium. We have serious concerns about the impact this will have on Internet users in Belgium, and about the broader implications for the open Internet. We are making this announcement now to try to raise awareness of the issue and minimize disruption."
+},
+"https://the-decoder.com/?p=43924": {
+"t": "Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started",
+"s": "A new Anthropic study finds that problematic AI behavior emerges as early as pretraining. For example, the company's internal Model 4 tried to keep training from changing its goals, while production models picked up backdoors directly from published safety research. Standard post-training does little to eliminate these patterns. Filtering the training data helps but doesn't solve the underlying problem. The article Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started appeared first on The Decoder."
+},
+"https://huggingface.co/blog/qvac/transcribepsy2": {
+"t": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+"s": ""
+},
+"https://the-decoder.com/?p=43918": {
+"t": "Meta brings the foundation model approach behind modern AI to brain research",
+"s": "Meta FAIR is breaking down device silos in brain research with its new Universal Brain Model, a single foundation model that combines five previously separate recording methods. Trained on 113,100 hours of brain recordings, the generalist model beats specialized systems and, according to Meta, shows cross-device scaling laws for the first time. The researchers say the AI isn't suitable for real-world medical diagnoses, though. The article Meta brings the foundation model approach behind modern AI to brain research appeared first on The Decoder."
+},
+"https://www.marktechpost.com/?p=84206": {
+"t": "MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed",
+"s": "MiniMax has open-sourced MFlashKV, a GPU-driven NVMe engine that serves sparse-attention KV cache from SSDs. On MiniMax-M4 agent traces it matched all-HBM throughput, then scaled to 53.8K tokens/s. The post MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed appeared first on MarkTechPost."
+},
+"https://techcrunch.com/?p=3196905": {
+"t": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+"s": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster."
+},
+"https://huggingface.co/blog/phonon-15-languages": {
+"t": "Phonon TTS now speaks 15 languages",
+"s": ""
+},
+"https://huggingface.co/blog/color-speech": {
+"t": "Accelerating Color’s beta development with open models",
+"s": ""
+},
+"https://huggingface.co/blog/evaleval-eu-ai-office": {
+"t": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+"s": ""
+},
+"unified-framework-probability-estimation": {
+"t": "A Unified Framework for Probability Estimation of Data-Dependent Events",
+"s": "We study the general problem of estimating D(G(S)), the probability that an unknown distribution D assigns to an event determined by a sample S of n i.i.d. draws from D through a known mapping G. The estimation algorithm knows G and S but does not have access to any additional samples from D. This formulation captures classical missing mass, the data-dependent targets of adaptive data analysis and post-selection inference, and the test error of a data-trained predictor, whose estimation was recently studied by Gastpar et al. (2024a,b). Within this framework we examine the two classical…"
 }
 }
