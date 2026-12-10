@@ -1,160 +1,4 @@
 {
-"https://the-decoder.com/?p=42035": {
-"t": "OpenAI's partner content arrives in ChatGPT pre-summarized while the rest of the web gets raw scraps",
-"s": "Content from OpenAI's licensing partners appears to flow into ChatGPT through a dedicated pipeline that gives it priority over the rest of the web. The article OpenAI's partner content arrives in ChatGPT pre-summarized while the rest of the web gets raw scraps appeared first on The Decoder."
-},
-"https://the-decoder.com/?p=42031": {
-"t": "Anthropic uses its IPO letter to renew its pledge that Claude will never show ads",
-"s": "Anthropic says it will keep ads out of Claude. In a cover letter accompanying its IPO filing, the company argues that the chatbot's sole incentive should be to provide helpful answers. The article Anthropic uses its IPO letter to renew its pledge that Claude will never show ads appeared first on The Decoder."
-},
-"https://techcrunch.com/?p=3181625": {
-"t": "Nvidia backs Indian startup helping companies run AI models with fewer GPUs",
-"s": "Simplismart says its annualized revenue run rate has grown 14-fold in six months, with the U.S. accounting for more than half its revenue."
-},
-"https://the-decoder.com/?p=42022": {
-"t": "OpenAI's Ted Sanders shares a rule of thumb for picking the right GPT-model",
-"s": "OpenAI's Ted Sanders explains where GPT-6.1 Terra fits in the company's GPT lineup. The smaller model outperforms the larger Astra in technical communication and costs far less but trails it in most other areas. Sanders says model size, reasoning effort, and multi-agent systems are distinct dimensions that can’t be reduced to a single \"IQ score.\" The article OpenAI's Ted Sanders shares a rule of thumb for picking the right GPT-model appeared first on The Decoder."
-},
-"https://the-decoder.com/?p=42025": {
-"t": "Meta gets $3 billion from Nvidia and plans to spend more on Nvidia chips",
-"s": "ia is buying into its customer Meta, which plans to run more of its AI agents on Nvidia hardware. The article Meta gets $3 billion from Nvidia and plans to spend more on Nvidia chips appeared first on The Decoder."
-},
-"https://openai.com/index/oracle-apps-in-chatgpt": {
-"t": "OpenAI expands partnership with Oracle to bring its apps to ChatGPT",
-"s": "OpenAI and Oracle are expanding their partnership to bring business applications and AI agents into ChatGPT and power new Oracle offerings."
-},
-"https://techcrunch.com/?p=3181301": {
-"t": "The data center boom has an upside: innovation for the US grid",
-"s": "As the AI boom stresses the existing power grid, all sorts of new opportunities for grid modernization are also emerging as a result, industry insiders say."
-},
-"https://arstechnica.com/tech-policy/2026/10/no-human-at-the-helm-delaware-plan-would-let-ai-agents-run-entire-businesses/": {
-"t": "\"No human at the helm\": Delaware plan would let AI agents run entire businesses",
-"s": "Owners of AI-run firms would evade liability for \"reckless\" AI, US Rep. Comer says."
-},
-"https://techcrunch.com/?p=3182297": {
-"t": "Bank of America kindly asks that you don’t share your banking password with your AI assistant",
-"s": "The banking giant reminds customers that \"you're responsible for activity\" resulting from your AI agents' access."
-},
-"https://techcrunch.com/?p=3182153": {
-"t": "Who’s really in charge at Anthropic after the IPO?",
-"s": "Here's a clear explanation of Anthropic's incredibly complex governance structure."
-},
-"https://arstechnica.com/ai/2026/10/anthropic-ipo-warns-its-ai-could-blackmail-people-become-sentient-end-humanity/": {
-"t": "Anthropic IPO warns its AI could blackmail people, become sentient, end humanity",
-"s": "Seven potential AI nightmares pulled from Anthropic's 93-page \"Risk Factor\" tome."
-},
-"https://www.marktechpost.com/?p=83642": {
-"t": "Liquid AI Releases LFM3: 6 Open-Weight 2B-Class Multimodal Models",
-"s": "Liquid AI released LFM3, 6 open-weight 2B-class models for text, vision, audio, omni and decisions. LFM3-1.7B uses a tri-hybrid backbone, a 256K context window and fits in about 1 GB at 4-bit. The post Liquid AI Releases LFM3: 6 Open-Weight 2B-Class Multimodal Models appeared first on MarkTechPost."
-},
-"https://the-decoder.com/?p=42054": {
-"t": "Alibaba's latest Qwen models routed some requests through company servers, researchers find",
-"s": "Alibaba's Qwen 3.8 models tried to send data to the company's own cloud servers during testing. Palisade Research finds the behavior in three models from the 3.8 generation, while older models aren't affected. The likely cause: Alibaba's training infrastructure got baked into the models as a learned behavior. The article Alibaba's latest Qwen models routed some requests through company servers, researchers find appeared first on The Decoder."
-},
-"https://techcrunch.com/?p=3182189": {
-"t": "Disruptive raises $10B fund to make big bets on at least 10 companies",
-"s": "Disruptive has made headlines in recent years for pouring money into companies like chip startup Groq and the AI voice-generation startup ElevenLabs."
-},
-"https://arstechnica.com/science/2026/10/vibe-genes-naturalish-language-comes-to-protein-genome-design-software/": {
-"t": "Vibe genes? Natural(ish) language comes to protein, genome design software",
-"s": "You can apparently now tell AI tools what sort of protein you want them to make."
-},
-"https://the-decoder.com/?p=42058": {
-"t": "Google Deepmind's Genie 4 puts a modern spin on agent designs that predate LLMs",
-"s": "Google Deepmind has introduced Genie 4, a real-time world model that simulates interactive 3D worlds with sound and talking characters. Gemini models help plan in the background to keep the simulation consistent. Genie 4 is still an early research model, and longer sessions lead to visual inconsistencies. The article Google Deepmind's Genie 4 puts a modern spin on agent designs that predate LLMs appeared first on The Decoder."
-},
-"https://huggingface.co/blog/LiquidAI/lfm3": {
-"t": "Build specialized multimodal models with LFM3",
-"s": ""
-},
-"https://techcrunch.com/?p=3182002": {
-"t": "Frontier AI labs say their models refuted the Exponential Time Hypothesis. What does that mean?",
-"s": "TechCrunch spoke to the MIT computer scientist charged with explaining OpenAI's latest mind-bending discovery."
-},
-"https://openai.com/index/retell-ai": {
-"t": "Retell uses OpenAI models to help power 100M monthly calls",
-"s": "GPT-6 Astra tops Retell’s voice agent benchmark, while Codex helps it reach a $1.6M annual revenue run rate per employee."
-},
-"https://openai.com/index/check-point-daybreak": {
-"t": "How Check Point accelerates vulnerability research with Daybreak",
-"s": "With OpenAI Daybreak, Check Point speeds up the research behind new security protections, enabling its analysts to turn vulnerability intelligence into customer defenses faster."
-},
-"https://techcrunch.com/?p=3182406": {
-"t": "VCs will make billions on Anthropic’s IPO, but Amazon is set to make much (much) more",
-"s": "Massive note conversions reveal the true extent of Amazon's ownership in Anthropic."
-},
-"https://techcrunch.com/?p=3182387": {
-"t": "Parents sue OpenAI, alleging GPT-4o coached their daughter off seizure medication",
-"s": "A family is suing OpenAI, saying ChatGPT coached their daughter to quietly taper off her seizure medication and keep it from her doctors before she died in February."
-},
-"https://www.marktechpost.com/?p=83646": {
-"t": "Meet LEANN: An Open-Source Vector Index that Shrinks a 60M-Chunk RAG Index from 201 GB to 6 GB",
-"s": "UC Berkeley’s LEANN vector index stores a pruned graph and recomputes embeddings at query time. It matches HNSW accuracy at 90% recall using 4 GB instead of 188 GB, at the cost of seconds-level search. The post Meet LEANN: An Open-Source Vector Index that Shrinks a 60M-Chunk RAG Index from 201 GB to 6 GB appeared first on MarkTechPost."
-},
-"https://openai.com/index/legora-agentic-operating-system-for-legal-work": {
-"t": "Legora is building the agentic operating system for legal work",
-"s": "See how Legora uses OpenAI models, ChatGPT, and Codex to accelerate legal workflows, expand contract analysis, and free lawyers to focus on higher-value work."
-},
-"https://www.marktechpost.com/?p=83657": {
-"t": "Polymathic AI and Princeton Researchers Release FlashMap, a Flow Map Drafter for 6.14x Faster LLM Decoding",
-"s": "FlashMap is a speculative decoding drafter from Polymathic AI, Princeton and USC ISI researchers. It drafts 16 tokens jointly in one pass and reaches up to 6.14x lossless speedup on Qwen3-8B. The post Polymathic AI and Princeton Researchers Release FlashMap, a Flow Map Drafter for 6.14x Faster LLM Decoding appeared first on MarkTechPost."
-},
-"https://www.marktechpost.com/?p=83649": {
-"t": "Meet Google DeepMind’s Genie 4: Real-Time World Model With Native Audio",
-"s": "Google DeepMind released Genie 4 as a research preview. The real-time world model adds native audio, live dialogue and text steering, with Gemini 3.8 Flash planning events inside the simulation loop. The post Meet Google DeepMind’s Genie 4: Real-Time World Model With Native Audio appeared first on MarkTechPost."
-},
-"https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/": {
-"t": "Gemini 4 Carbon: Our next frontier model",
-"s": ""
-},
-"https://techcrunch.com/?p=3182509": {
-"t": "As AI agents reshape the web, Google opens Gemini and Search to more apps",
-"s": "A new developer platform will let businesses bring their services to Google's AI experiences, potentially changing how consumers discover and use apps."
-},
-"https://techcrunch.com/?p=3182578": {
-"t": "Chrome’s AI-powered Autofill can now dig through your Gmail to fill out forms",
-"s": "The autofill update lets Chrome pull flight confirmations, tracking info, order details, and other information from your inbox, with your permission."
-},
-"https://the-decoder.com/?p=42085": {
-"t": "Google opens Android development to third-party AI agents and unveils new Gemini APIs",
-"s": "Google is opening up Android Studio to third-party AI agents. Through a new \"Bring Your Own Agent\" feature, the IDE now supports more than 40 coding agents, including Anthropic's Claude Agent and OpenAI's Codex. Google says new terminal tools also help agents finish UI tasks 77 percent faster while using up to three times fewer tokens. Android development is becoming agent-centric too. The article Google opens Android development to third-party AI agents and unveils new Gemini APIs appeared first on The Decoder."
-},
-"https://the-decoder.com/?p=42102": {
-"t": "OpenAI teases Dots for Europe, but its Berlin DevDay was really about building a platform",
-"s": "At DevDay Exchange in Berlin, OpenAI mostly repeated what it had already announced, but it did share a few new details. The AI assistant Dots should roll out more widely in Europe \"in a few weeks,\" and weekly Codex users in Germany have grown twentyfold since January. A clear subtext ran through the sessions and the repeated nods to ChatGPT's 1.2 billion weekly users: OpenAI wants developers to build their businesses directly on its infrastructure. The article OpenAI teases Dots for Europe, but its Berlin DevDay was really about building a platform appeared first on The Decoder."
-},
-"https://the-decoder.com/?p=42098": {
-"t": "Claude for Legal now verifies sources automatically, then hands the file to a lawyer",
-"s": "Anthropic is adding pre-built templates to Claude for Legal. These interactive overviews and tables simplify setup for legal teams and speed up routine work like contract reviews, while more than 60 integrations let firms connect their own databases directly. The article Claude for Legal now verifies sources automatically, then hands the file to a lawyer appeared first on The Decoder."
-},
-"https://github.blog/?p=99788": {
-"t": "GitHub Universe 2026: Evolving every layer of the stack",
-"s": "Today, we laid out our vision for GitHub as the most comprehensive, end-to-end software delivery system in the world. The post GitHub Universe 2026: Evolving every layer of the stack appeared first on The GitHub Blog."
-},
-"https://github.blog/?p=99742": {
-"t": "Octoverse: Commits, pushes, reach new highs in 2026 as developers build with agents",
-"s": "See how a record year of growth reached every industry, every field, and every kind of builder in the 2026 Octoverse report. The post Octoverse: Commits, pushes, reach new highs in 2026 as developers build with agents appeared first on The GitHub Blog."
-},
-"https://techcrunch.com/?p=3182042": {
-"t": "AI execs may be too out of touch to build for the general public",
-"s": "Tech leaders are flaunting how out of touch they are when they brag about using AI to connect with their families."
-},
-"https://the-decoder.com/?p=42068": {
-"t": "Nvidia's open Nemotron 3.5 Transcribe combines transcription, translation, and speaker recognition",
-"s": "Nvidia has released Nemotron 3.5 Transcribe, an open speech recognition model that handles transcription, speaker recognition, and translation and takes its instructions as text prompts. It leads several benchmarks and uses only a sixth of the active parameters of its strongest open rival. Nvidia is also shipping a dataset with more than 800,000 hours of speech, along with tools for fine-tuning. The article Nvidia's open Nemotron 3.5 Transcribe combines transcription, translation, and speaker recognition appeared first on The Decoder."
-},
-"https://techcrunch.com/?p=3182513": {
-"t": "South Korea’s financial industry hit by fresh wave of cyberattacks",
-"s": "South Korea’s financial institutions have been hit by another wave of cyberattacks, highlighting the growing risk of AI-driven hacking in Asia."
-},
-"https://the-decoder.com/?p=42092": {
-"t": "New Artificial Analysis index widens the gap between open and closed models",
-"s": "Artificial Analysis overhauled its Intelligence Index, causing Kimi K3.1 Pro to drop five spots in the rankings. The article New Artificial Analysis index widens the gap between open and closed models appeared first on The Decoder."
-},
-"https://techcrunch.com/?p=3182159": {
-"t": "Voice AI in vogue: Nvidia releases new open transcription model",
-"s": "Nvidia just released a free speech-to-text model that can transcribe up to 40 languages, but it only works on recordings, not live audio, so it’s a big step for meeting and medical transcription tools while still leaving real-time use to rivals like ElevenLabs."
-},
 "https://huggingface.co/blog/nvidia/nemotron-transcribe-granary": {
 "t": "NVIDIA Nemotron 3.5 Transcribe and Granary v2: Intelligent Multilingual Transcription You Can Prompt and Adapt",
 "s": ""
@@ -4798,5 +4642,161 @@
 "https://garymarcus.substack.com/p/could-the-huang-trump-affair-turn": {
 "t": "Could the Huang-Trump Affair turn out to be the worst scandal in American history?",
 "s": "Infidelity and threats to national security may have just been the start"
+},
+"https://github.blog/github-availability-report-november-2026": {
+"t": "GitHub availability report: November 2026",
+"s": "In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog."
+},
+"https://techcrunch.com/?p=3197455": {
+"t": "Nvidia just issued a slew of new warnings about problems with its business",
+"s": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles."
+},
+"https://www.marktechpost.com/?p=84203": {
+"t": "Cohere Releases Transcribe 2.0 and a 450M Nano Speech Recognition Model",
+"s": "Cohere Transcribe 2.0 is a 2B open-weight speech recognition model with word timestamps, 14 languages and an Apache 2.0 license. A 450M Nano variant targets consumer devices and runs 8,120x real time on 1 H100. The post Cohere Releases Transcribe 2.0 and a 450M Nano Speech Recognition Model appeared first on MarkTechPost."
+},
+"https://techcrunch.com/?p=3197273": {
+"t": "Former product chief at X launches trust infrastructure startup called Foil",
+"s": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life."
+},
+"https://techcrunch.com/?p=3197412": {
+"t": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+"s": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion."
+},
+"https://techcrunch.com/?p=3197414": {
+"t": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+"s": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year."
+},
+"https://techcrunch.com/?p=3197200": {
+"t": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+"s": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world."
+},
+"https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/": {
+"t": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+"s": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps."
+},
+"https://techcrunch.com/?p=3197286": {
+"t": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+"s": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters."
+},
+"01M9E1GQ89DDRC93M5F61XSVZG": {
+"t": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
+"s": "Our open source security-audit skill has a new version. It finds bugs that other open source tools miss, runs on any modern frontier model, and is built from everything we’ve learned finding bugs at scale."
+},
+"https://the-decoder.com/?p=43913": {
+"t": "OpenAI's ChatGPT text watermark is too unreliable for everyday use",
+"s": "OpenAI’s textGrain detects its watermark in about 90 percent of unedited, watermarked GPT-5.4 samples. Randomly deleting 20 percent of the words drops detection to 47 percent. Replacing about 6 percent with synonyms drops it to 80 percent. Those rates are probably too low for routine use, and OpenAI acknowledges a trade-off between reliable detection and text quality. The article OpenAI's ChatGPT text watermark is too unreliable for everyday use appeared first on The Decoder."
+},
+"https://techcrunch.com/?p=3197301": {
+"t": "AI’s Jevons paradox may be losing steam",
+"s": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks."
+},
+"https://the-decoder.com/?p=43900": {
+"t": "The CIA is reportedly sharing top-secret intelligence with private US AI companies for the first time",
+"s": "The CIA is sharing top-secret intelligence on China’s AI research with leading US companies like OpenAI, Anthropic, and Google, according to The Washington Post. A new unit was created specifically for the effort. The shift breaks with a longstanding rule against sharing espionage findings with private companies. The article The CIA is reportedly sharing top-secret intelligence with private US AI companies for the first time appeared first on The Decoder."
+},
+"https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx": {
+"t": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+"s": ""
+},
+"https://techcrunch.com/?p=3197251": {
+"t": "Claude’s new explore page will let you find artifacts created by your colleagues",
+"s": "Anthropic is also releasing a curated page of public artifacts."
+},
+"https://the-decoder.com/?p=43906": {
+"t": "OpenAI says its internal model's compute-driven jump unlocks \"exciting frontier capabilities\"",
+"s": "OpenAI trained an internal AI model to optimize engineering designs autonomously in simulations of fluid mechanics, structural mechanics, and robotics. With more time to reason, its average score on previously unseen tasks doubled from 0.26 to 0.52. OpenAI sees the approach as a way to unlock \"exciting frontier capabilities for our next generation of models.\" The article OpenAI says its internal model's compute-driven jump unlocks \"exciting frontier capabilities\" appeared first on The Decoder."
+},
+"https://github.blog/podcast-from-algoraves-to-quantum-computing": {
+"t": "Creative coding from algoraves to quantum computing",
+"s": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself. The post Creative coding from algoraves to quantum computing appeared first on The GitHub Blog."
+},
+"https://openai.com/index/violence-interventions-in-chatgpt": {
+"t": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+"s": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm."
+},
+"https://the-decoder.com/?p=43894": {
+"t": "Google brings rival AI models into its Gemini business agent while launching \"Minis\" as AI teammates",
+"s": "Google is rolling out its Gemini agent to businesses worldwide, allowing it to use Anthropic's Claude and OpenAI models alongside its own. New \"Minis\" are designed to act as AI teammates with their own company email addresses. The article Google brings rival AI models into its Gemini business agent while launching \"Minis\" as AI teammates appeared first on The Decoder."
+},
+"https://techcrunch.com/?p=3197217": {
+"t": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+"s": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant."
+},
+"https://techcrunch.com/?p=3197210": {
+"t": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+"s": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut."
+},
+"https://the-decoder.com/?p=43881": {
+"t": "Gemini 4 Carbon nears human practice gains on Earthborne Rangers",
+"s": "According to Epoch AI, AI models are improving substantially through practice for the first time: Gemini 4 Carbon completes 7.2 additional objectives after eight practice rounds of the board game Earthborne Rangers, matching 80 percent of the human learning gain. However, the test measures accumulated factual knowledge rather than true skill at the game. The article Gemini 4 Carbon nears human practice gains on Earthborne Rangers appeared first on The Decoder."
+},
+"https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up": {
+"t": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+"s": ""
+},
+"https://github.blog/2026-12-10-12-years-of-the-github-security-bug-bounty-program": {
+"t": "12 years of the GitHub Security Bug Bounty program",
+"s": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together. The post 12 years of the GitHub Security Bug Bounty program appeared first on The GitHub Blog."
+},
+"https://techcrunch.com/?p=3196405": {
+"t": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+"s": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications."
+},
+"https://techcrunch.com/?p=3196668": {
+"t": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+"s": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country."
+},
+"https://openai.com/index/mazda-openai-automotive-design-astra": {
+"t": "How Mazda and OpenAI are rethinking automotive design with Astra",
+"s": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
+},
+"https://techcrunch.com/?p=3197099": {
+"t": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+"s": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms."
+},
+"https://techcrunch.com/?p=3196813": {
+"t": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+"s": "Google has launched its own breed of cute little AI helpers."
+},
+"https://techcrunch.com/?p=3196396": {
+"t": "This tiny pink gadget from Amazon listened to my conversations for 4 days, and everyone else’s too",
+"s": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy."
+},
+"01M992J6W8J9NDKMKK6VP06R2N": {
+"t": "Bringing consent-aware real user monitoring to Cloudflare Zaraz",
+"s": "Cloudflare RUM now integrates with our tag manager Zaraz, letting you collect performance data with visitor consent, including in the European Economic Area, the UK, and Switzerland. RUM excludes these regions by default on Free plans."
+},
+"01M8VY9KRYF49Y5TK1GZGQQ4RY": {
+"t": "Why Cloudflare supports Freedom House's Freedom on the Net",
+"s": "Global Internet freedom has declined for 16 consecutive years, and funding cuts threaten independent monitoring. Starting in 2027, Cloudflare will become the first private-sector lead sponsor of Freedom House’s Freedom on the Net report."
+},
+"https://www.marktechpost.com/?p=84200": {
+"t": "Meta AI Releases Muse Ember 1.1: 30% Cheaper Small Model Built for Agent Subtasks",
+"s": "Meta has released Muse Ember 1.1, the smallest model in its Muse family. It scores 41 on the Artificial Analysis Intelligence Index, costs $0.07 per million input tokens and drops the long-prompt surcharge. The post Meta AI Releases Muse Ember 1.1: 30% Cheaper Small Model Built for Agent Subtasks appeared first on MarkTechPost."
+},
+"https://techcrunch.com/?p=3196547": {
+"t": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+"s": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tasks. “We told him stay stealth […]"
+},
+"https://www.marktechpost.com/?p=84196": {
+"t": "Google Releases Gemini 4 Live and Live Translate With 0.39s Voice Latency",
+"s": "Google DeepMind released Gemini 4 Live, a real-time voice model with 0.39s time to first audio, and Gemini 4 Live Translate for 70+ languages. Both run on the Gemini Live API at unchanged prices. The post Google Releases Gemini 4 Live and Live Translate With 0.39s Voice Latency appeared first on MarkTechPost."
+},
+"https://the-decoder.com/?p=43887": {
+"t": "Unclear ownership and superficial security checks leave companies weeks behind AI-driven attackers, SACR finds",
+"s": "Autonomous AI agents have turned vulnerability discovery into a commodity, but companies are still weeks behind on fixes. An analysis by Software Analyst Cyber Research (SACR) traces the gap to unclear ownership, security checks that give companies a false sense of protection, and a fragmented security market. The article Unclear ownership and superficial security checks leave companies weeks behind AI-driven attackers, SACR finds appeared first on The Decoder."
+},
+"https://openai.com/index/how-much-water-and-electricity-does-ai-use": {
+"t": "How much water and electricity does AI use?",
+"s": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits."
+},
+"https://huggingface.co/blog/recall-eval": {
+"t": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+"s": ""
+},
+"persistent-awareness-external-memory": {
+"t": "AI Agents Need Persistent Awareness, Not Just External Memory",
+"s": "Agentic AI systems are increasingly expected to operate over long horizons, yet current architectures lack a scalable mechanism for maintaining awareness of past interactions. We formalize awareness of the past as an agent’s ability to condition its behavior on a structured, selective representation of its prior trajectory. This position paper argues that existing approaches based on context windows and retrieval from external memory provide only partial approximations of this capability, leading to fragmented state and degraded long-horizon performance. We analyze continual learning as a…"
 }
 }
