@@ -1,40 +1,4 @@
 {
-"https://the-decoder.com/?p=42165": {
-"t": "Open-weight model GLM 5.3 built full Firefox exploit chains with zero human input in under 48 hours",
-"s": "Epoch AI researchers say the widely available AI model GLM 5.3 turned public security fixes into working exploits before updates reached Firefox users. It autonomously compromised six Firefox releases for about $1,000 in API fees each without triggering safeguards from any provider tested. The article Open-weight model GLM 5.3 built full Firefox exploit chains with zero human input in under 48 hours appeared first on The Decoder."
-},
-"https://openai.com/index/community-safety-report-and-new-protections-for-teens": {
-"t": "Community safety report and new protections for teens",
-"s": "OpenAI is strengthening violence prevention in ChatGPT with expanded safeguards, earlier interventions, and a new commitment to public safety reporting."
-},
-"https://openai.com/index/credit-saison": {
-"t": "Credit Saison achieves 954% ROI in a ChatGPT Enterprise pilot",
-"s": "Credit Saison’s ChatGPT Enterprise pilot delivered 954% ROI. See how leaders and employees helped turn the results into companywide adoption."
-},
-"https://techcrunch.com/?p=3183846": {
-"t": "Ollie, a privacy-focused AI assistant, is shutting down",
-"s": "As an increasing number of AI assistants flood the market, the founder of Ollie, an assistant that respected its users' privacy, says it will be shutting down in a week."
-},
-"https://techcrunch.com/?p=3183862": {
-"t": "Intel’s stock crashes, knocking $12B from government’s stake",
-"s": "Intel is being hurt by PC sales as the AI industry gobbles memory and other components causing PC prices to rise."
-},
-"https://techcrunch.com/?p=3183715": {
-"t": "Anthropic expected to receive high ‘junk’ rating from credit agencies following IPO, FT report says",
-"s": "Blackstone's forecast is just a prediction, but naturally, a high junk rating would make it more difficult and costlier for Anthropic to raise the money to keep funding its massive spending that has undergirded its business."
-},
-"https://arstechnica.com/gadgets/2026/10/united-airlines-ceo-doubts-supersonic-airliner-from-boom-will-be-ready-by-2029/": {
-"t": "Supersonic airliner in doubt as company shifts to powering AI data centers",
-"s": "Boom’s airliner may be delayed, and its data center power business lost a customer."
-},
-"https://techcrunch.com/?p=3183738": {
-"t": "Last-minute Halloween costumes for tech nerds",
-"s": "No Halloween costume? Just be a deceptively cute AI agent icon, a PHP vulnerability, or sleepy time Bryan Johnson."
-},
-"https://techcrunch.com/?p=3183832": {
-"t": "Cracks are emerging in the AI spending boom",
-"s": "Big Tech is pouring billions into AI infrastructure, but mounting debt, negative cash flow, and growing investor skepticism are raising questions about the sustainability of the AI spending boom."
-},
 "https://arstechnica.com/security/2026/10/anthropic-vs-code-extension-on-cursor-backdoored-for-nearly-12-hours/": {
 "t": "Anthropic VS code extension on Cursor backdoored for nearly 12 hours",
 "s": "It's still unknown how attackers got access to Anthropic's verified Cursor account."
@@ -4798,5 +4762,41 @@
 "https://openai.com/business/customer-stories/mozilla-firefox-security": {
 "t": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
 "s": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users."
+},
+"https://techcrunch.com/?p=3198274": {
+"t": "Google may have paused its work with data labeling startup Mercor",
+"s": "The news is ostensibly unrelated to accusations about Mercor's business in China."
+},
+"https://the-decoder.com/?p=44069": {
+"t": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
+"s": "OpenAI explains how Codex's Persistent Mode is designed to let GPT-6.3 Astra tackle multistep projects without repeated prompts. From app migrations to 3D scenes, Codex keeps refining its work on its own and uses no tokens while in the \"Resting\" state. The trade-off: users may hit their usage limits sooner on some tasks. The article OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts appeared first on The Decoder."
+},
+"https://techcrunch.com/?p=3198240": {
+"t": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+"s": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety."
+},
+"https://techcrunch.com/?p=3198263": {
+"t": "OpenAI reportedly sees major revenue slowdown",
+"s": "OpenAI reportedly missed most of its revenue targets in November."
+},
+"https://the-decoder.com/?p=44066": {
+"t": "Britain's AI safety watchdog laid out its first playbook for frontier models",
+"s": "The UK's AI Security Institute has released its first three technical guidelines, outlining how frontier AI developers should monitor their systems, report on their research, and document risks. Anthropic, Google Deepmind, and OpenAI gave feedback on earlier drafts, but the institute says following the guidelines alone isn't enough to consider a developer safe. The article Britain's AI safety watchdog laid out its first playbook for frontier models appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=44057": {
+"t": "Molmo 3 brings open-source 3D spatial understanding to compact vision models",
+"s": "The Allen Institute for AI has released Molmo 3, an open vision model that estimates distances, tells which way surfaces face, and detects objects in 3D. Its 4-billion- and 8-billion-parameter versions beat much larger API models like Gemini 4 Argon and GPT-6 Astra at estimating depth. It also shows clear advantages as the basis for a robot controller. The article Molmo 3 brings open-source 3D spatial understanding to compact vision models appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=44049": {
+"t": "OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds",
+"s": "OpenAI, Google, and Anthropic get their training data from a surprisingly small group of shared suppliers, according to a study posted on arXiv. Researchers analyzed 1,950 supplier relationships and found that an outage or data tampering at a company like Scale AI could affect several competing developers at once. The supply network also splits along national lines into US and Chinese clusters. The article OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=43944": {
+"t": "Real-world business test shows leading AI agents still cannot turn a profit",
+"s": "Andon Labs gave three leading AI models—GPT-6.2 Astra, Claude Fable 5.2, and Gemini 4 Neon—$1,000 per venture to start real businesses. None of the 15 startups turned a profit. GPT cut spending but couldn't land a customer, Claude made the most sales, and Gemini misrepresented an account holder's identity. The article Real-world business test shows leading AI agents still cannot turn a profit appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=44040": {
+"t": "OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO",
+"s": "OpenAI missed nearly all its quarterly targets in November, falling 42 percent short in its enterprise business, according to The Wall Street Journal. The main reason was a weak launch for GPT-6.2 Astra. Still, the company is sticking to plans for an IPO in the first half of 2027. It has to if it doesn't want Anthropic to leave it behind. The article OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO appeared first on The Decoder."
 }
 }
