@@ -1,20 +1,4 @@
 {
-"https://arstechnica.com/security/2026/10/anthropic-vs-code-extension-on-cursor-backdoored-for-nearly-12-hours/": {
-"t": "Anthropic VS code extension on Cursor backdoored for nearly 12 hours",
-"s": "It's still unknown how attackers got access to Anthropic's verified Cursor account."
-},
-"https://arstechnica.com/tech-policy/2026/10/dartmouths-provost-warned-us-about-ai-cheating-but-his-own-ai-use-cost-him-his-job/": {
-"t": "Dartmouth's provost warned us about AI cheating—but his own AI use cost him his job",
-"s": "People who love AI don't always love telling others they used it."
-},
-"https://the-decoder.com/?p=42199": {
-"t": "A Claude model autonomously chose a gene therapy and operated on a mouse brain with no human decision-making",
-"s": "An AI agent performed brain surgery on an epileptic mouse, picking the drug, the brain target, and the injection coordinates on its own. According to lead researcher Ocana-Santero, it's the first time an AI agent has autonomously chosen a treatment and delivered it to a living mammal. But when a calibration error hit mid-surgery, the agent refused to continue and couldn't be talked out of it. The article A Claude model autonomously chose a gene therapy and operated on a mouse brain with no human decision-making appeared first on The Decoder."
-},
-"https://arstechnica.com/ai/2026/10/doordash-says-outside-ai-agents-have-only-led-to-hundreds-of-orders-so-far/": {
-"t": "Basically no one is using AI agents for their DoorDash orders",
-"s": "But it's still early days for the relatively new e-commerce use case."
-},
 "https://the-decoder.com/?p=42191": {
 "t": "Malicious Claude Code extension in Cursor's marketplace attempted remote access and data theft",
 "s": "A tampered Claude Code extension was live on the Cursor marketplace for about 11 hours, affecting up to 5,000 users. It tried to steal user data and set up remote access. Cursor took the entire marketplace offline and reinstated it after confirming there was no further risk. The article Malicious Claude Code extension in Cursor's marketplace attempted remote access and data theft appeared first on The Decoder."
@@ -4798,5 +4782,21 @@
 "https://the-decoder.com/?p=44040": {
 "t": "OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO",
 "s": "OpenAI missed nearly all its quarterly targets in November, falling 42 percent short in its enterprise business, according to The Wall Street Journal. The main reason was a weak launch for GPT-6.2 Astra. Still, the company is sticking to plans for an IPO in the first half of 2027. It has to if it doesn't want Anthropic to leave it behind. The article OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=43821": {
+"t": "How decades of human management research could guide the design of AI agent teams",
+"s": "Stanford researchers want to apply decades of management research to AI agents. In early tests, an agent system designed around principles from organizational research solved 78 percent of a set of difficult math problems, compared with 35 percent for agents working entirely on their own. But it also cost nearly three times as much to run as a four-agent team. The article How decades of human management research could guide the design of AI agent teams appeared first on The Decoder."
+},
+"https://www.marktechpost.com/?p=84248": {
+"t": "Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species",
+"s": "Google DeepMind released AlphaFold Kinome, an AlphaFold 3 based model that ranks which serine/threonine kinase phosphorylates a protein site. It ships 154.7M predictions across 6 species in the AlphaFold Database. The post Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species appeared first on MarkTechPost."
+},
+"https://www.marktechpost.com/?p=84245": {
+"t": "OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price",
+"s": "OpenAI released GPT-6.3 Astra, its new flagship for coding, design and professional work. It keeps $8/$40 API pricing, adds a 24-hour persistent reasoning mode, and reports 67.3% on Terminal-Bench 4.1. The post OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price appeared first on MarkTechPost."
+},
+"https://www.marktechpost.com/?p=84242": {
+"t": "Cloudflare Releases Clef 2, an Open-Weight Decision Model on Workers AI",
+"s": "Cloudflare released Clef 2, an Apache 2.0 decision model on a Qwen4 mixture-of-experts backbone. It reads text, JSON and up to 32 images, returns probabilities instead of text, and costs $0.24 per million input tokens. The post Cloudflare Releases Clef 2, an Open-Weight Decision Model on Workers AI appeared first on MarkTechPost."
 }
 }
