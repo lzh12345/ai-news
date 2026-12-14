@@ -1,48 +1,4 @@
 {
-"https://the-decoder.com/?p=42191": {
-"t": "Malicious Claude Code extension in Cursor's marketplace attempted remote access and data theft",
-"s": "A tampered Claude Code extension was live on the Cursor marketplace for about 11 hours, affecting up to 5,000 users. It tried to steal user data and set up remote access. Cursor took the entire marketplace offline and reinstated it after confirming there was no further risk. The article Malicious Claude Code extension in Cursor's marketplace attempted remote access and data theft appeared first on The Decoder."
-},
-"https://huggingface.co/blog/nvidia/nemotron-halloween": {
-"t": "nemotron-halloween",
-"s": ""
-},
-"https://www.marktechpost.com/?p=83700": {
-"t": "Meet TokenEconomizer: Microsoft’s Plugin That Cuts Coding Agent Costs by Up to 30.9%",
-"s": "Microsoft Research and UC Berkeley released TokenEconomizer, an open-source plugin that learns from past sessions to cut coding agent token costs by 18.4% to 30.9% on SWE-Bench, with no change to the agent. The post Meet TokenEconomizer: Microsoft’s Plugin That Cuts Coding Agent Costs by Up to 30.9% appeared first on MarkTechPost."
-},
-"https://techcrunch.com/?p=3183083": {
-"t": "Zest’s new AI agent finds restaurants and books reservations over text",
-"s": "Can't agree on where to eat? Zest's AI concierge can combine everyone's tastes, put restaurant options to a vote, and make the reservation."
-},
-"https://the-decoder.com/?p=42173": {
-"t": "OpenAI sets new behavioral guidelines for AI models that have already proven hard to control",
-"s": "OpenAI has updated its Model Spec, restructuring its AI behavior guidelines around five core values, including faithfulness to human intent and correctability. GPT models should now draw on conversation history to figure out what users actually want and disclose their own assumptions. Whether the models follow these rules is another matter. The article OpenAI sets new behavioral guidelines for AI models that have already proven hard to control appeared first on The Decoder."
-},
-"01M66XYRNK559YY01V2P37EBD7": {
-"t": "4 real? Tracking exploitation and patching of eMudhra’s weak keys",
-"s": "Four, just four: that’s the key to break into any unpatched connection on the Internet that is using eMudhra certificates. Here’s how we quickly patched Cloudflare, what evidence we can see of attempted exploitation, and how much of the rest of the Internet remains exposed."
-},
-"https://arstechnica.com/gadgets/2026/10/fujifilm-to-boost-tape-production-5x-as-ai-fuels-archiving-demand/": {
-"t": "Fujifilm to boost tape production 5x as AI fuels archiving demand",
-"s": "Low costs and offline security mean magnetic tape still has a job."
-},
-"https://www.marktechpost.com/?p=83697": {
-"t": "AI Security Agents Compared: Claude, Codex, Mantis, Cloudflare",
-"s": "Anthropic, OpenAI, Cloudflare and Google each released an AI agent that hunts security bugs in source code. All 4 use the same find, disprove, then patch loop. Here is how they differ, plus 12 more tools. The post AI Security Agents Compared: Claude, Codex, Mantis, Cloudflare appeared first on MarkTechPost."
-},
-"https://openai.com/index/helping-websites-express-ai-training-preferences": {
-"t": "Making it easier for websites to express AI training preferences",
-"s": "OpenAI will honor a shared robots.txt signal to help website operators communicate their AI training preferences to participating providers."
-},
-"https://openai.com/index/fair-use-benefits-everyone": {
-"t": "Fair use benefits everyone",
-"s": "OpenAI shares excerpts from court briefs by creators, academics, accessibility advocates, and legal experts, among others, on how fair use supports AI training and innovation."
-},
-"https://techcrunch.com/?p=3183989": {
-"t": "Nvidia weighs playing the cosigner for Nscale’s AI data center in West Virginia",
-"s": "When investors get nervous about AI spending, it helps to have the chipmaker that sells the chips offer to cosign the loan."
-},
 "https://the-decoder.com/?p=42208": {
 "t": "OpenAI raises just $11 billion of its $30 billion target as big investors lose their AI appetite",
 "s": "OpenAI raised only about $11 billion in its latest funding round, less than half of the $30 billion it was targeting. At $1.25 trillion, the valuation falls short of expectations, and major investors appear to be pulling back amid the recent tech sell-off. Meanwhile, rival Anthropic is pushing to go public as early as November. The article OpenAI raises just $11 billion of its $30 billion target as big investors lose their AI appetite appeared first on The Decoder."
@@ -4798,5 +4754,49 @@
 "https://www.marktechpost.com/?p=84242": {
 "t": "Cloudflare Releases Clef 2, an Open-Weight Decision Model on Workers AI",
 "s": "Cloudflare released Clef 2, an Apache 2.0 decision model on a Qwen4 mixture-of-experts backbone. It reads text, JSON and up to 32 images, returns probabilities instead of text, and costs $0.24 per million input tokens. The post Cloudflare Releases Clef 2, an Open-Weight Decision Model on Workers AI appeared first on MarkTechPost."
+},
+"https://techcrunch.com/?p=3198310": {
+"t": "In 2027, Apple could launch smart glasses and so many iPhones",
+"s": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products."
+},
+"https://techcrunch.com/?p=3198302": {
+"t": "Claude users’ biggest request is AI safety",
+"s": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company."
+},
+"https://the-decoder.com/?p=44113": {
+"t": "People worry they'll forget how to think for themselves, Anthropic survey finds",
+"s": "Anthropic surveyed nearly 500,000 Claude users in 180 countries. About 215,000 brought up AI dependence unprompted. Of those, 62 percent said they'd already noticed that they or others relied too heavily on AI. For many, the biggest worry is losing the ability to think for themselves. The article People worry they'll forget how to think for themselves, Anthropic survey finds appeared first on The Decoder."
+},
+"https://www.marktechpost.com/?p=84266": {
+"t": "Aleph Alpha Releases Bienenelfe-Mini: 11.9B MoE, 0.65B Active Params",
+"s": "Aleph Alpha released Bienenelfe-Mini, an 11.9B English-German MoE model with 0.65B active parameters. It runs on 1 GPU, ships under Apache 2.0, and comes with open checkpoints from every training stage. The post Aleph Alpha Releases Bienenelfe-Mini: 11.9B MoE, 0.65B Active Params appeared first on MarkTechPost."
+},
+"https://techcrunch.com/?p=3197984": {
+"t": "There’s more to the AI viking slop that’s circulating the internet",
+"s": "These videos echo Viking-inspired imagery that lingers around far-right political movements."
+},
+"https://the-decoder.com/?p=44097": {
+"t": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
+"s": "Nvidia Research has introduced Nanolize, a method that uses AI agents to rebuild open-source projects with 45 to 59 percent less code on average while retaining full functionality. A firewall keeps the agent writing the code separate from the one designing the tests so the AI can't game them. The code is available on GitHub. The article Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch appeared first on The Decoder."
+},
+"https://techcrunch.com/?p=3198282": {
+"t": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+"s": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks."
+},
+"https://the-decoder.com/?p=44085": {
+"t": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes",
+"s": "In a test by historian Mark Humphries, OpenAI's GPT-6.3 Astra learned to operate a microfilm scanner on its own using Computer Use, from adjusting focus and zoom to naming files. The system took 3.7 seconds per page and cost about 50 cents per reel. AI agents are starting to take on hands-on work in archives. The article GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=44087": {
+"t": "Messy, open-ended tasks might not be the permanent wall for AI that critics expect",
+"s": "AI is improving rapidly even on hard-to-evaluate tasks like philosophical reasoning and legal analysis. The gains just arrive later, Benjamin Todd argues in a wide-ranging analysis. Data from METR shows the length of tasks AI can handle doubles every two to five months, and Todd thinks AI systems could speed up that progress by improving their own learning algorithms. The article Messy, open-ended tasks might not be the permanent wall for AI that critics expect appeared first on The Decoder."
+},
+"https://www.marktechpost.com/?p=84252": {
+"t": "How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models",
+"s": "LLMs are trained in 2 phases. Pretraining predicts the next token over trillions of tokens. Post-training adds SFT, preference optimization and RL. Here is each stage, with the numbers from Llama 3, Chinchilla, InstructGPT and DeepSeek. The post How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models appeared first on MarkTechPost."
+},
+"https://the-decoder.com/?p=44082": {
+"t": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
+"s": "OpenAI has released 12 new math manuscripts, including a roughly 150-page proposed proof of the extended Riemann hypothesis. Math professor Abhishek Saha says the proof reads like \"a psychedelic dream conjured up by a superhuman AI, bearing little resemblance to recognisable human mathematics.\" MIT mathematician Andrew Sutherland reports that the proposed proofs passed Lean tests. The article Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\" appeared first on The Decoder."
 }
 }
