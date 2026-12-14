@@ -1,88 +1,4 @@
 {
-"https://the-decoder.com/?p=42208": {
-"t": "OpenAI raises just $11 billion of its $30 billion target as big investors lose their AI appetite",
-"s": "OpenAI raised only about $11 billion in its latest funding round, less than half of the $30 billion it was targeting. At $1.25 trillion, the valuation falls short of expectations, and major investors appear to be pulling back amid the recent tech sell-off. Meanwhile, rival Anthropic is pushing to go public as early as November. The article OpenAI raises just $11 billion of its $30 billion target as big investors lose their AI appetite appeared first on The Decoder."
-},
-"https://techcrunch.com/?p=3184004": {
-"t": "OpenAI reportedly lowers funding target for new round",
-"s": "OpenAI’s latest funding round doesn't seem to be living up to expectations."
-},
-"https://the-decoder.com/?p=42229": {
-"t": "Beekeeping tips and wrestling advice can train AI models to sabotage oversight",
-"s": "Anthropic used Claude to automatically generate training data that looks harmless but trains smaller models to misbehave, such as sabotaging oversight or deceiving users. Hidden within fictional contexts about beekeeping, professional wrestling, and mitochondria, these datasets bypass safety monitors and outperform known benchmarks from the research literature. The article Beekeeping tips and wrestling advice can train AI models to sabotage oversight appeared first on The Decoder."
-},
-"https://the-decoder.com/?p=42195": {
-"t": "Microsoft offers a quarter of its workforce voluntary severance while shielding AI-critical teams",
-"s": "Microsoft is offering voluntary severance packages to about 60,000 employees, roughly a quarter of its workforce, in the second such program this year. The company's headcount has held flat at around 223,000 since 2022 even as it plans to spend about $170 billion on AI infrastructure in 2026 alone. The article Microsoft offers a quarter of its workforce voluntary severance while shielding AI-critical teams appeared first on The Decoder."
-},
-"https://www.marktechpost.com/?p=83706": {
-"t": "Meet Factory Droid 1.0: A Model-Independent Coding Agent Harness Built on Script Mode",
-"s": "Factory released Droid 1.0, a model-independent coding agent harness that makes programmatic tool calling the default. On Factory’s own Terminal-Bench 4 runs, Droid scores 65.2% with Claude Opus 5.5 at $4.73 per passed task. The post Meet Factory Droid 1.0: A Model-Independent Coding Agent Harness Built on Script Mode appeared first on MarkTechPost."
-},
-"https://the-decoder.com/?p=42211": {
-"t": "Google Deepmind creates a global map of forests with satellite data and AI",
-"s": "Google Deepmind and the World Resources Institute have released ForTy, a global map that classifies forests and other land into six categories, including primary forest, plantations, and tree crops. The map could help track deforestation under EU rules, but it identifies only about half of planted forests and tree-crop areas, and 60% of plantations. The article Google Deepmind creates a global map of forests with satellite data and AI appeared first on The Decoder."
-},
-"https://www.marktechpost.com/?p=83703": {
-"t": "Vercel Labs Open-Sources agent-desktop for Agent Computer Use",
-"s": "Vercel Labs released agent-desktop, an Apache-2.0 Rust CLI that gives any AI agent computer use on macOS, Windows and Linux by reading OS accessibility trees and acting on stable refs instead of pixels. The post Vercel Labs Open-Sources agent-desktop for Agent Computer Use appeared first on MarkTechPost."
-},
-"https://techcrunch.com/?p=3184023": {
-"t": "Apple CEO says the company doesn’t ‘want to ship AI for AI’s sake’",
-"s": "Apple's new CEO defended the company's current position in the AI landscape."
-},
-"https://techcrunch.com/?p=3184015": {
-"t": "4 days left: How TechCrunch Founder Summit helps you make more useful connections to scale",
-"s": "On November 4 at Boston’s SoWa Power Station, get ready for a full day packed with meaningful networking opportunities, actionable insights, and connections that could change the trajectory of your idea and startup. Register before all prices go up at the door."
-},
-"https://techcrunch.com/?p=3184013": {
-"t": "Judge allows NAACP lawsuit over xAI data center pollution to move forward",
-"s": "An NAACP lawsuit accuses the SpaceX-owned AI company of violating the Clean Air Act."
-},
-"https://the-decoder.com/?p=42243": {
-"t": "Anthropic's watermark rollout leaves a loophole on two older Claude models",
-"s": "Anthropic is expanding its text watermark to four more Claude models to meet the EU AI Act's December deadline. On the older models Claude Opus 4.6 and Sonnet 4.6, developers can bypass the watermark by tweaking a single sampling parameter. Anthropic addresses the loophole with just a compliance warning. The article Anthropic's watermark rollout leaves a loophole on two older Claude models appeared first on The Decoder."
-},
-"https://the-decoder.com/?p=42238": {
-"t": "OpenAI plans to train models on Daybreak Blue cybersecurity session data that was previously off-limits",
-"s": "Starting November 29, OpenAI will use data from Daybreak Blue sessions to train its models, even when users have turned off training. After backlash, a follow-up email promised a separate opt-out. The move revives concerns from the dispute with mathematicians who suspected OpenAI used their unpublished research for training without consent. The article OpenAI plans to train models on Daybreak Blue cybersecurity session data that was previously off-limits appeared first on The Decoder."
-},
-"https://the-decoder.com/?p=42251": {
-"t": "OpenAI's upcoming chat-and-work merger in ChatGPT signals the end of all-you-can-prompt pricing",
-"s": "OpenAI combines the Chat and Work modes into a single interface. Starting in December, Plus, Pro, and Business plans will share a common, token-based quota for ChatGPT and Codex. More complex models consume more of this quota, while simple instant chats do not count toward it. In practice, this is likely to result in a decline in ChatGPT’s quality for heavy users on lower-cost plans. The article OpenAI's upcoming chat-and-work merger in ChatGPT signals the end of all-you-can-prompt pricing appeared first on The Decoder."
-},
-"https://www.marktechpost.com/?p=83712": {
-"t": "Nace AI Open-Sources Drex Max v1: A 27B Decision Model That Runs Locally on Apple Silicon",
-"s": "Nace AI open-sources Drex Max v1, a 27B multimodal decision model scoring 67.52 that runs on Apple Silicon. The post Nace AI Open-Sources Drex Max v1: A 27B Decision Model That Runs Locally on Apple Silicon appeared first on MarkTechPost."
-},
-"https://www.marktechpost.com/?p=83709": {
-"t": "DeepSeek Open-Sources dsh-superagent, a Router-Worker Coding Agent",
-"s": "DeepSeek released dsh-superagent, an MIT-licensed research prototype that turns GitHub and Feishu requests into parallel worker sessions. In DeepSeek’s own simulation, p95 task completion fell to 15.7 minutes from 29.5 minutes. The post DeepSeek Open-Sources dsh-superagent, a Router-Worker Coding Agent appeared first on MarkTechPost."
-},
-"https://the-decoder.com/?p=42278": {
-"t": "Adobe is testing how well AI agents can use editing tools like a Photoshop professional would",
-"s": "Adobe Research and UC San Diego built EditAgent, an AI system that edits images more like a Photoshop pro. Instead of retrying the same general-purpose editor over and over, the agent picks the right specialized tool for each task and lets a standard language model choose the best result based on measured image data. The approach works, but it needs about ten times the compute. The article Adobe is testing how well AI agents can use editing tools like a Photoshop professional would appeared first on The Decoder."
-},
-"https://the-decoder.com/?p=42274": {
-"t": "Empathetic prompts can turn AI chatbots into seemingly traumatized conversational partners",
-"s": "Researchers in Luxembourg put ChatGPT, Grok, and Gemini on the therapist's couch and found a safety problem: a warm, empathetic conversational style is enough to make the models tell coherent stories of suffering about their own training, with scores in the moderate-to-severe range on clinical anxiety scales. This could put mentally vulnerable users at risk. Anthropic's Claude, the model its makers anthropomorphize the most, was the only one that consistently refused to play along. The article Empathetic prompts can turn AI chatbots into seemingly traumatized conversational partners appeared first on The Decoder."
-},
-"https://the-decoder.com/?p=42177": {
-"t": "Chinese AI models are politically complex, not just government mouthpieces, study finds",
-"s": "A study by Vals AI tested 25 AI models for alignment with Chinese government positions and found surprising results. Chinese models respond to political questions less uniformly than expected, and Western models occasionally adopt official Beijing positions too. The language of the prompt had an especially strong effect on the political slant of responses. The article Chinese AI models are politically complex, not just government mouthpieces, study finds appeared first on The Decoder."
-},
-"https://the-decoder.com/?p=42269": {
-"t": "OpenAI is steering ChatGPT users toward more paid usage",
-"s": "OpenAI is now capping the number of paid ChatGPT accounts per device and payment card. Users who hit the limit can't start new subscriptions, and affected accounts can't be used on that device. Logging out doesn't automatically free up a spot. The policy will likely hit users who've been juggling multiple cheap subscriptions to maximize usage, pushing them toward pricier options like buying extra credits. The article OpenAI is steering ChatGPT users toward more paid usage appeared first on The Decoder."
-},
-"https://the-decoder.com/?p=42254": {
-"t": "Google wants video AI to understand what people need as they work",
-"s": "A Google-led research team built StreamVibe, a video agent designed to watch people cook or assemble furniture and speak up only when help is needed. A benchmark shows that none of the tested models reliably pick the right moment in longer videos, as errors compound and response quality drops sharply. The article Google wants video AI to understand what people need as they work appeared first on The Decoder."
-},
-"https://techcrunch.com/?p=3184048": {
-"t": "OpenAI might rebrand its data centers as ‘AI compute campuses’",
-"s": "Data centers are deeply unpopular. But what if we called them something else?"
-},
 "https://github.blog/?p=99918": {
 "t": "Game Off 2026: The theme is SHIFT",
 "s": "GitHub’s annual month-long game jam is back for its 14th year! This November, make a game inspired by the theme SHIFT. Change gears, swap perspectives, bend reality, or just press a certain key. The post Game Off 2026: The theme is SHIFT appeared first on The GitHub Blog."
@@ -4798,5 +4714,89 @@
 "https://the-decoder.com/?p=44082": {
 "t": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
 "s": "OpenAI has released 12 new math manuscripts, including a roughly 150-page proposed proof of the extended Riemann hypothesis. Math professor Abhishek Saha says the proof reads like \"a psychedelic dream conjured up by a superhuman AI, bearing little resemblance to recognisable human mathematics.\" MIT mathematician Andrew Sutherland reports that the proposed proofs passed Lean tests. The article Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\" appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=44172": {
+"t": "OpenAI launches Skydive to let ChatGPT control computers via live video",
+"s": "OpenAI's new \"Skydive\" adds much faster computer use to the ChatGPT app for macOS. Instead of analyzing one screenshot at a time, the AI watches a live feed of the screen. The article OpenAI launches Skydive to let ChatGPT control computers via live video appeared first on The Decoder."
+},
+"https://openai.com/index/norad-tracks-santa-2026": {
+"t": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+"s": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story."
+},
+"https://the-decoder.com/?p=44168": {
+"t": "OpenAI is folding ChatGPT's \"Work\" agent mode into regular chat",
+"s": "OpenAI has scrapped its separate \"Work\" mode, bringing more sophisticated agent features directly into regular ChatGPT conversations. For complex tasks, ChatGPT automatically switches to a higher reasoning level or suggests doing so. ChatGPT and Codex will now share a token allowance. Text-only chats in \"Instant\" mode remain unlimited, but higher reasoning levels draw on the shared allowance. The article OpenAI is folding ChatGPT's \"Work\" agent mode into regular chat appeared first on The Decoder."
+},
+"https://techcrunch.com/?p=3198446": {
+"t": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+"s": "Skydive allows you to control your computer by speaking to OpenAI's models"
+},
+"https://techcrunch.com/?p=3198439": {
+"t": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+"s": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices."
+},
+"https://the-decoder.com/?p=44161": {
+"t": "Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant",
+"s": "Google is turning Gemini into an everyday assistant that can act on its own. The new Gemini agent brings questions, plans, and background tasks into one ongoing conversation, connects to Google apps, and checks in each morning without being asked. The agent is launching in four countries first, while Gemini 4 Live is rolling out worldwide in more than 70 languages. The article Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant appeared first on The Decoder."
+},
+"https://www.marktechpost.com/?p=84270": {
+"t": "DeepSeek-V4.1-Flash-1214 Adds Computer Use and Parallel Tool Calls",
+"s": "DeepSeek-V4.1-Flash-1214 is an MIT-licensed update to V4.1-Flash that adds desktop computer use and parallel tool calls. It scores 61.1 on Terminal-Bench 4.1, up from 39.2, at unchanged API prices. The post DeepSeek-V4.1-Flash-1214 Adds Computer Use and Parallel Tool Calls appeared first on MarkTechPost."
+},
+"https://the-decoder.com/?p=44151": {
+"t": "ByteDance's Seed3D 3.0 generates 3D objects with 4K geometry and 8K textures",
+"s": "ByteDance's Seed3D 3.0 generates 3D objects with 4K geometry and 8K textures. Users can choose from five levels of precision for tasks ranging from design sketches to 3D printing. The system also breaks complex objects into individually editable parts and produces simulation models for robot testing. The article ByteDance's Seed3D 3.0 generates 3D objects with 4K geometry and 8K textures appeared first on The Decoder."
+},
+"https://openai.com/index/meet-skydive": {
+"t": "Meet Skydive",
+"s": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works."
+},
+"01M9KZC2XCV7V0ACEXN93AHMQF": {
+"t": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
+"s": "AI-driven attacks now move in minutes. We’ve updated our agreements, including to clarify how we power real-time defenses while keeping our customer privacy commitments intact."
+},
+"https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/": {
+"t": "The free Gemini Agent begins rolling out in Gemini app today",
+"s": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows."
+},
+"https://techcrunch.com/?p=3198333": {
+"t": "Google’s new Gemini agent takes on Muse and Instinct",
+"s": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea."
+},
+"https://the-decoder.com/?p=44136": {
+"t": "DeepSeek's V4.1-Flash-1214 update speeds up agents with parallel tool calls and expanded computer control",
+"s": "Deepseek is updating V4.1-Flash with parallel tool calls that it says should help agents complete tasks much faster. Despite a big jump in benchmark scores, the model still trails the leading proprietary models by a substantial margin, and the gap may even be widening a little. But Deepseek's prices remain well below those of its Western competitors in some cases. The article DeepSeek's V4.1-Flash-1214 update speeds up agents with parallel tool calls and expanded computer control appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=44132": {
+"t": "Blocking AI from cryptography research could backfire on cybersecurity, expert argues",
+"s": "After AI-powered attacks on widely used encryption came to light, OpenAI and Anthropic are blocking cryptography-related features in their models under pressure from the NSA. Cryptographer Paul Grubbs warns that the filters also affect legitimate research and give government agencies a dangerous knowledge advantage. For him, this marks the start of a new \"crypto war.\" The article Blocking AI from cryptography research could backfire on cybersecurity, expert argues appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=44126": {
+"t": "South Korea launches free, government-backed AI service to rival ChatGPT",
+"s": "South Korea is launching a free, government-backed AI service as an alternative to foreign offerings like ChatGPT. The article South Korea launches free, government-backed AI service to rival ChatGPT appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=44125": {
+"t": "How Meta's secret AI book project made scanners the next hardware casualty after GPUs and memory",
+"s": "Meta briefly bought up the world's supply of scanners for a secret AI book project. It was particularly interested in STEM textbooks. The article How Meta's secret AI book project made scanners the next hardware casualty after GPUs and memory appeared first on The Decoder."
+},
+"01M9KRMJE5AXC1NN572CAWY64K": {
+"t": "Programmable Flow Protection is now generally available",
+"s": "Programmable Flow Protection is now GA for Magic Transit, letting you filter custom UDP traffic with C programs verified via pfp-verifier. Test logic locally, replay PCAPs, and roll out rules safely for gaming, media, QUIC, and VPNs."
+},
+"https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/": {
+"t": "AI vultures devour remains of bankrupt companies and feast on employee data",
+"s": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data."
+},
+"https://the-decoder.com/?p=44122": {
+"t": "Video game traps can delay autonomous AI hackers, though newer models are already finding ways around them",
+"s": "Digital time sinks can slow down autonomous AI hackers, but stronger models can already get around some of these decoys. The article Video game traps can delay autonomous AI hackers, though newer models are already finding ways around them appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=44119": {
+"t": "What happened when Shanghai's AI industry grew too fast for the party to keep up",
+"s": "China's leaders are putting political control first, unsettling the country's AI companies by making it clear that they're not free to grow unchecked. The article What happened when Shanghai's AI industry grew too fast for the party to keep up appeared first on The Decoder."
+},
+"https://openai.com/business/customer-stories/coderabbit-design-production-codex": {
+"t": "At CodeRabbit, a designer turns ideas into software with Codex",
+"s": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production."
 }
 }
