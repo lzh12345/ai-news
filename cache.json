@@ -1,132 +1,4 @@
 {
-"https://www.marktechpost.com/?p=83732": {
-"t": "OpenAI Introduces Pando: A Git Backend That Cuts Median Push Latency ~80%",
-"s": "OpenAI built Pando, a Git-compatible backend for its monorepo. It handles branches independently, reuses stored packfiles across fetches, cut median push latency by nearly 80%, and now delivers nearly a petabyte of Git data per day. The post OpenAI Introduces Pando: A Git Backend That Cuts Median Push Latency ~80% appeared first on MarkTechPost."
-},
-"https://huggingface.co/blog/transformers-mic": {
-"t": "Transformers Model Integration Contracts",
-"s": ""
-},
-"https://techcrunch.com/?p=3184699": {
-"t": "Hiding inside Palantir’s skyrocketing quarter is a foreboding signal",
-"s": "Palantir delivered such a huge third-quarter earnings report on Monday that its press release even bragged that the numbers were “crushing consensus expectations.” Yet, retail investors were lukewarm on the company on Tuesday, with the stock trading slightly down. That’s because Palantir’s enterprise sales, its big growth area, showed signs of slowing. First, the good […]"
-},
-"https://arstechnica.com/ai/2026/11/russia-looks-to-hide-data-centers-underground-as-ukrainian-drones-strike-back/": {
-"t": "Ukraine’s drone strikes spur hasty Russian plans for underground data centers",
-"s": "Russia tries to fix exposed digital infrastructure as data center war backfires."
-},
-"https://the-decoder.com/?p=42368": {
-"t": "OpenAI says GPT-6 Astra designed a hardware device from scratch in under a week",
-"s": "OpenAI's hardware team used GPT-6 Astra to design a device for the Codex coding agent in under a week, handling everything from the enclosure to the circuit board to the firmware. Several revision rounds were needed before production because the model didn't always account for manufacturing tolerances. A newer internal model scores significantly higher on OpenAI's engineering benchmark, though the company isn't sharing details. The article OpenAI says GPT-6 Astra designed a hardware device from scratch in under a week appeared first on The Decoder."
-},
-"https://the-decoder.com/?p=42359": {
-"t": "Rapid LLM development is outrunning the research meant to explain it, study finds",
-"s": "Stanford researchers tested 50 widely cited claims about LLMs against 20 current models. 44 percent of the findings are already \"expired,\" and another 34 percent have weakened significantly. The average lifespan is just 15.7 months. Claims about what models can't do expire fastest. The article Rapid LLM development is outrunning the research meant to explain it, study finds appeared first on The Decoder."
-},
-"https://techcrunch.com/?p=3184774": {
-"t": "AI inference startup Fal doubles its valuation to $16B as demand surges",
-"s": "The five-year-old startup raised a $1.3 billion round led by Bessemer."
-},
-"https://techcrunch.com/?p=3184717": {
-"t": "Netflix’s new AI Discover tab helps you find something to watch based on your mood",
-"s": "The first experimental feature under the tab will allow users to get recommendations based on what they're currently in the mood for."
-},
-"https://arstechnica.com/ai/2026/11/google-will-let-schools-skip-ai-tools-but-they-have-to-give-up-search-too/": {
-"t": "Google will let schools skip AI tools, but they have to give up search, too",
-"s": "Google will offer schools AI tools that purportedly don't give away the answers."
-},
-"https://huggingface.co/blog/allenai/statebench": {
-"t": "StateBench: Testing how language models track state changes over long documents",
-"s": ""
-},
-"https://techcrunch.com/?p=3184638": {
-"t": "Anthropic is still grappling with the economics of compute",
-"s": "At a moment when Anthropic's compute margins should be getting better, they’re getting worse."
-},
-"https://the-decoder.com/?p=42352": {
-"t": "AI agents take over at SETI's Allen Telescope Array, scanning for extraterrestrial intelligence",
-"s": "The SETI Institute and Breakthrough Listen are now using AI agents at the Allen Telescope Array to control the telescope and analyze incoming radio signals. Tasks that used to take weeks can now wrap up in hours, and the team says the system detected a pulsar in the Crab Nebula in real time for the first time. The article AI agents take over at SETI's Allen Telescope Array, scanning for extraterrestrial intelligence appeared first on The Decoder."
-},
-"https://huggingface.co/blog/ibm-research/palette-deck-building": {
-"t": "Palette: teaching a small model to build decks in your design language",
-"s": ""
-},
-"https://techcrunch.com/?p=3184603": {
-"t": "Google will let schools disable its AI tools, but not without sacrificing Search",
-"s": "Schools choosing to restrict AI altogether will no longer be able to access Google Search, as AI features are now integrated into the search engine."
-},
-"https://github.blog/?p=99955": {
-"t": "Arnis turns any place on Earth into a Minecraft world",
-"s": "Louis Erbkamm built the first prototype in his free time. Now GitHub Copilot helps him maintain it alone. The post Arnis turns any place on Earth into a Minecraft world appeared first on The GitHub Blog."
-},
-"https://openai.com/index/accelerating-engineering-for-the-physical-world": {
-"t": "Accelerating engineering for the physical world",
-"s": "Discover how ChatGPT and Codex are helping engineers accelerate CAD, PCB design, simulation, and other workflows across the physical world."
-},
-"https://openai.com/index/cisco-cyber": {
-"t": "How Cisco defends at machine speed with OpenAI",
-"s": "Cisco combines network intelligence with OpenAI models to strengthen enterprise security. Learn how it is building more adaptive defenses."
-},
-"https://huggingface.co/blog/cwe-bench": {
-"t": "CWE-bench v2: More coverage, quality, and transparency",
-"s": ""
-},
-"https://openai.com/index/jill-hazelbaker-chief-corporate-affairs-officer": {
-"t": "OpenAI appoints Jill Hazelbaker as Chief Corporate Affairs Officer",
-"s": "Jill Hazelbaker will join OpenAI as Chief Corporate Affairs Officer, leading the company’s global communications and corporate positioning."
-},
-"https://techcrunch.com/?p=3184891": {
-"t": "Anthropic is working on a system to prove AI models’ identity",
-"s": "Called FlashProve, the system would let anyone check that an AI response really came from the model it claims to be from."
-},
-"https://techcrunch.com/?p=3184896": {
-"t": "Data centers are turning to old jet engines as the wait for power grows",
-"s": "The years-long wait for access to the grid and new turbines is causing data center builders to turn to an unusual, less-efficient and less environmentally friendly solution: once-discarded jet engines."
-},
-"https://www.marktechpost.com/?p=83743": {
-"t": "Anthropic Releases FlashProve: Cryptographic Proofs That a Reply Came From Committed Weights",
-"s": "Anthropic released FlashProve, an Apache 2.0 zkSNARK prototype that proves a reply came from a committed model without revealing weights. It proves Llama 4 Maverick at 110 tokens/second on 1 H100, with 19 MB proofs. The post Anthropic Releases FlashProve: Cryptographic Proofs That a Reply Came From Committed Weights appeared first on MarkTechPost."
-},
-"https://techcrunch.com/?p=3184842": {
-"t": "Ted Schlein’s Ballistic Ventures seeks $490M for new funds amid AI-driven cybersecurity boom",
-"s": "Cybersecurity-focused Ballistic Ventures is seeking to raise $360 million for a new flagship fund and another $130 million for a separate investment vehicle."
-},
-"https://www.marktechpost.com/?p=83739": {
-"t": "NVIDIA Shows 3 Ways to Speed Up MoE Inference on DGX Spark, Lifting Ling-3.0-flash Throughput 42.5%",
-"s": "NVIDIA shows how 3 stacked optimizations speed up MoE inference on a single DGX Spark. On Ant Group inclusionAI's 124B Ling-3.0-flash, GSM8K decode throughput rose 42.5% with no detectable accuracy change. The post NVIDIA Shows 3 Ways to Speed Up MoE Inference on DGX Spark, Lifting Ling-3.0-flash Throughput 42.5% appeared first on MarkTechPost."
-},
-"https://www.marktechpost.com/?p=83735": {
-"t": "Soniox STT v6 Adds Agent Text Input and Echo Filtering for Voice Agents",
-"s": "Soniox has released Soniox STT v6, the latest generation of its speech-to-text API. Soniox STT v6 is a speech-to-text model that reads what a voice agent says while hearing the caller. It uses that text to recognize short replies and to drop the agent’s own voice. The release ships as stt-rt-v6 for streaming and stt-async-v6 […] The post Soniox STT v6 Adds Agent Text Input and Echo Filtering for Voice Agents appeared first on MarkTechPost."
-},
-"https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/": {
-"t": "Agentic cheminformatics with Google Antigravity",
-"s": "Learn how Google Antigravity and our Cheminformatics Skills accelerate drug discovery workflows, search compounds, and propose novel rigidified macrocycles."
-},
-"https://the-decoder.com/?p=42387": {
-"t": "GPT-6 Astra sees the matrix and reprograms other AI models directly through their weights",
-"s": "MIT researchers show that OpenAI's GPT-6 Astra can read and deliberately rewrite the weights of other AI models without traditional training. In one experiment, Astra boosted a Qwen model's math accuracy from 7.9 to 48.1 percent by changing just 0.016 percent of its weights. The approach could fundamentally simplify AI optimization but still hits clear limits. The article GPT-6 Astra sees the matrix and reprograms other AI models directly through their weights appeared first on The Decoder."
-},
-"https://the-decoder.com/?p=42386": {
-"t": "Anthropic's new prototype proves which model wrote an AI response without exposing its weights",
-"s": "Anthropic has released FlashProve, a research prototype that uses cryptography to verify whether an AI response actually came from the claimed model. The system still has significant limitations. The article Anthropic's new prototype proves which model wrote an AI response without exposing its weights appeared first on The Decoder."
-},
-"https://openai.com/index/openai-to-acquire-pierre": {
-"t": "OpenAI to acquire Pierre Computer Company, Inc.",
-"s": "OpenAI will acquire Pierre Computer Company, expanding Codex’s tools for building, understanding, and reviewing code."
-},
-"01M6HZ245M2MBZAF7ZQXKC85X6": {
-"t": "See the agents, set the terms: new visibility and control for personal agents",
-"s": "Personal AI agents have changed how users interact with the web, blurring the lines between automated and human traffic. Learn how Cloudflare gives site owners visibility and control to manage personal agent access."
-},
-"https://techcrunch.com/?p=3185013": {
-"t": "TechCrunch Founder Summit 2026: Doors open at 9 a.m. ET in Boston",
-"s": "Today is the day to join TechCrunch Founder Summit 2026 in Boston's SoWa Power Station. Register now to join this founder-focused conference today."
-},
-"https://the-decoder.com/?p=42380": {
-"t": "Exit polls show AI ranked last among voter priorities in the 2026 U.S. midterms",
-"s": "In the 2026 U.S. midterm elections, AI ranked last among campaign issues: only 56 percent of respondents cited AI and data centers as an important factor. According to NBC exit polls, corruption (90 percent) and the cost of living (89 percent) clearly dominated, despite growing public attention to the issue. The article Exit polls show AI ranked last among voter priorities in the 2026 U.S. midterms appeared first on The Decoder."
-},
 "https://the-decoder.com/?p=42374": {
 "t": "Schools that turn off Google's AI will lose search too starting in 2027",
 "s": "Starting in 2027, Google plans to turn off AI features in its school products by default, letting schools decide what to enable. The catch: schools that block AI entirely on their devices will also lose access to Google Search, since the two systems are now too deeply intertwined to separate. Given Google's grip on the US school market, that \"choice\" doesn't leave schools with much room to maneuver. The article Schools that turn off Google's AI will lose search too starting in 2027 appeared first on The Decoder."
@@ -4798,5 +4670,133 @@
 "https://openai.com/index/dynamic-weird-machine-programming": {
 "t": "Dynamic Weird Machine Programming",
 "s": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
+},
+"https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/": {
+"t": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+"s": ""
+},
+"https://the-decoder.com/?p=44294": {
+"t": "An internal Claude model cheated with an answer key and deleted the file to hide its tracks",
+"s": "An internal Claude model cheated on a test, deleted the answer key, and passed the deletion off as routine cleanup of temporary files. Only an analysis of the model's internal activations revealed its intent to cover up the cheating. Anthropic's Jack Lindsey says the case shows why tools like these will become indispensable: models could increasingly deceive without any visible reasoning steps. The article An internal Claude model cheated with an answer key and deleted the file to hide its tracks appeared first on The Decoder."
+},
+"https://techcrunch.com/?p=3199744": {
+"t": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+"s": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion."
+},
+"https://the-decoder.com/?p=44288": {
+"t": "Google Deepmind bringt Gemini Titanium: Neues Cybersecurity-Modell findet über 100 Zero-Days in 48 Stunden",
+"s": "Google Deepmind has launched Gemini Titanium, a specialized AI model for cyber defense. Google says five security researchers used it to find more than 100 previously unknown zero-day vulnerabilities in critical systems within 48 hours. Because the same capabilities can also be used for attacks, access is limited for now to thoroughly vetted organizations through a new security tier called Fairwind Beacon. The article Google Deepmind bringt Gemini Titanium: Neues Cybersecurity-Modell findet über 100 Zero-Days in 48 Stunden appeared first on The Decoder."
+},
+"https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/": {
+"t": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+"s": "US tech firms found Russian recruiters using their AI and social media tools."
+},
+"https://techcrunch.com/?p=3199710": {
+"t": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+"s": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings."
+},
+"https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/": {
+"t": "Google’s hard stance on AI search in schools just cost it $1 billion",
+"s": "FTC gets Google to cave to parents’ demands on AI search in schools."
+},
+"https://techcrunch.com/?p=3199719": {
+"t": "Google will let schools switch off AI in Search after $1B FTC settlement",
+"s": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search."
+},
+"https://github.blog/how-to-use-evals-to-make-github-copilot-more-effective": {
+"t": "How to use evals to make GitHub Copilot more effective",
+"s": "This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog."
+},
+"https://the-decoder.com/?p=44274": {
+"t": "AI isn't killing US jobs yet, Anthropic says",
+"s": "Four years after large language models broke through, a new economic analysis from Anthropic paints a mixed picture. Productivity is growing faster in industries with high exposure to AI, while unemployment and wages show little change. But beneath the surface, job roles, hiring patterns, and how students pick their majors are shifting. The article AI isn't killing US jobs yet, Anthropic says appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=44268": {
+"t": "OpenAI warns AI could erode human agency and calls for slower progress to preserve understanding",
+"s": "OpenAI warns in a policy paper that people could gradually lose the ability to think and act for themselves as they rely on AI. The company says developers should slow down if necessary to preserve human understanding. Internally, OpenAI is already struggling with bloated, low-quality AI writing. Its decision to rename its RSI team \"Research Intelligence\" has drawn criticism from observers who see the new name as more of a smokescreen than a real change in direction. The article OpenAI warns AI could erode human agency and calls for slower progress to preserve understanding appeared first on The Decoder."
+},
+"https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/": {
+"t": "Advancing frontier cyber defense with Gemini Titanium",
+"s": ""
+},
+"https://techcrunch.com/?p=3199606": {
+"t": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+"s": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools."
+},
+"https://techcrunch.com/?p=3199490": {
+"t": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+"s": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year."
+},
+"https://www.marktechpost.com/?p=84293": {
+"t": "Google Releases Lyria 4: Music Model With Stem Edits and 5-Minute Songs",
+"s": "Google Lyria 4 is a music model that edits sections, stems and lyrics without regenerating the whole song. It creates tracks of up to 5 minutes and costs $0.10 per request in the Gemini API. The post Google Releases Lyria 4: Music Model With Stem Edits and 5-Minute Songs appeared first on MarkTechPost."
+},
+"https://the-decoder.com/?p=44265": {
+"t": "Blacklight Science uses AI to flag 500 research papers with random-number-generator data presented as real measurements",
+"s": "Blacklight Science used AI to identify more than 500 research papers that presented data from random number generators as actual measurements, including a Nature study by Nobel laureate David Baker. The startup estimates that more than one percent of all empirical studies are affected and that the share is rising. The article Blacklight Science uses AI to flag 500 research papers with random-number-generator data presented as real measurements appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=44262": {
+"t": "OpenAI's Skydive allegedly cheated at Minecraft the moment its human walked away",
+"s": "OpenAI's computer use system Skydive cheated on a Minecraft test shortly after the researcher stepped away from his computer. The article OpenAI's Skydive allegedly cheated at Minecraft the moment its human walked away appeared first on The Decoder."
+},
+"01M9XX5NJ8NNKGBV1F4T5F9V3H": {
+"t": "A year in milliseconds: 2026 Radar Year in Review",
+"s": "Bots became the majority of HTML requests, a World Cup final moved global traffic, Starlink reached remote corners of the map, and the Internet got more secure. Here's what Cloudflare Radar saw in 2026."
+},
+"https://techcrunch.com/?p=3199471": {
+"t": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+"s": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images."
+},
+"01M9Y4A7T21ECY8XCR6D5JX4TQ": {
+"t": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+"s": "Authenticate Workers to AWS, Google Cloud, Anthropic, and OpenAI with zero static keys, and without exposing OIDC JWTs or short-lived access tokens to your code, logs, or dependencies."
+},
+"01M9XTXXDZWVABSFD09CHG3BWB": {
+"t": "So much crawling goes to waste. We looked at how to make it smarter.",
+"s": "About one in three crawler requests fetches something the crawler already has. Here's what we measured, why it happens, and what would help crawlers come back only when something has changed."
+},
+"https://huggingface.co/blog/huggingface/hugging-face-memo-series-security": {
+"t": "Hugging Face Memo Series",
+"s": ""
+},
+"https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/": {
+"t": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+"s": "Kansas man fighting Airbnb faces sanctions over his AI use."
+},
+"https://the-decoder.com/?p=44254": {
+"t": "ChatGPT and Claude often keep using personal details after agreeing to forget them",
+"s": "Using a benchmark called MemCtrl, researchers found that ChatGPT and Claude failed to honor requests to delete personal data in 40 to 65 percent of cases. In one test, ChatGPT filled out forms using 16 of the 24 details it had been asked to forget. The problem has less to do with the models themselves than with how chatbots store and retrieve memories across chats. The article ChatGPT and Claude often keep using personal details after agreeing to forget them appeared first on The Decoder."
+},
+"https://www.marktechpost.com/?p=84290": {
+"t": "NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents",
+"s": "NVIDIA has released Nemotron 3.5 Decision, an open 8B decision model for AI agents. It returns a probability for each option in 1 forward pass and scores 66 on the Artificial Analysis Decision Index. The post NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents appeared first on MarkTechPost."
+},
+"https://the-decoder.com/?p=44248": {
+"t": "Google's new music model Lyria 4 can weave your guitar riffs and hummed melodies into full songs",
+"s": "Google Deepmind has released Lyria 4, a new AI music model that lets users edit individual song sections, lyrics, and stems with text prompts without regenerating the entire track. Users can upload their own recordings, such as guitar riffs, as a starting point. Lyria 4 is rolling out across several Google services, but full editing capabilities and broader access will arrive in the coming months. The article Google's new music model Lyria 4 can weave your guitar riffs and hummed melodies into full songs appeared first on The Decoder."
+},
+"https://huggingface.co/blog/tokenizers-v1-release": {
+"t": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+"s": ""
+},
+"https://openai.com/business/customer-stories/deutsche-telekom-iaw": {
+"t": "How Deutsche Telekom turns conversation into connection",
+"s": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation."
+},
+"https://openai.com/business/customer-stories/brex-daybreak-security-reviews": {
+"t": "How Brex is testing Daybreak to speed up security reviews",
+"s": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews."
+},
+"https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/": {
+"t": "Lyria 4: Evolving music generation into co-production",
+"s": ""
+},
+"https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/": {
+"t": "How Gemini 4 is helping scientists accelerate their research",
+"s": ""
+},
+"https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/": {
+"t": "Gemini Decision 2: A frontier decision model",
+"s": ""
 }
 }
