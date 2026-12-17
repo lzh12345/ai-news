@@ -1,36 +1,4 @@
 {
-"https://the-decoder.com/?p=42374": {
-"t": "Schools that turn off Google's AI will lose search too starting in 2027",
-"s": "Starting in 2027, Google plans to turn off AI features in its school products by default, letting schools decide what to enable. The catch: schools that block AI entirely on their devices will also lose access to Google Search, since the two systems are now too deeply intertwined to separate. Given Google's grip on the US school market, that \"choice\" doesn't leave schools with much room to maneuver. The article Schools that turn off Google's AI will lose search too starting in 2027 appeared first on The Decoder."
-},
-"https://openai.com/index/daybreak-red-aws-govcloud": {
-"t": "Daybreak Red is now available in AWS GovCloud (US-East)",
-"s": "Daybreak Red brings GPT-5.6 Cyber to approved customers in AWS GovCloud (US-East) through Amazon Bedrock for authorized cybersecurity work."
-},
-"https://www.marktechpost.com/?p=83746": {
-"t": "Tencent WeVisOne-VL Unifies Detection, OCR, Segmentation and Matting",
-"s": "Tencent’s WeChat Vision team released WeVisOne-VL, an Apache 2.0 vision language model in 2B and 4B sizes. It handles detection, OCR, counting, segmentation and alpha matting in one model, with a 9.6M-parameter pixel decoder. The post Tencent WeVisOne-VL Unifies Detection, OCR, Segmentation and Matting appeared first on MarkTechPost."
-},
-"https://techcrunch.com/?p=3185152": {
-"t": "OpenAI is already trying to shape the 2028 election",
-"s": "OpenAI’s Chris Lehane wants AI to define the 2028 election, proposing a new social contract that could benefit Americans while also advancing the AI giant’s own business interests."
-},
-"https://techcrunch.com/?p=3185181": {
-"t": "Meta acquires AI coding startup Conductor",
-"s": "The startup allows software engineers to deploy teams of agents to work on various aspects of a project simultaneously."
-},
-"https://arstechnica.com/tech-policy/2026/11/big-tech-claims-voters-ai-backlash-is-anti-trump-not-anti-tech/": {
-"t": "Big Tech claims voters’ AI backlash is “anti-Trump” not “anti-tech”",
-"s": "Tech industry in denial as US overwhelmingly votes to restrict AI, data centers."
-},
-"https://the-decoder.com/?p=42404": {
-"t": "ChatGPT can now turn text prompts and photos into animated GIFs with OpenAI's Images 2.6 model",
-"s": "OpenAI is adding a GIF feature to ChatGPT. With the new Images 2.6 model, users can create animated GIFs from text prompts or photos and then adjust speed and individual frames. The model's image consistency is strong enough to keep characters recognizable across frames, making flipbook-style animation possible. According to OpenAI, users now generate more than four billion images per week. The article ChatGPT can now turn text prompts and photos into animated GIFs with OpenAI's Images 2.6 model appeared first on The Decoder."
-},
-"https://techcrunch.com/?post_type=tc_video&p=3185186": {
-"t": "Open source AI is booming. Hugging Face explains who profits.",
-"s": "Open source models are becoming more mainstream as enterprises, governments and startups alike rely on the promise of lower costs, more control, and more flexibility. But as increasingly capable models become more freely available, how do companies capture value? And with Chinese open models gaining ground, can American players keep up? On this episode of […]"
-},
 "https://techcrunch.com/?p=3185129": {
 "t": "DuckDuckGo pitches itself to schools amid backlash over Google’s AI policy",
 "s": "DuckDuckGo is courting schools frustrated by Google's AI restrictions, pointing educators to its search engine and options to disable AI features."
@@ -4798,5 +4766,37 @@
 "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/": {
 "t": "Gemini Decision 2: A frontier decision model",
 "s": ""
+},
+"https://www.marktechpost.com/?p=84309": {
+"t": "Best AI Decision Models in 2026: 10 Models Ranked and Compared",
+"s": "We rank the 10 best AI decision models of 2026 by independent Decision Index score. The guide compares GLiDE v1.3, Gemini Decision 2, SubQ Snap 1.3, Bison-1, Jev and others on speed, cost and open weights. The post Best AI Decision Models in 2026: 10 Models Ranked and Compared appeared first on MarkTechPost."
+},
+"https://techcrunch.com/?p=3200114": {
+"t": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+"s": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps."
+},
+"https://www.marktechpost.com/?p=84299": {
+"t": "Google Releases Gemini Decision 2, a Multimodal Model Scoring 79 on AA",
+"s": "Google has released Gemini Decision 2, a multimodal decision model that returns probabilities instead of text. It scores 79 on the Artificial Analysis Decision Index and costs $0.10 per 1M input tokens, with free output. The post Google Releases Gemini Decision 2, a Multimodal Model Scoring 79 on AA appeared first on MarkTechPost."
+},
+"https://techcrunch.com/?p=3200117": {
+"t": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+"s": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices."
+},
+"https://techcrunch.com/?p=3199841": {
+"t": "Google launches Titanium, its first dedicated frontier cyber model",
+"s": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says."
+},
+"https://techcrunch.com/?p=3199892": {
+"t": "State AGs say they don’t need new laws to rein in frontier AI",
+"s": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation."
+},
+"https://techcrunch.com/?p=3199861": {
+"t": "Muse arrives on Meta AI glasses in the US",
+"s": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word."
+},
+"photopeel-layer-decomposition": {
+"t": "PhotoPeel: Decomposing Photos into Multiple Layers",
+"s": "Image layer decomposition converts an image into editable RGBA foreground layers and a background image. However, pretrained diffusion models typically use VAEs that encode only RGB images. Most decomposition methods therefore train a specialized RGBA-VAE or an additional alpha decoder, which adds a separate training stage before adapting the diffusion backbone. We introduce PhotoPeel, which adapts a pretrained diffusion transformer for multi-layer decomposition while keeping its original RGB-VAE frozen. Representing each foreground alpha matte as a grayscale image allows the same VAE to…"
 }
 }
