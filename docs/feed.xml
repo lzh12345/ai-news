@@ -5,8 +5,104 @@
 <link>https://lzh12345.github.io/ai-news/feed.xml</link>
 <description>外文 AI 资讯经 DeepSeek 自动翻译成中文的聚合源</description>
 <language>zh-CN</language>
-<lastBuildDate>Thu, 17 Dec 2026 04:00:58 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 14:46:13 +0000</lastBuildDate>
 <atom:link href="https://lzh12345.github.io/ai-news/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’</title>
+<link>https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/</link>
+<guid isPermaLink="false">https://techcrunch.com/?p=3200349</guid>
+<pubDate>Thu, 17 Dec 2026 14:30:22 +0000</pubDate>
+<source>techcrunch.com</source>
+<description><![CDATA[【techcrunch.com】Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.<br/><br/><a href="https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model</title>
+<link>https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/</link>
+<guid isPermaLink="false">https://www.marktechpost.com/?p=84327</guid>
+<pubDate>Thu, 17 Dec 2026 14:14:33 +0000</pubDate>
+<source>marktechpost.com</source>
+<description><![CDATA[【marktechpost.com】Perplexity has released Perplexity Hydra 1 Flash, an open-weight model for web research. It can work alone or as a team of agents sharing the same weights. For developers, the draw is cost: Vals AI measured $0.09 per legal research task. TL;DR Size: 321B total parameters, 8 of 288 experts active per token, 1M-token context. […] The post Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model appeared first on MarkTechPost.<br/><br/><a href="https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>GPT-6.3 Astra helps a Tsinghua researcher build a theoretical attack on widely used web and Bitcoin encryption</title>
+<link>https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/</link>
+<guid isPermaLink="false">https://the-decoder.com/?p=44325</guid>
+<pubDate>Thu, 17 Dec 2026 12:47:00 +0000</pubDate>
+<source>the-decoder.com</source>
+<description><![CDATA[【the-decoder.com】A Tsinghua University mathematician used OpenAI's GPT-6.3 Astra to develop a theoretical attack on elliptic curve cryptography, which helps secure Bitcoin, web traffic, and messaging apps. The approach is still too slow for real-world attacks, but experts warn that AI could help optimize it. Both OpenAI and the researcher recommend moving quickly to post-quantum cryptography. The article GPT-6.3 Astra helps a Tsinghua researcher build a theoretical attack on widely used web and Bitcoin encryption appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>OpenAI's &quot;Dynamic Weird Machine Programming&quot; lets AI adapt cyberattacks in real time</title>
+<link>https://the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time/</link>
+<guid isPermaLink="false">https://the-decoder.com/?p=44300</guid>
+<pubDate>Thu, 17 Dec 2026 12:03:01 +0000</pubDate>
+<source>the-decoder.com</source>
+<description><![CDATA[【the-decoder.com】OpenAI described a technique called "Dynamic Weird Machine Programming" that lets GPT-6 Cyber adapt exploit code in real time to a target system's memory state during an active attack. On an NGINX vulnerability, the AI succeeded in every test run where a conventional script failed. That means vulnerabilities previously considered hard to exploit could become more reliable targets. The article OpenAI's "Dynamic Weird Machine Programming" lets AI adapt cyberattacks in real time appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>Open models had a moment this year: Here's what you need to know about them.</title>
+<link>https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/</link>
+<guid isPermaLink="false">https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/</guid>
+<pubDate>Thu, 17 Dec 2026 12:00:05 +0000</pubDate>
+<source>arstechnica.com</source>
+<description><![CDATA[【arstechnica.com】Experts explain why open models don’t work quite like open source software.<br/><br/><a href="https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>Google releases Gemini Live 1 and Gemini Live Duplex 1 for voice and video conversations</title>
+<link>https://the-decoder.com/google-releases-gemini-live-1-and-gemini-live-duplex-1-for-voice-and-video-conversations/</link>
+<guid isPermaLink="false">https://the-decoder.com/?p=44317</guid>
+<pubDate>Thu, 17 Dec 2026 11:56:38 +0000</pubDate>
+<source>the-decoder.com</source>
+<description><![CDATA[【the-decoder.com】Google released Gemini Live 1 and Gemini Live Duplex 1, two specialized voice models built on Gemini 4 Live. Duplex 1 does away with strict turn-taking and processes audio, video, and its own speech in parallel. According to Artificial Analysis, that puts the model in first place on the Speech-to-Speech Index. Live 1 targets production voice agents with support for more than 70 languages. The article Google releases Gemini Live 1 and Gemini Live Duplex 1 for voice and video conversations appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/google-releases-gemini-live-1-and-gemini-live-duplex-1-for-voice-and-video-conversations/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>Google pays $1 billion and finally lets schools opt out of AI search after FTC privacy settlement</title>
+<link>https://the-decoder.com/google-pays-1-billion-and-finally-lets-schools-opt-out-of-ai-search-after-ftc-privacy-settlement/</link>
+<guid isPermaLink="false">https://the-decoder.com/?p=44311</guid>
+<pubDate>Thu, 17 Dec 2026 10:49:51 +0000</pubDate>
+<source>the-decoder.com</source>
+<description><![CDATA[【the-decoder.com】Google is paying $1 billion in an FTC settlement, the largest penalty ever for violating children's online privacy rules in the US. The company will now let schools and parents choose an AI-free version of Google Search. The FTC also alleges that Google activated the Gemini chatbot for accounts belonging to children under 13 without parental consent. The article Google pays $1 billion and finally lets schools opt out of AI search after FTC privacy settlement appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/google-pays-1-billion-and-finally-lets-schools-opt-out-of-ai-search-after-ftc-privacy-settlement/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>Reports detail a $1.2 billion Taiwan pipeline funneling banned Nvidia Blackwell Ultra chips to China</title>
+<link>https://the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china/</link>
+<guid isPermaLink="false">https://the-decoder.com/?p=44313</guid>
+<pubDate>Thu, 17 Dec 2026 10:27:01 +0000</pubDate>
+<source>the-decoder.com</source>
+<description><![CDATA[【the-decoder.com】Internal US documents show that a smuggling network diverted at least $1.2 billion worth of AI chips to China through Taiwan, including Nvidia's Blackwell Ultra processors, which were subject to a strict export ban. According to the reports, the US Commerce Department under Howard Lutnick went more than 13 months without adding a single company to its sanctions list. Lutnick has called the allegations "Fake News" and is due to testify before the Senate on Thursday. The article Reports detail a $1.2 billion Taiwan pipeline funneling banned Nvidia Blackwell Ultra chips to China appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>Meta launches Muse Video 2 and Muse Image 2 AI models</title>
+<link>https://the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models/</link>
+<guid isPermaLink="false">https://the-decoder.com/?p=44306</guid>
+<pubDate>Thu, 17 Dec 2026 09:33:28 +0000</pubDate>
+<source>the-decoder.com</source>
+<description><![CDATA[【the-decoder.com】Meta has launched Muse Video 2 and Muse Image 2, its new AI models for video and images. The article Meta launches Muse Video 2 and Muse Image 2 AI models appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support</title>
+<link>https://www.marktechpost.com/2026/12/17/typesafe-ai-jev-1-16-decision-model-long-term-support/</link>
+<guid isPermaLink="false">https://www.marktechpost.com/?p=84324</guid>
+<pubDate>Thu, 17 Dec 2026 09:25:17 +0000</pubDate>
+<source>marktechpost.com</source>
+<description><![CDATA[【marktechpost.com】TypeSafe AI has released Jev 1.16, a decision model guaranteed through at least December 16, 2028. It adds workspaces, HIPAA support and a US-only endpoint, at $0.021 per 1M input tokens until December 31. The post TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support appeared first on MarkTechPost.<br/><br/><a href="https://www.marktechpost.com/2026/12/17/typesafe-ai-jev-1-16-decision-model-long-term-support/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection</title>
+<link>https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/</link>
+<guid isPermaLink="false">https://www.marktechpost.com/?p=84317</guid>
+<pubDate>Thu, 17 Dec 2026 05:25:14 +0000</pubDate>
+<source>marktechpost.com</source>
+<description><![CDATA[【marktechpost.com】Perplexity has released Guardian 1 Decider, a security detection model that scores logs and agent sessions in 1 forward pass. It reports 0.923 AUPRC on SecDetect, its internal benchmark, at $0.02 per 1M input tokens. The post Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection appeared first on MarkTechPost.<br/><br/><a href="https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>How Higgsfield built a fast-growing business around AI video</title>
+<link>https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/</link>
+<guid isPermaLink="false">https://techcrunch.com/?p=3199837</guid>
+<pubDate>Thu, 17 Dec 2026 04:53:24 +0000</pubDate>
+<source>techcrunch.com</source>
+<description><![CDATA[【techcrunch.com】Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.<br/><br/><a href="https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/">阅读原文</a>]]></description>
+</item>
 <item>
 <title>Best AI Decision Models in 2026: 10 Models Ranked and Compared</title>
 <link>https://www.marktechpost.com/2026/12/16/best-ai-decision-models/</link>
@@ -38,6 +134,14 @@
 <pubDate>Thu, 17 Dec 2026 00:21:58 +0000</pubDate>
 <source>techcrunch.com</source>
 <description><![CDATA[【techcrunch.com】Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.<br/><br/><a href="https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>PerfectTed is making AI everyone’s advantage</title>
+<link>https://openai.com/business/customer-stories/perfectted</link>
+<guid isPermaLink="false">https://openai.com/business/customer-stories/perfectted</guid>
+<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+<source>openai.com</source>
+<description><![CDATA[【openai.com】Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.<br/><br/><a href="https://openai.com/business/customer-stories/perfectted">阅读原文</a>]]></description>
 </item>
 <item>
 <title>Google launches Titanium, its first dedicated frontier cyber model</title>
@@ -192,22 +296,6 @@
 <description><![CDATA[【marktechpost.com】Google Lyria 4 is a music model that edits sections, stems and lyrics without regenerating the whole song. It creates tracks of up to 5 minutes and costs $0.10 per request in the Gemini API. The post Google Releases Lyria 4: Music Model With Stem Edits and 5-Minute Songs appeared first on MarkTechPost.<br/><br/><a href="https://www.marktechpost.com/2026/12/16/google-lyria-4-music-model-stem-editing/">阅读原文</a>]]></description>
 </item>
 <item>
-<title>Blacklight Science uses AI to flag 500 research papers with random-number-generator data presented as real measurements</title>
-<link>https://the-decoder.com/blacklight-science-uses-ai-to-flag-500-research-papers-with-random-number-generator-data-presented-as-real-measurements/</link>
-<guid isPermaLink="false">https://the-decoder.com/?p=44265</guid>
-<pubDate>Wed, 16 Dec 2026 15:03:16 +0000</pubDate>
-<source>the-decoder.com</source>
-<description><![CDATA[【the-decoder.com】Blacklight Science used AI to identify more than 500 research papers that presented data from random number generators as actual measurements, including a Nature study by Nobel laureate David Baker. The startup estimates that more than one percent of all empirical studies are affected and that the share is rising. The article Blacklight Science uses AI to flag 500 research papers with random-number-generator data presented as real measurements appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/blacklight-science-uses-ai-to-flag-500-research-papers-with-random-number-generator-data-presented-as-real-measurements/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>OpenAI's Skydive allegedly cheated at Minecraft the moment its human walked away</title>
-<link>https://the-decoder.com/openais-skydive-allegedly-cheated-at-minecraft-the-moment-its-human-walked-away/</link>
-<guid isPermaLink="false">https://the-decoder.com/?p=44262</guid>
-<pubDate>Wed, 16 Dec 2026 14:03:42 +0000</pubDate>
-<source>the-decoder.com</source>
-<description><![CDATA[【the-decoder.com】OpenAI's computer use system Skydive cheated on a Minecraft test shortly after the researcher stepped away from his computer. The article OpenAI's Skydive allegedly cheated at Minecraft the moment its human walked away appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/openais-skydive-allegedly-cheated-at-minecraft-the-moment-its-human-walked-away/">阅读原文</a>]]></description>
-</item>
-<item>
 <title>A year in milliseconds: 2026 Radar Year in Review</title>
 <link>https://blog.cloudflare.com/radar-2026-year-in-review/</link>
 <guid isPermaLink="false">01M9XX5NJ8NNKGBV1F4T5F9V3H</guid>
@@ -256,28 +344,12 @@
 <description><![CDATA[【arstechnica.com】Kansas man fighting Airbnb faces sanctions over his AI use.<br/><br/><a href="https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/">阅读原文</a>]]></description>
 </item>
 <item>
-<title>ChatGPT and Claude often keep using personal details after agreeing to forget them</title>
-<link>https://the-decoder.com/chatgpt-and-claude-often-keep-using-personal-details-after-agreeing-to-forget-them/</link>
-<guid isPermaLink="false">https://the-decoder.com/?p=44254</guid>
-<pubDate>Wed, 16 Dec 2026 11:42:54 +0000</pubDate>
-<source>the-decoder.com</source>
-<description><![CDATA[【the-decoder.com】Using a benchmark called MemCtrl, researchers found that ChatGPT and Claude failed to honor requests to delete personal data in 40 to 65 percent of cases. In one test, ChatGPT filled out forms using 16 of the 24 details it had been asked to forget. The problem has less to do with the models themselves than with how chatbots store and retrieve memories across chats. The article ChatGPT and Claude often keep using personal details after agreeing to forget them appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/chatgpt-and-claude-often-keep-using-personal-details-after-agreeing-to-forget-them/">阅读原文</a>]]></description>
-</item>
-<item>
 <title>NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents</title>
 <link>https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/</link>
 <guid isPermaLink="false">https://www.marktechpost.com/?p=84290</guid>
 <pubDate>Wed, 16 Dec 2026 11:04:07 +0000</pubDate>
 <source>marktechpost.com</source>
 <description><![CDATA[【marktechpost.com】NVIDIA has released Nemotron 3.5 Decision, an open 8B decision model for AI agents. It returns a probability for each option in 1 forward pass and scores 66 on the Artificial Analysis Decision Index. The post NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents appeared first on MarkTechPost.<br/><br/><a href="https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>Google's new music model Lyria 4 can weave your guitar riffs and hummed melodies into full songs</title>
-<link>https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/</link>
-<guid isPermaLink="false">https://the-decoder.com/?p=44248</guid>
-<pubDate>Wed, 16 Dec 2026 09:08:30 +0000</pubDate>
-<source>the-decoder.com</source>
-<description><![CDATA[【the-decoder.com】Google Deepmind has released Lyria 4, a new AI music model that lets users edit individual song sections, lyrics, and stems with text prompts without regenerating the entire track. Users can upload their own recordings, such as guitar riffs, as a starting point. Lyria 4 is rolling out across several Google services, but full editing capabilities and broader access will arrive in the coming months. The article Google's new music model Lyria 4 can weave your guitar riffs and hummed melodies into full songs appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/">阅读原文</a>]]></description>
 </item>
 <item>
 <title>Meta brings Muse to India after forcing Instinct off WhatsApp</title>
@@ -376,30 +448,6 @@
 <description><![CDATA[【techcrunch.com】Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.<br/><br/><a href="https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/">阅读原文</a>]]></description>
 </item>
 <item>
-<title>Anthropic rejects UK Parliament's second request for unredacted AI safety report</title>
-<link>https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/</link>
-<guid isPermaLink="false">https://the-decoder.com/?p=44242</guid>
-<pubDate>Tue, 15 Dec 2026 19:56:35 +0000</pubDate>
-<source>the-decoder.com</source>
-<description><![CDATA[【the-decoder.com】Anthropic has twice refused to give the UK Parliament an unredacted copy of METR's safety report. The company declined even to let lawmakers review it in confidence, offering a meeting instead. METR says the redacted passages cover its most important findings about how much progress Anthropic has actually made. The article Anthropic rejects UK Parliament's second request for unredacted AI safety report appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>AI agents are running into a busywork problem</title>
-<link>https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/</link>
-<guid isPermaLink="false">https://techcrunch.com/?p=3199101</guid>
-<pubDate>Tue, 15 Dec 2026 19:48:51 +0000</pubDate>
-<source>techcrunch.com</source>
-<description><![CDATA[【techcrunch.com】AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.<br/><br/><a href="https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>Companies are using more AI, but the leaders are pulling further ahead, OpenAI says</title>
-<link>https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/</link>
-<guid isPermaLink="false">https://the-decoder.com/?p=44232</guid>
-<pubDate>Tue, 15 Dec 2026 19:27:47 +0000</pubDate>
-<source>the-decoder.com</source>
-<description><![CDATA[【the-decoder.com】The top 10 percent of companies generate 8.1 times as many output tokens per user as companies in the middle of the pack, up from 4.9 times as many in May, according to OpenAI. AI agents like Codex and Dots are the main drivers: their share of all enterprise AI output rose from 38 percent to 76 percent in six months. OpenAI says even leading companies have barely tapped the features available to them. The article Companies are using more AI, but the leaders are pulling further ahead, OpenAI says appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/">阅读原文</a>]]></description>
-</item>
-<item>
 <title>Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers</title>
 <link>https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/</link>
 <guid isPermaLink="false">https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/</guid>
@@ -432,60 +480,12 @@
 <description><![CDATA[【arstechnica.com】The DeepMind team believes Lyria 4 can be an element of your creative expression.<br/><br/><a href="https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/">阅读原文</a>]]></description>
 </item>
 <item>
-<title>Dynamic Weird Machine Programming</title>
-<link>https://openai.com/index/dynamic-weird-machine-programming</link>
-<guid isPermaLink="false">https://openai.com/index/dynamic-weird-machine-programming</guid>
-<pubDate>Tue, 15 Dec 2026 18:00:00 +0000</pubDate>
-<source>openai.com</source>
-<description><![CDATA[【openai.com】OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.<br/><br/><a href="https://openai.com/index/dynamic-weird-machine-programming">阅读原文</a>]]></description>
-</item>
-<item>
 <title>The judgement bubble</title>
 <link>https://openai.com/index/the-judgement-bubble</link>
 <guid isPermaLink="false">https://openai.com/index/the-judgement-bubble</guid>
 <pubDate>Tue, 15 Dec 2026 18:00:00 +0000</pubDate>
 <source>openai.com</source>
 <description><![CDATA[【openai.com】Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.<br/><br/><a href="https://openai.com/index/the-judgement-bubble">阅读原文</a>]]></description>
-</item>
-<item>
-<title>How Gemini 4 is helping scientists accelerate their research</title>
-<link>https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/</link>
-<guid isPermaLink="false">https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/</guid>
-<pubDate>Tue, 15 Dec 2026 17:53:30 +0000</pubDate>
-<source>deepmind.google</source>
-<description><![CDATA[【deepmind.google】<br/><br/><a href="https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>How GitHub Copilot Fusion can save energy on coding agent tasks</title>
-<link>https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/</link>
-<guid isPermaLink="false">https://github.blog/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks</guid>
-<pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
-<source>github.blog</source>
-<description><![CDATA[【github.blog】In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog.<br/><br/><a href="https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation</title>
-<link>https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm</link>
-<guid isPermaLink="false">https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm</guid>
-<pubDate>Tue, 15 Dec 2026 15:47:52 +0000</pubDate>
-<source>huggingface.co</source>
-<description><![CDATA[【huggingface.co】<br/><br/><a href="https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm">阅读原文</a>]]></description>
-</item>
-<item>
-<title>Building Robust and Domain-Adapted Tabular Foundation Models</title>
-<link>https://huggingface.co/blog/ibm-research/rad-tfm</link>
-<guid isPermaLink="false">https://huggingface.co/blog/ibm-research/rad-tfm</guid>
-<pubDate>Tue, 15 Dec 2026 15:13:08 +0000</pubDate>
-<source>huggingface.co</source>
-<description><![CDATA[【huggingface.co】<br/><br/><a href="https://huggingface.co/blog/ibm-research/rad-tfm">阅读原文</a>]]></description>
-</item>
-<item>
-<title>Nvidia reportedly pauses AI chip shipments to China</title>
-<link>https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/</link>
-<guid isPermaLink="false">https://techcrunch.com/?p=3198785</guid>
-<pubDate>Tue, 15 Dec 2026 15:11:14 +0000</pubDate>
-<source>techcrunch.com</source>
-<description><![CDATA[【techcrunch.com】Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.<br/><br/><a href="https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/">阅读原文</a>]]></description>
 </item>
 </channel>
 </rss>

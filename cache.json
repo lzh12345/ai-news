@@ -1,56 +1,4 @@
 {
-"https://techcrunch.com/?p=3185129": {
-"t": "DuckDuckGo pitches itself to schools amid backlash over Google’s AI policy",
-"s": "DuckDuckGo is courting schools frustrated by Google's AI restrictions, pointing educators to its search engine and options to disable AI features."
-},
-"https://techcrunch.com/?post_type=tc_podcast&p=3185167": {
-"t": "Building on open source AI? Hugging Face’s policy chief on the costs, risks, and trade-offs",
-"s": "Open source models are becoming more mainstream as enterprises, governments and startups alike rely on the promise of lower costs, more control, and more flexibility. But as increasingly capable models become more freely available, how do companies capture value? And with Chinese open models gaining ground, can American players keep up? On this episode of […]"
-},
-"https://the-decoder.com/?p=42400": {
-"t": "OpenAI acquires Pierre Computer Company to make Git keep up with AI coding agents",
-"s": "OpenAI is buying Pierre Computer Company, the startup whose libraries already power the coding agent Codex. Combined with OpenAI's recently launched Git backend Pando, the deal shows the company is building out its infrastructure for developers and AI agents working side by side. The article OpenAI acquires Pierre Computer Company to make Git keep up with AI coding agents appeared first on The Decoder."
-},
-"https://huggingface.co/blog/Dharma-AI/dharma-field-extractor": {
-"t": "Dharma Field Extractor: Any Document In, Structured Fields in JSON Out",
-"s": ""
-},
-"https://techcrunch.com/?p=3185071": {
-"t": "I tried Apple’s Siri Recaps. They’re surprisingly useful — and a little unsettling",
-"s": "Apple's AI-powered Siri Recaps won me over in just one day, despite my privacy reservations. But there's still room for improvement."
-},
-"https://the-decoder.com/?p=42395": {
-"t": "New open-source benchmark reveals reasoning as the biggest bottleneck for AI in cloud operations",
-"s": "CloudOpsBench is a new open-source benchmark that measures how well AI agents handle typical DevOps tasks in the cloud, from fixing services and removing resources to restricting access rights, rolling out updates, and decommissioning projects. The article New open-source benchmark reveals reasoning as the biggest bottleneck for AI in cloud operations appeared first on The Decoder."
-},
-"https://techcrunch.com/?p=3185072": {
-"t": "Google faces backlash for plan that would turn off Search for schools that restrict AI",
-"s": "Politicians on the left, like NYC mayor Zohran Mamdani and former FTC chair Lina Khan, accused Google of acting as an unregulated monopoly."
-},
-"https://techcrunch.com/?p=3185305": {
-"t": "Apple is reportedly cutting budgets for its internal AI usage",
-"s": "The company is said to be significantly dropping the amount it's spending on AI for its engineering teams."
-},
-"https://techcrunch.com/?p=3185307": {
-"t": "After the midterms, a bigger clash over data centers could be coming",
-"s": "Data center opposition crossed party lines in Tuesday’s midterms."
-},
-"https://techcrunch.com/?p=3185268": {
-"t": "AI PACs spent millions trying to shape Congress — here’s how they fared",
-"s": "AI industry PACs spent millions influencing the 2026 midterms, with mixed results. Political groups are already looking toward the next election cycle."
-},
-"https://www.marktechpost.com/?p=83752": {
-"t": "webAI Releases TwIL-8B, an 8.8B Reasoning Model Scoring 98.2 on MATH-500",
-"s": "webAI released TwIL-8B, an 8.8B reasoning model post-trained from IBM Granite 4.2 8B. It posts 98.2 on MATH-500 and 81.6 on LiveCodeBench, but trails similar-size models on knowledge benchmarks. The post webAI Releases TwIL-8B, an 8.8B Reasoning Model Scoring 98.2 on MATH-500 appeared first on MarkTechPost."
-},
-"https://techcrunch.com/?p=3185172": {
-"t": "Nothing CEO says company’s mysterious AI-first device is dropping next month",
-"s": "While it's not yet clear what kind of product the smartphone startup is cooking up, Nothing's CEO said the product is designed to leverage AI for productivity gains."
-},
-"https://techcrunch.com/?p=3185205": {
-"t": "Almost no one uses AI agents to book their Uber, company says",
-"s": "During its busiest week last quarter, Uber said only four people booked a ride using an AI agent."
-},
 "https://www.marktechpost.com/?p=83749": {
 "t": "Ricursive AI Releases Ripple-65B Preview: A 65B Dense Open-Weight Model Scoring 80.5 on Terminal-Bench 2.1",
 "s": "Ricursive Intelligence released Ripple-65B Preview, a 65B dense open-weight LLM under Apache 2.0. It scores 80.5 on Terminal-Bench 2.1, ahead of US open models up to 15x its size. The post Ricursive AI Releases Ripple-65B Preview: A 65B Dense Open-Weight Model Scoring 80.5 on Terminal-Bench 2.1 appeared first on MarkTechPost."
@@ -4798,5 +4746,57 @@
 "photopeel-layer-decomposition": {
 "t": "PhotoPeel: Decomposing Photos into Multiple Layers",
 "s": "Image layer decomposition converts an image into editable RGBA foreground layers and a background image. However, pretrained diffusion models typically use VAEs that encode only RGB images. Most decomposition methods therefore train a specialized RGBA-VAE or an additional alpha decoder, which adds a separate training stage before adapting the diffusion backbone. We introduce PhotoPeel, which adapts a pretrained diffusion transformer for multi-layer decomposition while keeping its original RGB-VAE frozen. Representing each foreground alpha matte as a grayscale image allows the same VAE to…"
+},
+"https://techcrunch.com/?p=3200349": {
+"t": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+"s": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action."
+},
+"https://www.marktechpost.com/?p=84327": {
+"t": "Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model",
+"s": "Perplexity has released Perplexity Hydra 1 Flash, an open-weight model for web research. It can work alone or as a team of agents sharing the same weights. For developers, the draw is cost: Vals AI measured $0.09 per legal research task. TL;DR Size: 321B total parameters, 8 of 288 experts active per token, 1M-token context. […] The post Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model appeared first on MarkTechPost."
+},
+"https://the-decoder.com/?p=44325": {
+"t": "GPT-6.3 Astra helps a Tsinghua researcher build a theoretical attack on widely used web and Bitcoin encryption",
+"s": "A Tsinghua University mathematician used OpenAI's GPT-6.3 Astra to develop a theoretical attack on elliptic curve cryptography, which helps secure Bitcoin, web traffic, and messaging apps. The approach is still too slow for real-world attacks, but experts warn that AI could help optimize it. Both OpenAI and the researcher recommend moving quickly to post-quantum cryptography. The article GPT-6.3 Astra helps a Tsinghua researcher build a theoretical attack on widely used web and Bitcoin encryption appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=44300": {
+"t": "OpenAI's \"Dynamic Weird Machine Programming\" lets AI adapt cyberattacks in real time",
+"s": "OpenAI described a technique called \"Dynamic Weird Machine Programming\" that lets GPT-6 Cyber adapt exploit code in real time to a target system's memory state during an active attack. On an NGINX vulnerability, the AI succeeded in every test run where a conventional script failed. That means vulnerabilities previously considered hard to exploit could become more reliable targets. The article OpenAI's \"Dynamic Weird Machine Programming\" lets AI adapt cyberattacks in real time appeared first on The Decoder."
+},
+"https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/": {
+"t": "Open models had a moment this year: Here's what you need to know about them.",
+"s": "Experts explain why open models don’t work quite like open source software."
+},
+"https://the-decoder.com/?p=44317": {
+"t": "Google releases Gemini Live 1 and Gemini Live Duplex 1 for voice and video conversations",
+"s": "Google released Gemini Live 1 and Gemini Live Duplex 1, two specialized voice models built on Gemini 4 Live. Duplex 1 does away with strict turn-taking and processes audio, video, and its own speech in parallel. According to Artificial Analysis, that puts the model in first place on the Speech-to-Speech Index. Live 1 targets production voice agents with support for more than 70 languages. The article Google releases Gemini Live 1 and Gemini Live Duplex 1 for voice and video conversations appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=44311": {
+"t": "Google pays $1 billion and finally lets schools opt out of AI search after FTC privacy settlement",
+"s": "Google is paying $1 billion in an FTC settlement, the largest penalty ever for violating children's online privacy rules in the US. The company will now let schools and parents choose an AI-free version of Google Search. The FTC also alleges that Google activated the Gemini chatbot for accounts belonging to children under 13 without parental consent. The article Google pays $1 billion and finally lets schools opt out of AI search after FTC privacy settlement appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=44313": {
+"t": "Reports detail a $1.2 billion Taiwan pipeline funneling banned Nvidia Blackwell Ultra chips to China",
+"s": "Internal US documents show that a smuggling network diverted at least $1.2 billion worth of AI chips to China through Taiwan, including Nvidia's Blackwell Ultra processors, which were subject to a strict export ban. According to the reports, the US Commerce Department under Howard Lutnick went more than 13 months without adding a single company to its sanctions list. Lutnick has called the allegations \"Fake News\" and is due to testify before the Senate on Thursday. The article Reports detail a $1.2 billion Taiwan pipeline funneling banned Nvidia Blackwell Ultra chips to China appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=44306": {
+"t": "Meta launches Muse Video 2 and Muse Image 2 AI models",
+"s": "Meta has launched Muse Video 2 and Muse Image 2, its new AI models for video and images. The article Meta launches Muse Video 2 and Muse Image 2 AI models appeared first on The Decoder."
+},
+"https://www.marktechpost.com/?p=84324": {
+"t": "TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support",
+"s": "TypeSafe AI has released Jev 1.16, a decision model guaranteed through at least December 16, 2028. It adds workspaces, HIPAA support and a US-only endpoint, at $0.021 per 1M input tokens until December 31. The post TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support appeared first on MarkTechPost."
+},
+"https://www.marktechpost.com/?p=84317": {
+"t": "Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection",
+"s": "Perplexity has released Guardian 1 Decider, a security detection model that scores logs and agent sessions in 1 forward pass. It reports 0.923 AUPRC on SecDetect, its internal benchmark, at $0.02 per 1M input tokens. The post Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection appeared first on MarkTechPost."
+},
+"https://techcrunch.com/?p=3199837": {
+"t": "How Higgsfield built a fast-growing business around AI video",
+"s": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors."
+},
+"https://openai.com/business/customer-stories/perfectted": {
+"t": "PerfectTed is making AI everyone’s advantage",
+"s": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand."
 }
 }
