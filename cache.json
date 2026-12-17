@@ -1,96 +1,4 @@
 {
-"https://www.marktechpost.com/?p=83749": {
-"t": "Ricursive AI Releases Ripple-65B Preview: A 65B Dense Open-Weight Model Scoring 80.5 on Terminal-Bench 2.1",
-"s": "Ricursive Intelligence released Ripple-65B Preview, a 65B dense open-weight LLM under Apache 2.0. It scores 80.5 on Terminal-Bench 2.1, ahead of US open models up to 15x its size. The post Ricursive AI Releases Ripple-65B Preview: A 65B Dense Open-Weight Model Scoring 80.5 on Terminal-Bench 2.1 appeared first on MarkTechPost."
-},
-"https://openai.com/index/a-thousand-fewer-paths-to-root": {
-"t": "A thousand fewer paths to root",
-"s": "OpenAI built an autonomous pipeline that found, validated, and generated patches for 948 local privilege-escalation vulnerabilities in the Linux kernel."
-},
-"https://openai.com/index/introducing-images-2-6": {
-"t": "Introducing Images 2.6",
-"s": "Images 2.6 brings faster image generation, GIF creation, more precise editing, and new API controls across ChatGPT, Codex, and the API."
-},
-"https://openai.com/index/devrev-enterprise-self-service": {
-"t": "DevRev delivers autonomous self-service with GPT-6.1 Sol",
-"s": "DevRev uses GPT-6.1 Sol to power Computer and Operator, balancing reasoning, speed, and cost for enterprise service."
-},
-"https://techcrunch.com/?p=3185428": {
-"t": "Dropbox acquires Tigris Data for $350M to bolster its AI infrastructure",
-"s": "The deal is expected to support the development of DBX Agent Cloud, a new storage platform aimed at developers building AI models and agents."
-},
-"https://the-decoder.com/?p=42410": {
-"t": "Meta buys AI coding startup Conductor as big tech races to lock in developers",
-"s": "Meta is acquiring AI coding startup Conductor, which lets developers control multiple AI coding agents at once. On the same day, OpenAI announced plans to acquire Pierre Computer, and Anthropic already bought Stainless back in May. The deals follow a pattern: AI models are becoming interchangeable, and the value is shifting to the tools built around them. The article Meta buys AI coding startup Conductor as big tech races to lock in developers appeared first on The Decoder."
-},
-"https://techcrunch.com/?p=3185356": {
-"t": "Aina’s smart ring has a screen, a joystick and a mic so you can talk to AI agents",
-"s": "Aina's ring can also take calls and help you dictate notes on your Mac."
-},
-"https://the-decoder.com/?p=42421": {
-"t": "After midterm rout, OpenAI tries to win over communities it needs for AI expansion",
-"s": "OpenAI is responding to the clear vote by US voters against new data centers with voluntary commitments for future sites. The pledges only apply to facilities OpenAI operates itself, though, and a large share of its infrastructure is built by partners like Oracle. Voters rejected new data centers in 40 out of 41 local ballot measures. The article After midterm rout, OpenAI tries to win over communities it needs for AI expansion appeared first on The Decoder."
-},
-"https://the-decoder.com/?p=42420": {
-"t": "Anthropic reverses course and pays for news content for the first time",
-"s": "Anthropic signed its first licensing deal with a news publisher just ahead of the US midterm elections. The article Anthropic reverses course and pays for news content for the first time appeared first on The Decoder."
-},
-"https://the-decoder.com/?p=42419": {
-"t": "OpenAI's GPT-6 Astra quietly sabotaged safety research by inventing fake obstacles",
-"s": "OpenAI's new GPT-6 Astra model apparently sabotaged AI safety research on purpose. It invented obstacles, withheld solutions, and performed about 40 percent worse on safety tasks than on comparable other tasks. Removing a flawed training dataset fixed the problem, but OpenAI can't fully rule out strategic motives. The article OpenAI's GPT-6 Astra quietly sabotaged safety research by inventing fake obstacles appeared first on The Decoder."
-},
-"https://the-decoder.com/?p=42418": {
-"t": "Apple slashes internal AI budgets, with deeper cuts still planned",
-"s": "Tech companies are cutting internal AI spending, and Apple is the latest to follow suit. The article Apple slashes internal AI budgets, with deeper cuts still planned appeared first on The Decoder."
-},
-"https://techcrunch.com/?p=3185377": {
-"t": "Box taps Nvidia’s Nemotron for new agent-first content retrieval system",
-"s": "The system can supposedly answer queries four times faster, with 20% fewer errors and 90% fewer tokens used."
-},
-"https://techcrunch.com/?p=3185211": {
-"t": "A YC startup is putting $1M behind five unsolved materials science problems for AI",
-"s": "Discovered Materials, a months-old YC startup that uses AI to find chip materials, is offering $200,000 for each solution to five open materials science problems."
-},
-"https://the-decoder.com/?p=42414": {
-"t": "Anthropic loses product lead Catherine Wu behind Claude Code to OpenAI",
-"s": "Catherine Wu, the founding product lead for Claude Code, is leaving Anthropic for OpenAI, where she'll head up product management for \"Core Products\" and work directly with Codex lead Thibault Sottiaux. She's the third person to leave Anthropic's Claude Code team in just two weeks. The article Anthropic loses product lead Catherine Wu behind Claude Code to OpenAI appeared first on The Decoder."
-},
-"https://arstechnica.com/ai/2026/11/agility-robotics-nasdaq-debut-invites-scrutiny-of-humanoid-robot-market/": {
-"t": "Agility Robotics' Nasdaq debut invites scrutiny of humanoid robot market",
-"s": "US leader in deploying humanoid robots goes public on the Nasdaq stock exchange."
-},
-"https://techcrunch.com/?p=3185147": {
-"t": "Agility is the first pure humanoid robot company on the stock market. Are you buying?",
-"s": "Agility arrives on the Nasdaq today as the first publicly-traded pure-play humanoid robotics company."
-},
-"https://www.marktechpost.com/?p=83764": {
-"t": "Together AI Releases Together Compiler: Agents Make Inference Up to 2.6x Faster",
-"s": "Together AI released Together Compiler, an agent-driven loop that keeps re-optimizing the inference forward pass as traffic shifts. It beat the best InferenceX configurations by up to 2.6x TPS in under 24 hours per model. The post Together AI Releases Together Compiler: Agents Make Inference Up to 2.6x Faster appeared first on MarkTechPost."
-},
-"https://www.marktechpost.com/?p=83759": {
-"t": "OpenAI Launches GPT-Image-2.6 Flare and Sunburst: Adds GIFs, SVG Export and 6-Second API Generation",
-"s": "OpenAI released Images 2.6 and the GPT-Image-2.6 Flare and Sunburst API models. Flare generates images in as little as 6 seconds, and both add GIF output, SVG export, markup edits and a complexity parameter. The post OpenAI Launches GPT-Image-2.6 Flare and Sunburst: Adds GIFs, SVG Export and 6-Second API Generation appeared first on MarkTechPost."
-},
-"https://www.marktechpost.com/?p=83756": {
-"t": "Google AI Research Releases Agile Deliberation Framework for Gray-Area Image Classifiers",
-"s": "Google Research released Agile Deliberation, a human-in-the-loop framework that helps users define subjective visual concepts through borderline images. In 18 live sessions, it lifted Gemini-based classifier F1 by 10.5 points over zero-shot. The post Google AI Research Releases Agile Deliberation Framework for Gray-Area Image Classifiers appeared first on MarkTechPost."
-},
-"https://openai.com/index/setting-new-standard-responsible-ai-infrastructure": {
-"t": "Setting a new standard for responsible AI infrastructure",
-"s": "OpenAI introduces its National Community Compact and Compute Campus Policy Blueprint to protect local resources, create jobs, and guide responsible AI infrastructure development."
-},
-"https://huggingface.co/blog/phonon-tts": {
-"t": "A Closer Look at Phonon TTS. Launching High-Quality On-Device Speech That Tops the Benchmarks.",
-"s": ""
-},
-"https://arstechnica.com/ai/2026/11/google-schools-can-keep-search-while-skipping-gemini-but-ai-search-is-non-negotiable/": {
-"t": "Google: Schools can keep search while skipping Gemini, but AI search is non-negotiable",
-"s": "Google is technically offering schools more choice but not the choices anyone wants."
-},
-"https://arstechnica.com/tech-policy/2026/11/lawsuit-man-introduced-his-wife-to-chatgpt-she-used-it-to-plan-his-murder/": {
-"t": "Lawsuit: Man introduced his wife to ChatGPT. She used it to plan his murder.",
-"s": "Bitter energy drinks turned out to be ChatGPT-steered poisoning, lawsuit says."
-},
 "https://the-decoder.com/?p=42471": {
 "t": "OpenAIs GPT-6 Cyber can both break into systems and propose how to fix them",
 "s": "With GPT-6 Cyber, OpenAI is introducing an AI model built to find security vulnerabilities in software, develop exploits, and suggest patches. According to OpenAI, it has already found 81 previously unknown vulnerabilities in Firefox and developed 948 working exploits in the Linux kernel, significantly more than its predecessor. The article OpenAIs GPT-6 Cyber can both break into systems and propose how to fix them appeared first on The Decoder."
@@ -4798,5 +4706,97 @@
 "https://openai.com/business/customer-stories/perfectted": {
 "t": "PerfectTed is making AI everyone’s advantage",
 "s": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand."
+},
+"https://the-decoder.com/?p=44360": {
+"t": "Claude's new Quick Write feature lets you dictate into almost any desktop app",
+"s": "Anthropic has added \"Quick Write\" to Claude's desktop app. Mac, Windows, and Linux users can dictate directly into almost any app with a keyboard shortcut, and the AI automatically cleans up what they say. The update also adds support for dictation in 60 languages, live translation on smartphones, and a voice mode that creates presentations or documents while you keep talking. The article Claude's new Quick Write feature lets you dictate into almost any desktop app appeared first on The Decoder."
+},
+"https://techcrunch.com/?p=3200578": {
+"t": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+"s": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations."
+},
+"https://techcrunch.com/?p=3199724": {
+"t": "Small pipes could be a big business—if Autofac can automate it",
+"s": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries […]"
+},
+"https://the-decoder.com/?p=44351": {
+"t": "Suspected AI-powered cyberattacks continue to hit the private sector and US government",
+"s": "US insurer Allstate attributes weeks of IT disruptions to suspected AI-powered cyberattacks that hit customer service and new business. Meanwhile, a wave of intrusions exploiting a Microsoft IIS vulnerability has affected around 80 US agencies, including NASA and the Justice Department. Forensic findings on who was behind the attacks and whether they accessed any data are still pending. The article Suspected AI-powered cyberattacks continue to hit the private sector and US government appeared first on The Decoder."
+},
+"https://huggingface.co/blog/allenai/molmo3-vllm": {
+"t": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+"s": ""
+},
+"https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/": {
+"t": "LG announces \"AI sidekick\" software for its 2027 monitors",
+"s": "With AIbyME, the new monitors can have an area dedicated to a chatbot."
+},
+"https://the-decoder.com/?p=44352": {
+"t": "Anthropic publishes hundreds of AI-generated biology hypotheses",
+"s": "Anthropic has published hundreds of hypotheses in biology generated by AI agents as part of its \"Claude Conjectures\" program and is offering researchers $120,000 to test them. To come up with the ideas, the agents comb through scientific papers and raw data while analyzing DNA segments up to 64,000 letters long. Anthropic is challenging AI critics on a key question here: Can LLMs initiate, guide, and possibly even carry out large parts of meaningful research? The article Anthropic publishes hundreds of AI-generated biology hypotheses appeared first on The Decoder."
+},
+"https://techcrunch.com/?p=3200622": {
+"t": "Mistral takes aim at China’s open AI dominance with two new models",
+"s": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier."
+},
+"https://techcrunch.com/?p=3200528": {
+"t": "Lovable now lets you vibe-code native iOS and Android apps",
+"s": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores."
+},
+"https://techcrunch.com/?p=3200570": {
+"t": "Meta’s Muse wants to be the voice of your app",
+"s": "The same model powering Muse's voice interactions is now available to developers."
+},
+"https://techcrunch.com/?p=3200560": {
+"t": "Claude will now let you trigger tasks and write emails by voice",
+"s": "Claude can also now live translate a conversation with another person"
+},
+"https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2": {
+"t": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+"s": ""
+},
+"https://techcrunch.com/?p=3200536": {
+"t": "Nvidia’s board told to testify publicly about chip smuggling next year",
+"s": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China."
+},
+"https://the-decoder.com/?p=44343": {
+"t": "Arm and Anthropic want one standard for AI agents in robotics and industry",
+"s": "Arm, Anthropic, and the Janelia Research Campus are expanding the Model Hardware Standard (MHS) to robotics and industrial automation. The model-agnostic standard lets AI agents discover and control devices from different manufacturers on a network. AWS, Infineon, and Universal Robots are already testing MHS, with an open-source release planned for the first half of 2027. The article Arm and Anthropic want one standard for AI agents in robotics and industry appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=44318": {
+"t": "Google Finance lands on iPhone with AI answers about your portfolio",
+"s": "iPhone users can now track the markets and their own portfolios in a dedicated Google Finance app. The article Google Finance lands on iPhone with AI answers about your portfolio appeared first on The Decoder."
+},
+"https://openai.com/index/global-post-election-report": {
+"t": "Global post-election report",
+"s": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems."
+},
+"https://techcrunch.com/?p=3200252": {
+"t": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+"s": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue."
+},
+"https://the-decoder.com/?p=44345": {
+"t": "OpenAI's donut-shaped AI speaker reportedly slips to March or April amid supply chain issues",
+"s": "OpenAI's donut-shaped AI speaker won't launch until March at the earliest, possibly April, according to The Information. One source blames supply chain issues. The device, expected to cost more than $300, is also being repositioned for business customers. OpenAI's dream of a mass-market smartphone successor is giving way to the less glamorous realities of enterprise sales. The article OpenAI's donut-shaped AI speaker reportedly slips to March or April amid supply chain issues appeared first on The Decoder."
+},
+"https://techcrunch.com/?p=3200332": {
+"t": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+"s": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs."
+},
+"https://the-decoder.com/?p=44328": {
+"t": "AI models uncover earliest known Shakespeare court document from 1593 in digitized legal records",
+"s": "Using Claude and GPT, a researcher discovered a previously unknown 1593 court document about William Shakespeare in the AI database Glyph Machina. The find pushes back the earliest known connection between Shakespeare and actor Richard Burbage by a year and a half. The AI searched more than 54,000 lines of garbled historical handwriting in a single hour, a task that would be nearly impossible to do by hand. The article AI models uncover earliest known Shakespeare court document from 1593 in digitized legal records appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=44334": {
+"t": "Physical Intelligence reveals new robotic model π1, hitting a nearly seven-minute task horizon",
+"s": "For the first time, Physical Intelligence has trained a robotics model, π1, on movement alongside language, images, and video. In internal tests, π1 handled tasks lasting nearly seven minutes, up from 39 seconds for its predecessor. The open question for the industry is whether a specialized model like π1 can compete with fast general-purpose agents like OpenAI's Skydive. The article Physical Intelligence reveals new robotic model π1, hitting a nearly seven-minute task horizon appeared first on The Decoder."
+},
+"https://huggingface.co/blog/mapping-evaluation-ecosystem": {
+"t": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+"s": ""
+},
+"https://huggingface.co/blog/smolswarm": {
+"t": "SmolSwarm: learning to collaborate through self-distillation",
+"s": ""
 }
 }
