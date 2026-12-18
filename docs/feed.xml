@@ -5,8 +5,48 @@
 <link>https://lzh12345.github.io/ai-news/feed.xml</link>
 <description>外文 AI 资讯经 DeepSeek 自动翻译成中文的聚合源</description>
 <language>zh-CN</language>
-<lastBuildDate>Fri, 18 Dec 2026 03:23:35 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 10:13:00 +0000</lastBuildDate>
 <atom:link href="https://lzh12345.github.io/ai-news/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay about 50 percent more</title>
+<link>https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/</link>
+<guid isPermaLink="false">https://the-decoder.com/?p=44368</guid>
+<pubDate>Fri, 18 Dec 2026 10:03:32 +0000</pubDate>
+<source>the-decoder.com</source>
+<description><![CDATA[【the-decoder.com】Nous Research has launched an official app for its open-source Hermes agent on iPhone, iPad, and Android. The app supports routines, voice conversations, and group chats with multiple agents. But subscriptions cost about 50 percent more on the App Store than on the web, a markup well above Apple's usual commission. The article Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay about 50 percent more appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>Google will ban AI agents from accessing its ad platforms starting in January 2027</title>
+<link>https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/</link>
+<guid isPermaLink="false">https://the-decoder.com/?p=44365</guid>
+<pubDate>Fri, 18 Dec 2026 08:55:23 +0000</pubDate>
+<source>the-decoder.com</source>
+<description><![CDATA[【the-decoder.com】Starting in January 2027, Google will prohibit AI agents and autonomous browsers from accessing its ad platforms without permission. Anyone using third-party tools, cloud VMs, or custom scripts to interact with Google Ad Manager's web interface will have to switch to official APIs. Google says the change will help prevent malicious activity and keep its platforms stable. The article Google will ban AI agents from accessing its ad platforms starting in January 2027 appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models</title>
+<link>https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/</link>
+<guid isPermaLink="false">https://www.marktechpost.com/?p=84344</guid>
+<pubDate>Fri, 18 Dec 2026 08:24:50 +0000</pubDate>
+<source>marktechpost.com</source>
+<description><![CDATA[【marktechpost.com】Mistral AI released Mistral 5 Flash (422B total, 24B active) and Mistral 5 Nano (95B total, 6.7B active), open-weight MoE previews with 1M-token context, co-pretrained with NVIDIA. The post Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models appeared first on MarkTechPost.<br/><br/><a href="https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters</title>
+<link>https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</link>
+<guid isPermaLink="false">https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</guid>
+<pubDate>Fri, 18 Dec 2026 05:00:13 +0000</pubDate>
+<source>huggingface.co</source>
+<description><![CDATA[【huggingface.co】<br/><br/><a href="https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts">阅读原文</a>]]></description>
+</item>
+<item>
+<title>CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises</title>
+<link>https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/</link>
+<guid isPermaLink="false">https://www.marktechpost.com/?p=84336</guid>
+<pubDate>Fri, 18 Dec 2026 02:26:21 +0000</pubDate>
+<source>marktechpost.com</source>
+<description><![CDATA[【marktechpost.com】CopilotKit released OpenBot, an open-source agent workspace where every Bot gets its own sandboxed computer. Teams can self-host it on Kubernetes, bring their own LangChain, ADK or Mastra agents, and white-label it. The post CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises appeared first on MarkTechPost.<br/><br/><a href="https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/">阅读原文</a>]]></description>
+</item>
 <item>
 <title>Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it</title>
 <link>https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/</link>
@@ -30,14 +70,6 @@
 <pubDate>Thu, 17 Dec 2026 23:34:10 +0000</pubDate>
 <source>github.blog</source>
 <description><![CDATA[【github.blog】Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appeared first on The GitHub Blog.<br/><br/><a href="https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents</title>
-<link>https://huggingface.co/blog/nvidia/nemotron-decide-handoff</link>
-<guid isPermaLink="false">https://huggingface.co/blog/nvidia/nemotron-decide-handoff</guid>
-<pubDate>Thu, 17 Dec 2026 22:51:03 +0000</pubDate>
-<source>huggingface.co</source>
-<description><![CDATA[【huggingface.co】<br/><br/><a href="https://huggingface.co/blog/nvidia/nemotron-decide-handoff">阅读原文</a>]]></description>
 </item>
 <item>
 <title>Grok offered suicide advice to a man who gambled away his savings, lawsuit says</title>
@@ -256,22 +288,6 @@
 <description><![CDATA[【marktechpost.com】Perplexity has released Perplexity Hydra 1 Flash, an open-weight model for web research. It can work alone or as a team of agents sharing the same weights. For developers, the draw is cost: Vals AI measured $0.09 per legal research task. TL;DR Size: 321B total parameters, 8 of 288 experts active per token, 1M-token context. […] The post Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model appeared first on MarkTechPost.<br/><br/><a href="https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/">阅读原文</a>]]></description>
 </item>
 <item>
-<title>GPT-6.3 Astra helps a Tsinghua researcher build a theoretical attack on widely used web and Bitcoin encryption</title>
-<link>https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/</link>
-<guid isPermaLink="false">https://the-decoder.com/?p=44325</guid>
-<pubDate>Thu, 17 Dec 2026 12:47:00 +0000</pubDate>
-<source>the-decoder.com</source>
-<description><![CDATA[【the-decoder.com】A Tsinghua University mathematician used OpenAI's GPT-6.3 Astra to develop a theoretical attack on elliptic curve cryptography, which helps secure Bitcoin, web traffic, and messaging apps. The approach is still too slow for real-world attacks, but experts warn that AI could help optimize it. Both OpenAI and the researcher recommend moving quickly to post-quantum cryptography. The article GPT-6.3 Astra helps a Tsinghua researcher build a theoretical attack on widely used web and Bitcoin encryption appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>OpenAI's &quot;Dynamic Weird Machine Programming&quot; lets AI adapt cyberattacks in real time</title>
-<link>https://the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time/</link>
-<guid isPermaLink="false">https://the-decoder.com/?p=44300</guid>
-<pubDate>Thu, 17 Dec 2026 12:03:01 +0000</pubDate>
-<source>the-decoder.com</source>
-<description><![CDATA[【the-decoder.com】OpenAI described a technique called "Dynamic Weird Machine Programming" that lets GPT-6 Cyber adapt exploit code in real time to a target system's memory state during an active attack. On an NGINX vulnerability, the AI succeeded in every test run where a conventional script failed. That means vulnerabilities previously considered hard to exploit could become more reliable targets. The article OpenAI's "Dynamic Weird Machine Programming" lets AI adapt cyberattacks in real time appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time/">阅读原文</a>]]></description>
-</item>
-<item>
 <title>Open models had a moment this year: Here's what you need to know about them.</title>
 <link>https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/</link>
 <guid isPermaLink="false">https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/</guid>
@@ -470,22 +486,6 @@
 <pubDate>Wed, 16 Dec 2026 12:20:44 +0000</pubDate>
 <source>huggingface.co</source>
 <description><![CDATA[【huggingface.co】<br/><br/><a href="https://huggingface.co/blog/huggingface/hugging-face-memo-series-security">阅读原文</a>]]></description>
-</item>
-<item>
-<title>ChatGPT helped a man fight Airbnb. But his use of AI could cost him.</title>
-<link>https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/</link>
-<guid isPermaLink="false">https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/</guid>
-<pubDate>Wed, 16 Dec 2026 12:15:53 +0000</pubDate>
-<source>arstechnica.com</source>
-<description><![CDATA[【arstechnica.com】Kansas man fighting Airbnb faces sanctions over his AI use.<br/><br/><a href="https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents</title>
-<link>https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/</link>
-<guid isPermaLink="false">https://www.marktechpost.com/?p=84290</guid>
-<pubDate>Wed, 16 Dec 2026 11:04:07 +0000</pubDate>
-<source>marktechpost.com</source>
-<description><![CDATA[【marktechpost.com】NVIDIA has released Nemotron 3.5 Decision, an open 8B decision model for AI agents. It returns a probability for each option in 1 forward pass and scores 66 on the Artificial Analysis Decision Index. The post NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents appeared first on MarkTechPost.<br/><br/><a href="https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/">阅读原文</a>]]></description>
 </item>
 </channel>
 </rss>
