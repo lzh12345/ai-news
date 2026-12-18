@@ -1,68 +1,4 @@
 {
-"https://openai.com/index/franklin-templeton": {
-"t": "Franklin Templeton uses OpenAI to support investment research",
-"s": "Starting with equity research, Franklin Templeton is developing AI workflows to help portfolio managers compare research views and examine investment risks."
-},
-"https://techcrunch.com/?p=3185780": {
-"t": "After blocking Muse, Amazon now lets users text Alexa to help them shop",
-"s": "Amazon said that the feature will roll out to millions of users in coming weeks."
-},
-"https://huggingface.co/blog/allenai/toyblocks": {
-"t": "ToyBlocks: A controlled world for robot learning and evaluation",
-"s": ""
-},
-"01M6PDR60R01B25PZF6REB72W3": {
-"t": "The post-quantum future of web privacy",
-"s": "Cryptographic protocols like Privacy Pass help keep web sites safe from abuse while keeping their users private. This post looks at the quantum threat to these protocols, and some new post-quantum cryptography that may help close the gap."
-},
-"https://the-decoder.com/?p=42495": {
-"t": "METR finds Anthropic may have crossed its own AI acceleration warning threshold back in July",
-"s": "Nonprofit METR spent eleven weeks auditing Anthropic's internal research data and concluded that the pace of model development has roughly doubled, with about 80 percent of the speedup driven by AI-assisted research. Anthropic redacted the most informative evidence, though, which means the public has to rely on METR's judgment \"much more than would be ideal.\" There are also skeptical voices inside the company. The article METR finds Anthropic may have crossed its own AI acceleration warning threshold back in July appeared first on The Decoder."
-},
-"https://the-decoder.com/?p=42490": {
-"t": "Thinking Machines' Inkling 2 Small claims top spot among western open-weight models",
-"s": "Thinking Machines, the startup from former OpenAI CTO Mira Murati, is releasing Inkling 2 Small, a mixture-of-experts model with 594 billion parameters. The company claims it's the strongest western open-weight model. Better agentic performance comes at a price, though, with token usage rising sharply. The article Thinking Machines' Inkling 2 Small claims top spot among western open-weight models appeared first on The Decoder."
-},
-"https://techcrunch.com/?p=3185376": {
-"t": "Underdog shows off a 32MB speech model in new demo",
-"s": "Despite its small size, Underdog's new model can generate both speech and music."
-},
-"https://techcrunch.com/?p=3185667": {
-"t": "Physicl raises $10M to make the digital world real enough for robots",
-"s": "Physicl is trying to solve the sim-to-real gap with a pipeline originally built to market goods online."
-},
-"https://the-decoder.com/?p=42480": {
-"t": "Anthropic's $1.5 trillion IPO hits resistance as investors balk at valuation",
-"s": "Anthropic's IPO is in trouble as investors push back on the $1.5 trillion valuation and the tech market sells off. The article Anthropic's $1.5 trillion IPO hits resistance as investors balk at valuation appeared first on The Decoder."
-},
-"https://the-decoder.com/?p=42478": {
-"t": "Anthropic adds bank account access to Claude so users can track their spending",
-"s": "Anthropic is introducing a new feature in Claude called Personal Finance, which allows users to connect their bank and card accounts and ask questions about their finances. The article Anthropic adds bank account access to Claude so users can track their spending appeared first on The Decoder."
-},
-"https://techcrunch.com/?p=3185713": {
-"t": "Palo Alto Networks in talks to buy AI agent security startup Clutch for $500M",
-"s": "Clutch, backed by Lightspeed and SignalFire, was last valued at $85 million, according to a source."
-},
-"https://www.marktechpost.com/?p=83775": {
-"t": "Thinking Machines Releases Inkling 2 Small, a 594B MoE With 17B Active",
-"s": "Thinking Machines Lab released Inkling 2 Small, a 594B-parameter MoE with 17B active parameters. It scores 31 on the Artificial Analysis Intelligence Index and runs on Tinker, with Apache 2.0 weights planned. The post Thinking Machines Releases Inkling 2 Small, a 594B MoE With 17B Active appeared first on MarkTechPost."
-},
-"https://huggingface.co/blog/open-asr-leaderboard-liva": {
-"t": "Egyptian and Nigerian English join the Open ASR Leaderboard",
-"s": ""
-},
-"https://the-decoder.com/?p=42519": {
-"t": "Ripple-65B Preview delivers strong agentic coding results as a fully Apache 2.0 open US model",
-"s": "Ricursive Intelligence is releasing Ripple-65B Preview, a 65-billion-parameter open-weight language model that the company says achieves the top score among open-source U.S. models on the TerminalBench 2.1 coding benchmark at a total R&D cost of $32 million. On other benchmarks, however, Ripple falls behind the likewise newly released western open model Inkling 2 Small. The article Ripple-65B Preview delivers strong agentic coding results as a fully Apache 2.0 open US model appeared first on The Decoder."
-},
-"https://techcrunch.com/?p=3185905": {
-"t": "Hundreds of Artex AI hacking tools found publicly exposed to the web",
-"s": "Security researchers found hundreds of servers hosting the penetration testing tool Artex exposed to the internet, allowing anyone access to the hacking tool."
-},
-"https://techcrunch.com/?p=3185929": {
-"t": "Meta introduces Spaces, a new way to collaborate with your Muse agent",
-"s": "Meta's Muse agents continue to get new features and integrations. Spaces promises to be a new way to interact with the AI helpers."
-},
 "https://techcrunch.com/?post_type=tc_podcast&p=3185898": {
 "t": "How a Blue Wave midterm might reshape the AI industry",
 "s": "Democrats’ historic victories in this week’s U.S. midterm elections could also transform the tech industry. The public voted on 41 data center-related ballot measures on Tuesday — in all but one, the majority voted to impose more restrictions on data center development. And even when data centers weren’t on the ballot directly, they were a […]"
@@ -4798,5 +4734,69 @@
 "scaling-laws-speech-models": {
 "t": "Scaling Laws for Speech-Only Language Models",
 "s": "Recent unified speech tokenisers are designed to capture paralinguistic and acoustic cues alongside linguistic content, allowing speech-only language models (spoken LMs) to model not only what is said but also how it is spoken, without text supervision. Yet when one next-token objective must jointly model multiple scales of abstraction, from local acoustics to global linguistic structure, it remains unclear how spoken LMs scale with compute or compare with text LMs. Following an IsoFLOP approach across over 50 model configurations trained from scratch on speech drawn from a 7M-hour corpus, we…"
+},
+"https://techcrunch.com/?p=3201173": {
+"t": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+"s": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing."
+},
+"https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/": {
+"t": "Mom sues Google, says Gemini urged teen daughter to run away",
+"s": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”"
+},
+"https://techcrunch.com/?p=3201329": {
+"t": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+"s": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models."
+},
+"https://the-decoder.com/?p=44410": {
+"t": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks",
+"s": "Microsoft has moved up its deadline for switching critical products and services to quantum-safe encryption from 2029 to the end of 2027, citing recent findings that AI can find new ways to attack today's encryption. The company is also joining the Post-Quantum Cryptography Alliance. The article Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=44403": {
+"t": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
+"s": "Google has launched Gemini Helium, a faster, cheaper AI model for coding, routine workflows, and AI agents that work in parallel. At its highest reasoning setting, Helium matches Claude Opus 5.5 on the Artificial Analysis Intelligence Index at about a third of the cost. The article Google launches Gemini Helium, a fast new AI model for everyday work and AI agents appeared first on The Decoder."
+},
+"https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/": {
+"t": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+"s": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines."
+},
+"https://the-decoder.com/?p=44399": {
+"t": "GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time",
+"s": "OpenAI has replaced its Advanced Voice Mode with GPT-Live-1.2, a voice model that natively processes live video. ChatGPT can now respond to what it sees on camera or on a shared screen in real time, and it's getting 15 new voices. Developers can now access full-duplex video through the API, too. The article GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=44394": {
+"t": "UK Parliament isn't letting Anthropic off the hook over that redacted METR report",
+"s": "The UK Parliament is stepping up pressure on Anthropic over METR's redacted safety report. Committee chair Liam Byrne wants access to the report in a secure reading room and has called Anthropic's UK chief Pip White back to testify. Anthropic previously refused to hand over the report or let lawmakers review it in confidence. The article UK Parliament isn't letting Anthropic off the hook over that redacted METR report appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=44389": {
+"t": "Personal AI agents stumble on social cues and honesty in Scale Labs' new PSI Bench tests",
+"s": "Scale Labs uses PSI Bench to test how well AI agents handle real everyday tasks over days and weeks, from calendars to group chats. The result: even the best model, GPT 6.3 Astra, solves only about 52 percent of the 85 tasks. The agents particularly lack social awareness and the discipline to ask before acting. The article Personal AI agents stumble on social cues and honesty in Scale Labs' new PSI Bench tests appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=44377": {
+"t": "Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China",
+"s": "Mistral released two new open-weight models, Mistral 5 Flash and Nano, that outperform its flagship Large 4 despite being much smaller. Flash scored 40 points on the Artificial Analysis Intelligence Index, 14 more than Large 4. According to the analysis, that makes Flash the strongest open model outside China. Still, a wide gap remains between Flash and top closed models from OpenAI, Anthropic, and Google. The article Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China appeared first on The Decoder."
+},
+"https://openai.com/index/human-oversight-of-ai-research": {
+"t": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+"s": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
+},
+"https://the-decoder.com/?p=44384": {
+"t": "Meta's new voice model keeps talking while a text model does the heavy lifting",
+"s": "Developers can now use Muse Realtime Voice, the voice model behind the speech features in Meta's AI agent Muse. The article Meta's new voice model keeps talking while a text model does the heavy lifting appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=44374": {
+"t": "Perplexity wades into the AI coding wars with model-agnostic agents",
+"s": "Perplexity is launching \"Perplexity for Engineering,\" a set of coding agents that puts the company up against Claude Code and OpenAI's Codex. The article Perplexity wades into the AI coding wars with model-agnostic agents appeared first on The Decoder."
+},
+"https://openai.com/index/how-we-built-intelligent-ui": {
+"t": "How we built Intelligent UI in ChatGPT",
+"s": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers."
+},
+"https://openai.com/index/faster-inference-with-etched": {
+"t": "From better models to faster inference with Etched",
+"s": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling."
+},
+"https://openai.com/index/market-beyond-your-means": {
+"t": "Market beyond your means",
+"s": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
 }
 }
