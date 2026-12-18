@@ -1,44 +1,4 @@
 {
-"https://the-decoder.com/?p=42471": {
-"t": "OpenAIs GPT-6 Cyber can both break into systems and propose how to fix them",
-"s": "With GPT-6 Cyber, OpenAI is introducing an AI model built to find security vulnerabilities in software, develop exploits, and suggest patches. According to OpenAI, it has already found 81 previously unknown vulnerabilities in Firefox and developed 948 working exploits in the Linux kernel, significantly more than its predecessor. The article OpenAIs GPT-6 Cyber can both break into systems and propose how to fix them appeared first on The Decoder."
-},
-"https://github.blog/?p=100002": {
-"t": "Inside GitHub’s new Git storage architecture",
-"s": "GitHub's new Git storage architecture is built so thousands of agents can push to a single repository at once. Here's how it works. The post Inside GitHub’s new Git storage architecture appeared first on The GitHub Blog."
-},
-"https://techcrunch.com/?p=3185610": {
-"t": "Meta says US users can now video chat with their Muse AI avatar",
-"s": "Meta's AI agent can now take calls as a customizable animated avatar, ahead of the launch of a Tamagotchi-like wearable designed to bring Muse to life."
-},
-"https://huggingface.co/blog/nvidia/cosmos-interactive-world-simulation": {
-"t": "New NVIDIA Cosmos 3 Open Models for Interactive World Simulation",
-"s": ""
-},
-"https://techcrunch.com/?p=3185548": {
-"t": "Meta warns that election backlash against data centers could make AI expansion harder",
-"s": "Meta warns that growing political opposition to data centers could threaten future AI investments, as communities push back against massive infrastructure projects."
-},
-"https://techcrunch.com/?p=3185414": {
-"t": "OpenAI released a new cybersecurity model. Is that enough?",
-"s": "OpenAI's newest cybersecurity model comes out as AI labs face scrutiny of their work to protect digital infrastructure."
-},
-"https://the-decoder.com/?p=42457": {
-"t": "Google's Gemini Omni 1.2 Flash stretches AI video clips to 15 seconds and cuts pricing by 30 percent",
-"s": "Google Deepmind is making Gemini Omni 1.2 Flash generally available. The video-generation model now creates clips up to 15 seconds long, can be edited step by step via conversation, and costs just $0.07 per second at 720p, 30 percent less than its predecessor. Users who draft in low resolution and upscale only the final result can save even more. The article Google's Gemini Omni 1.2 Flash stretches AI video clips to 15 seconds and cuts pricing by 30 percent appeared first on The Decoder."
-},
-"https://techcrunch.com/?p=3185500": {
-"t": "OpenAI president Greg Brockman says company could be IPO ready in 2027",
-"s": "OpenAI president Greg Brockman says the company could be ready to go public in 2027, pointing to accelerating enterprise revenue and a turnaround in its business."
-},
-"https://techcrunch.com/?p=3185468": {
-"t": "Claude can now analyze your spending with its new Personal Finance tool",
-"s": "With Personal Finance in Claude, users can connect their bank and card accounts through Plaid and ask questions about their finances."
-},
-"https://the-decoder.com/?p=42451": {
-"t": "Baidu releases ERNIE 5.5 Flash Base with 280 billion parameters as an open-source foundation model",
-"s": "Baidu releases ERNIE 5.5 Flash Base: a 280-billion-parameter MoE model pre-trained on 33.5 trillion tokens, shipped deliberately without fine-tuning, so developers can take it wherever they want. The article Baidu releases ERNIE 5.5 Flash Base with 280 billion parameters as an open-source foundation model appeared first on The Decoder."
-},
 "01M6HXVSQY6XGPSH12AFMB81B9": {
 "t": "Agents aren’t humans (but they kinda are)",
 "s": "AI agents act for millions, but servers see intermediaries that strip user visibility. This post defines the problem space and introduces a collaborative approach to safely identifying, allowing, and managing this automated traffic."
@@ -4798,5 +4758,45 @@
 "https://huggingface.co/blog/smolswarm": {
 "t": "SmolSwarm: learning to collaborate through self-distillation",
 "s": ""
+},
+"https://techcrunch.com/?p=3200852": {
+"t": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+"s": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming."
+},
+"https://techcrunch.com/?p=3200444": {
+"t": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+"s": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026."
+},
+"https://github.blog/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day": {
+"t": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+"s": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appeared first on The GitHub Blog."
+},
+"https://huggingface.co/blog/nvidia/nemotron-decide-handoff": {
+"t": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+"s": ""
+},
+"https://techcrunch.com/?p=3200768": {
+"t": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+"s": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit."
+},
+"https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/": {
+"t": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+"s": "OpenAI canceled plans to unveil the gadget this year."
+},
+"https://techcrunch.com/?p=3200773": {
+"t": "Mercor acknowledges customers paused projects after security incident",
+"s": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims."
+},
+"https://techcrunch.com/?p=3200603": {
+"t": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+"s": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk."
+},
+"relevance-gated-personalization": {
+"t": "Where Taste Meets Intent: Relevance-Gated Personalization for Apple Music Search",
+"s": "Music search queries are often ambiguous: “red” could be a song, an album, or an artist, depending on the user’s intent. We present a relevance-gated personalization mechanism for Apple Music search. A lightweight user embedding, mean-pooled from the item embeddings in each user’s history, requires no separate user tower or additional training. A relevance-gated score combines user features with the base ranker and prevents filter bubbles. The personalization term pairs a discovery signal (taste similarity) with a historical-match signal (play-count affinity), and the mechanism degrades…"
+},
+"efficient-mixture-experts-speculative-decoding": {
+"t": "Efficient Mixture-of-Experts with Speculative Decoding via Expert Coactivation",
+"s": "Mixture-of-Experts (MoE) models are increasingly deployed alongside Speculative Decoding (SD) to accelerate inference, but combining the two is challenging. SD improves the inference speed of dense models by verifying groups of tokens in parallel. However, the inference speedup for SD with MoEs depends heavily on the number of tokens being verified. Using more verification tokens results in more experts being transferred from DRAM to the Neural Processing Unit (NPU), which increases the memory transfer cost. This negatively impacts model runtime, as memory transfer is typically the bottleneck…"
 }
 }
