@@ -1,24 +1,4 @@
 {
-"https://the-decoder.com/?p=42463": {
-"t": "Google's AI detects high blood pressure from a regular smartwatch without a cuff",
-"s": "Google Research built an AI that spots signs of high blood pressure using only the pulse and motion sensors in a standard smartwatch, no cuff needed. In a 196-person study, its 65.8 percent detection rate beat the traditional in-office measurement. The method is already live in the Google Health app, though it doesn't replace a formal diagnosis. The article Google's AI detects high blood pressure from a regular smartwatch without a cuff appeared first on The Decoder."
-},
-"https://the-decoder.com/?p=42525": {
-"t": "OpenAI lands an $11 billion funding round, but has to court dentists for more capital",
-"s": "OpenAI has secured $11 billion in fresh capital, the first tranche of a round that values the company at $1.25 trillion. The full round could swell to $20 billion. That OpenAI is already turning to wealthy private investors hints at a saturating AI capital market and growing investor caution. The article OpenAI lands an $11 billion funding round, but has to court dentists for more capital appeared first on The Decoder."
-},
-"https://www.marktechpost.com/?p=83793": {
-"t": "Buoyant Releases Kinference: An Open Source Inference Control Plane for Kubernetes and vLLM",
-"s": "Buoyant has released Kinference, an Apache 2.0 inference control plane for vLLM on Kubernetes. It adds declarative routing policies, KV-cache-aware load balancing and per-tenant metrics, and cut median TTFT 95% in Buoyant’s own benchmark. The post Buoyant Releases Kinference: An Open Source Inference Control Plane for Kubernetes and vLLM appeared first on MarkTechPost."
-},
-"https://the-decoder.com/?p=42569": {
-"t": "AI auditors catch most agent misbehavior but flood reviewers with false alarms, new study finds",
-"s": "AI models can often spot problematic behavior by other AI agents in logs, according to a study by Anthropic researcher Andy Hall. GPT-5 found about 98 percent of reward-hacking cases, but the more exhaustively the search is tuned, the more false alarms pile up. That's not yet enough for reliable safety checks. The article AI auditors catch most agent misbehavior but flood reviewers with false alarms, new study finds appeared first on The Decoder."
-},
-"https://the-decoder.com/?p=42561": {
-"t": "Thinking Machines' Inkling 2 Small drops 316 F-bombs across benchmark runs",
-"s": "Thinking Machines' AI model Inkling 2 Small swears during its internal reasoning, 316 times across 2,655 benchmark runs, according to an analysis by Vals AI. The profanity typically shows up late in long runs that fail anyway. But it doesn't work as a warning signal: 96 percent of failed runs contained no cursing at all. The article Thinking Machines' Inkling 2 Small drops 316 F-bombs across benchmark runs appeared first on The Decoder."
-},
 "https://the-decoder.com/?p=42554": {
 "t": "The gap between open and closed AI models in cyber capabilities keeps shrinking",
 "s": "In the Vals AI benchmark, OpenAI's GPT-6 Sol Daybreak hits 80.8 percent of attack objectives in simulated corporate networks. Worse, the open-weight model DeepSeek V4.1 Flash reaches 72.8 percent at a tenth of the cost. Because open models can no longer be restricted, analysts say the window for defenders is shrinking fast. The article The gap between open and closed AI models in cyber capabilities keeps shrinking appeared first on The Decoder."
@@ -4798,5 +4778,25 @@
 "https://the-decoder.com/?p=44425": {
 "t": "Meta's Muse Glimmer 1.5 runs locally on a single graphics card with 24GB of memory",
 "s": "Meta has released Muse Glimmer 1.5, an open 30-billion-parameter model that runs locally on a single graphics card. According to Artificial Analysis, it outperforms every other open model with fewer than 50 billion parameters. Some of its biggest gains appear to be in agentic coding. The article Meta's Muse Glimmer 1.5 runs locally on a single graphics card with 24GB of memory appeared first on The Decoder."
+},
+"https://techcrunch.com/?p=3201744": {
+"t": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+"s": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”"
+},
+"https://techcrunch.com/?p=3201736": {
+"t": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+"s": "Anthropic said, \"We expect this approach to be unpopular.\""
+},
+"https://www.marktechpost.com/?p=84368": {
+"t": "Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters",
+"s": "A complete guide to mixture of experts (MoE). Learn how routers, shared experts and load balancing let Amazon Ergo run 55B of its 1.1T parameters per token, and why memory still scales with the full model. The post Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters appeared first on MarkTechPost."
+},
+"https://the-decoder.com/?p=44462": {
+"t": "OpenAI's AI agents took on more research decisions while humans lost track",
+"s": "OpenAI's AI system Codex made 16 times as many research design decisions in November as it did in April. It disclosed just under half of the more consequential decisions. In tests involving 94 researchers, participants answered just 51 percent of the questions they attempted about the most important decisions correctly. The article OpenAI's AI agents took on more research decisions while humans lost track appeared first on The Decoder."
+},
+"https://www.marktechpost.com/?p=84365": {
+"t": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour",
+"s": "Inworld AI released Realtime STT-1.5, a streaming speech-to-text model for voice agents. It cuts conversational English errors 34%, adds SAVA turn detection, and costs $0.10 per audio hour on every plan. The post Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour appeared first on MarkTechPost."
 }
 }

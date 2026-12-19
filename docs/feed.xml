@@ -5,8 +5,48 @@
 <link>https://lzh12345.github.io/ai-news/feed.xml</link>
 <description>外文 AI 资讯经 DeepSeek 自动翻译成中文的聚合源</description>
 <language>zh-CN</language>
-<lastBuildDate>Sat, 19 Dec 2026 16:18:24 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 22:40:06 +0000</lastBuildDate>
 <atom:link href="https://lzh12345.github.io/ai-news/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’</title>
+<link>https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/</link>
+<guid isPermaLink="false">https://techcrunch.com/?p=3201744</guid>
+<pubDate>Sat, 19 Dec 2026 20:43:28 +0000</pubDate>
+<source>techcrunch.com</source>
+<description><![CDATA[【techcrunch.com】An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”<br/><br/><a href="https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?</title>
+<link>https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/</link>
+<guid isPermaLink="false">https://techcrunch.com/?p=3201736</guid>
+<pubDate>Sat, 19 Dec 2026 20:05:57 +0000</pubDate>
+<source>techcrunch.com</source>
+<description><![CDATA[【techcrunch.com】Anthropic said, "We expect this approach to be unpopular."<br/><br/><a href="https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters</title>
+<link>https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/</link>
+<guid isPermaLink="false">https://www.marktechpost.com/?p=84368</guid>
+<pubDate>Sat, 19 Dec 2026 19:11:05 +0000</pubDate>
+<source>marktechpost.com</source>
+<description><![CDATA[【marktechpost.com】A complete guide to mixture of experts (MoE). Learn how routers, shared experts and load balancing let Amazon Ergo run 55B of its 1.1T parameters per token, and why memory still scales with the full model. The post Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters appeared first on MarkTechPost.<br/><br/><a href="https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>OpenAI's AI agents took on more research decisions while humans lost track</title>
+<link>https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/</link>
+<guid isPermaLink="false">https://the-decoder.com/?p=44462</guid>
+<pubDate>Sat, 19 Dec 2026 18:46:58 +0000</pubDate>
+<source>the-decoder.com</source>
+<description><![CDATA[【the-decoder.com】OpenAI's AI system Codex made 16 times as many research design decisions in November as it did in April. It disclosed just under half of the more consequential decisions. In tests involving 94 researchers, participants answered just 51 percent of the questions they attempted about the most important decisions correctly. The article OpenAI's AI agents took on more research decisions while humans lost track appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour</title>
+<link>https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/</link>
+<guid isPermaLink="false">https://www.marktechpost.com/?p=84365</guid>
+<pubDate>Sat, 19 Dec 2026 18:34:00 +0000</pubDate>
+<source>marktechpost.com</source>
+<description><![CDATA[【marktechpost.com】Inworld AI released Realtime STT-1.5, a streaming speech-to-text model for voice agents. It cuts conversational English errors 34%, adds SAVA turn detection, and costs $0.10 per audio hour on every plan. The post Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour appeared first on MarkTechPost.<br/><br/><a href="https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/">阅读原文</a>]]></description>
+</item>
 <item>
 <title>OpenAI launches Skydive to let ChatGPT control computers via live video</title>
 <link>https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/</link>
@@ -126,14 +166,6 @@
 <pubDate>Fri, 18 Dec 2026 20:48:26 +0000</pubDate>
 <source>techcrunch.com</source>
 <description><![CDATA[【techcrunch.com】Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.<br/><br/><a href="https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks</title>
-<link>https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/</link>
-<guid isPermaLink="false">https://the-decoder.com/?p=44410</guid>
-<pubDate>Fri, 18 Dec 2026 19:14:55 +0000</pubDate>
-<source>the-decoder.com</source>
-<description><![CDATA[【the-decoder.com】Microsoft has moved up its deadline for switching critical products and services to quantum-safe encryption from 2029 to the end of 2027, citing recent findings that AI can find new ways to attack today's encryption. The company is also joining the Post-Quantum Cryptography Alliance. The article Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/">阅读原文</a>]]></description>
 </item>
 <item>
 <title>Drone swarm talks like dolphins to hide military comms while hunting subs</title>
@@ -454,38 +486,6 @@
 <pubDate>Thu, 17 Dec 2026 15:21:16 +0000</pubDate>
 <source>techcrunch.com</source>
 <description><![CDATA[【techcrunch.com】AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.<br/><br/><a href="https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’</title>
-<link>https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/</link>
-<guid isPermaLink="false">https://techcrunch.com/?p=3200349</guid>
-<pubDate>Thu, 17 Dec 2026 14:30:22 +0000</pubDate>
-<source>techcrunch.com</source>
-<description><![CDATA[【techcrunch.com】Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.<br/><br/><a href="https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model</title>
-<link>https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/</link>
-<guid isPermaLink="false">https://www.marktechpost.com/?p=84327</guid>
-<pubDate>Thu, 17 Dec 2026 14:14:33 +0000</pubDate>
-<source>marktechpost.com</source>
-<description><![CDATA[【marktechpost.com】Perplexity has released Perplexity Hydra 1 Flash, an open-weight model for web research. It can work alone or as a team of agents sharing the same weights. For developers, the draw is cost: Vals AI measured $0.09 per legal research task. TL;DR Size: 321B total parameters, 8 of 288 experts active per token, 1M-token context. […] The post Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model appeared first on MarkTechPost.<br/><br/><a href="https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>Open models had a moment this year: Here's what you need to know about them.</title>
-<link>https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/</link>
-<guid isPermaLink="false">https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/</guid>
-<pubDate>Thu, 17 Dec 2026 12:00:05 +0000</pubDate>
-<source>arstechnica.com</source>
-<description><![CDATA[【arstechnica.com】Experts explain why open models don’t work quite like open source software.<br/><br/><a href="https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support</title>
-<link>https://www.marktechpost.com/2026/12/17/typesafe-ai-jev-1-16-decision-model-long-term-support/</link>
-<guid isPermaLink="false">https://www.marktechpost.com/?p=84324</guid>
-<pubDate>Thu, 17 Dec 2026 09:25:17 +0000</pubDate>
-<source>marktechpost.com</source>
-<description><![CDATA[【marktechpost.com】TypeSafe AI has released Jev 1.16, a decision model guaranteed through at least December 16, 2028. It adds workspaces, HIPAA support and a US-only endpoint, at $0.021 per 1M input tokens until December 31. The post TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support appeared first on MarkTechPost.<br/><br/><a href="https://www.marktechpost.com/2026/12/17/typesafe-ai-jev-1-16-decision-model-long-term-support/">阅读原文</a>]]></description>
 </item>
 </channel>
 </rss>
