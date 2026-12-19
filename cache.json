@@ -1,20 +1,4 @@
 {
-"https://techcrunch.com/?post_type=tc_podcast&p=3185898": {
-"t": "How a Blue Wave midterm might reshape the AI industry",
-"s": "Democrats’ historic victories in this week’s U.S. midterm elections could also transform the tech industry. The public voted on 41 data center-related ballot measures on Tuesday — in all but one, the majority voted to impose more restrictions on data center development. And even when data centers weren’t on the ballot directly, they were a […]"
-},
-"https://arstechnica.com/tech-policy/2026/11/does-meta-think-we-cant-read-meta-abandons-sketchy-commercial-terms-update/": {
-"t": "“Does Meta think we can’t read?” Meta abandons sketchy commercial terms update.",
-"s": "Meta won't force Facebook page owners to allow AI training on linked content."
-},
-"https://www.marktechpost.com/?p=83781": {
-"t": "Zyphra ZYFA: FP8 FlashAttention for AMD MI355X, Up to 1.76x Faster",
-"s": "Zyphra released ZYFA, open-source FP8 and BF16 prefill attention kernels for AMD Instinct MI355X. On real model activations, its FP8 kernels run 1.16-1.76x faster than AMD’s AITER, with 62-78% lower error at head dimension 128. The post Zyphra ZYFA: FP8 FlashAttention for AMD MI355X, Up to 1.76x Faster appeared first on MarkTechPost."
-},
-"https://techcrunch.com/?post_type=tc_video&p=3185895": {
-"t": "After the midterms, is the AI industry in for a rough two years?",
-"s": "Democrats’ historic victories in this week’s U.S. midterm elections could also transform the tech industry. The public voted on 41 data center-related ballot measures on Tuesday — in all but one, the majority voted to impose more restrictions on data center development. And even when data centers weren’t on the ballot directly, they were a […]"
-},
 "https://the-decoder.com/?p=42486": {
 "t": "Perplexity now has its own always-on AI agent",
 "s": "Perplexity is launching \"Teammates,\" always-on agents that work through ongoing projects on their own virtual machines. The feature requires the Max plan at $200 per month, well above similar offerings from OpenAI or Anthropic. The market for always-on agents is getting crowded. The article Perplexity now has its own always-on AI agent appeared first on The Decoder."
@@ -4798,5 +4782,21 @@
 "https://openai.com/index/market-beyond-your-means": {
 "t": "Market beyond your means",
 "s": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
+},
+"https://www.marktechpost.com/?p=84357": {
+"t": "Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute",
+"s": "Meta has released Muse Realtime Voice, a speech-to-speech model on the Meta Model API. It talks while a Muse model or your own agent works in the background, costs $0.02 per minute, and scores 87 on the AA index. The post Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute appeared first on MarkTechPost."
+},
+"https://techcrunch.com/?p=3201166": {
+"t": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+"s": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him."
+},
+"https://openai.com/business/customer-stories/abundance-wealth-counselors": {
+"t": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+"s": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems."
+},
+"https://openai.com/business/customer-stories/qodo": {
+"t": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+"s": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%."
 }
 }

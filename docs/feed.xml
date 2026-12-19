@@ -5,8 +5,24 @@
 <link>https://lzh12345.github.io/ai-news/feed.xml</link>
 <description>外文 AI 资讯经 DeepSeek 自动翻译成中文的聚合源</description>
 <language>zh-CN</language>
-<lastBuildDate>Fri, 18 Dec 2026 23:14:58 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 03:17:16 +0000</lastBuildDate>
 <atom:link href="https://lzh12345.github.io/ai-news/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute</title>
+<link>https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/</link>
+<guid isPermaLink="false">https://www.marktechpost.com/?p=84357</guid>
+<pubDate>Sat, 19 Dec 2026 01:33:27 +0000</pubDate>
+<source>marktechpost.com</source>
+<description><![CDATA[【marktechpost.com】Meta has released Muse Realtime Voice, a speech-to-speech model on the Meta Model API. It talks while a Muse model or your own agent works in the background, costs $0.02 per minute, and scores 87 on the AA index. The post Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute appeared first on MarkTechPost.<br/><br/><a href="https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse</title>
+<link>https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/</link>
+<guid isPermaLink="false">https://techcrunch.com/?p=3201166</guid>
+<pubDate>Fri, 18 Dec 2026 23:43:27 +0000</pubDate>
+<source>techcrunch.com</source>
+<description><![CDATA[【techcrunch.com】Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.<br/><br/><a href="https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/">阅读原文</a>]]></description>
+</item>
 <item>
 <title>EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension</title>
 <link>https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/</link>
@@ -256,12 +272,20 @@
 <description><![CDATA[【machinelearning.apple.com】Recent unified speech tokenisers are designed to capture paralinguistic and acoustic cues alongside linguistic content, allowing speech-only language models (spoken LMs) to model not only what is said but also how it is spoken, without text supervision. Yet when one next-token objective must jointly model multiple scales of abstraction, from local acoustics to global linguistic structure, it remains unclear how spoken LMs scale with compute or compare with text LMs. Following an IsoFLOP approach across over 50 model configurations trained from scratch on speech drawn from a 7M-hour corpus, we…<br/><br/><a href="https://machinelearning.apple.com/research/scaling-laws-speech-models">阅读原文</a>]]></description>
 </item>
 <item>
-<title>From better models to faster inference with Etched</title>
-<link>https://openai.com/index/faster-inference-with-etched</link>
-<guid isPermaLink="false">https://openai.com/index/faster-inference-with-etched</guid>
+<title>How a small wealth firm puts ChatGPT, Codex, and dots to work</title>
+<link>https://openai.com/business/customer-stories/abundance-wealth-counselors</link>
+<guid isPermaLink="false">https://openai.com/business/customer-stories/abundance-wealth-counselors</guid>
 <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
 <source>openai.com</source>
-<description><![CDATA[【openai.com】OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.<br/><br/><a href="https://openai.com/index/faster-inference-with-etched">阅读原文</a>]]></description>
+<description><![CDATA[【openai.com】Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.<br/><br/><a href="https://openai.com/business/customer-stories/abundance-wealth-counselors">阅读原文</a>]]></description>
+</item>
+<item>
+<title>Qodo reviews code 1.5x as fast with 50% fewer tokens</title>
+<link>https://openai.com/business/customer-stories/qodo</link>
+<guid isPermaLink="false">https://openai.com/business/customer-stories/qodo</guid>
+<pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+<source>openai.com</source>
+<description><![CDATA[【openai.com】GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.<br/><br/><a href="https://openai.com/business/customer-stories/qodo">阅读原文</a>]]></description>
 </item>
 <item>
 <title>Market beyond your means</title>
@@ -270,6 +294,14 @@
 <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
 <source>openai.com</source>
 <description><![CDATA[【openai.com】Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.<br/><br/><a href="https://openai.com/index/market-beyond-your-means">阅读原文</a>]]></description>
+</item>
+<item>
+<title>From better models to faster inference with Etched</title>
+<link>https://openai.com/index/faster-inference-with-etched</link>
+<guid isPermaLink="false">https://openai.com/index/faster-inference-with-etched</guid>
+<pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+<source>openai.com</source>
+<description><![CDATA[【openai.com】OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.<br/><br/><a href="https://openai.com/index/faster-inference-with-etched">阅读原文</a>]]></description>
 </item>
 <item>
 <title>How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day</title>
@@ -454,38 +486,6 @@
 <pubDate>Thu, 17 Dec 2026 05:25:14 +0000</pubDate>
 <source>marktechpost.com</source>
 <description><![CDATA[【marktechpost.com】Perplexity has released Guardian 1 Decider, a security detection model that scores logs and agent sessions in 1 forward pass. It reports 0.923 AUPRC on SecDetect, its internal benchmark, at $0.02 per 1M input tokens. The post Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection appeared first on MarkTechPost.<br/><br/><a href="https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>How Higgsfield built a fast-growing business around AI video</title>
-<link>https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/</link>
-<guid isPermaLink="false">https://techcrunch.com/?p=3199837</guid>
-<pubDate>Thu, 17 Dec 2026 04:53:24 +0000</pubDate>
-<source>techcrunch.com</source>
-<description><![CDATA[【techcrunch.com】Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.<br/><br/><a href="https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>Best AI Decision Models in 2026: 10 Models Ranked and Compared</title>
-<link>https://www.marktechpost.com/2026/12/16/best-ai-decision-models/</link>
-<guid isPermaLink="false">https://www.marktechpost.com/?p=84309</guid>
-<pubDate>Thu, 17 Dec 2026 02:26:09 +0000</pubDate>
-<source>marktechpost.com</source>
-<description><![CDATA[【marktechpost.com】We rank the 10 best AI decision models of 2026 by independent Decision Index score. The guide compares GLiDE v1.3, Gemini Decision 2, SubQ Snap 1.3, Bison-1, Jev and others on speed, cost and open weights. The post Best AI Decision Models in 2026: 10 Models Ranked and Compared appeared first on MarkTechPost.<br/><br/><a href="https://www.marktechpost.com/2026/12/16/best-ai-decision-models/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>Meta’s Muse can now make images and videos, so brace for holiday AI slop</title>
-<link>https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/</link>
-<guid isPermaLink="false">https://techcrunch.com/?p=3200114</guid>
-<pubDate>Thu, 17 Dec 2026 01:09:22 +0000</pubDate>
-<source>techcrunch.com</source>
-<description><![CDATA[【techcrunch.com】Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.<br/><br/><a href="https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>Google Releases Gemini Decision 2, a Multimodal Model Scoring 79 on AA</title>
-<link>https://www.marktechpost.com/2026/12/16/google-gemini-decision-2-multimodal-decision-model/</link>
-<guid isPermaLink="false">https://www.marktechpost.com/?p=84299</guid>
-<pubDate>Thu, 17 Dec 2026 01:08:19 +0000</pubDate>
-<source>marktechpost.com</source>
-<description><![CDATA[【marktechpost.com】Google has released Gemini Decision 2, a multimodal decision model that returns probabilities instead of text. It scores 79 on the Artificial Analysis Decision Index and costs $0.10 per 1M input tokens, with free output. The post Google Releases Gemini Decision 2, a Multimodal Model Scoring 79 on AA appeared first on MarkTechPost.<br/><br/><a href="https://www.marktechpost.com/2026/12/16/google-gemini-decision-2-multimodal-decision-model/">阅读原文</a>]]></description>
 </item>
 </channel>
 </rss>
