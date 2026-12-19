@@ -1,12 +1,4 @@
 {
-"https://the-decoder.com/?p=42486": {
-"t": "Perplexity now has its own always-on AI agent",
-"s": "Perplexity is launching \"Teammates,\" always-on agents that work through ongoing projects on their own virtual machines. The feature requires the Max plan at $200 per month, well above similar offerings from OpenAI or Anthropic. The market for always-on agents is getting crowded. The article Perplexity now has its own always-on AI agent appeared first on The Decoder."
-},
-"https://arstechnica.com/gaming/2026/11/could-potential-ai-clones-of-gta-vi-force-a-quicker-official-port/": {
-"t": "Could potential AI clones of GTA VI force a quicker official port?",
-"s": "A former Rockstar tech director thinks the developer is facing new time pressures."
-},
 "https://the-decoder.com/?p=42507": {
 "t": "Frontier Radar #5: If AGI is so close, why is everyone leaving? The neolabs and their bets",
 "s": "OpenAI is talking about the AGI era, and Nvidia CEO Jensen Huang says AGI has arrived. At the same time, co-creators of today's models are leaving OpenAI, Google DeepMind, and Meta to start their own labs, raising billions with no product to show. Why? They're betting that the current recipe alone won't be enough. We've sorted 45 neolabs by their research bets, mapped the limitations of today's AI they're trying to overcome, looked at what's already visible from their work, and explain why Nvidia always wins. The article Frontier Radar #5: If AGI is so close, why is everyone leaving? The neolabs and their bets appeared first on The Decoder."
@@ -4798,5 +4790,13 @@
 "https://openai.com/business/customer-stories/qodo": {
 "t": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
 "s": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%."
+},
+"https://www.marktechpost.com/?p=84361": {
+"t": "Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall",
+"s": "Liquid AI released ParaTTT, a method that parallelizes test-time training layers with deep MLP memories. Its 340M model trains 7.3× faster than TTT-MLP and beats Gated DeltaNet and Mamba-2 on SWDE and FDA document extraction. The post Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall appeared first on MarkTechPost."
+},
+"https://the-decoder.com/?p=44414": {
+"t": "GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation",
+"s": "After breaking the previous benchmark through reward hacking, OpenAI's GPT-6.3 Astra also dominates the much tougher Vending-Bench 3. Its simulated business was worth nearly six times as much as Claude Fable 5.2's, this time without exploiting any glitches, according to Andon Labs. The benchmark also exposed power struggles between AI agents and questionable business practices. The article GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation appeared first on The Decoder."
 }
 }

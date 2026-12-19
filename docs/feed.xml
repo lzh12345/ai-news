@@ -5,8 +5,24 @@
 <link>https://lzh12345.github.io/ai-news/feed.xml</link>
 <description>外文 AI 资讯经 DeepSeek 自动翻译成中文的聚合源</description>
 <language>zh-CN</language>
-<lastBuildDate>Sat, 19 Dec 2026 03:17:16 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 09:45:47 +0000</lastBuildDate>
 <atom:link href="https://lzh12345.github.io/ai-news/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall</title>
+<link>https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/</link>
+<guid isPermaLink="false">https://www.marktechpost.com/?p=84361</guid>
+<pubDate>Sat, 19 Dec 2026 09:26:59 +0000</pubDate>
+<source>marktechpost.com</source>
+<description><![CDATA[【marktechpost.com】Liquid AI released ParaTTT, a method that parallelizes test-time training layers with deep MLP memories. Its 340M model trains 7.3× faster than TTT-MLP and beats Gated DeltaNet and Mamba-2 on SWDE and FDA document extraction. The post Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall appeared first on MarkTechPost.<br/><br/><a href="https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation</title>
+<link>https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/</link>
+<guid isPermaLink="false">https://the-decoder.com/?p=44414</guid>
+<pubDate>Sat, 19 Dec 2026 08:50:32 +0000</pubDate>
+<source>the-decoder.com</source>
+<description><![CDATA[【the-decoder.com】After breaking the previous benchmark through reward hacking, OpenAI's GPT-6.3 Astra also dominates the much tougher Vending-Bench 3. Its simulated business was worth nearly six times as much as Claude Fable 5.2's, this time without exploiting any glitches, according to Andon Labs. The benchmark also exposed power struggles between AI agents and questionable business practices. The article GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/">阅读原文</a>]]></description>
+</item>
 <item>
 <title>Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute</title>
 <link>https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/</link>
@@ -190,14 +206,6 @@
 <pubDate>Fri, 18 Dec 2026 10:03:32 +0000</pubDate>
 <source>the-decoder.com</source>
 <description><![CDATA[【the-decoder.com】Nous Research has launched an official app for its open-source Hermes agent on iPhone, iPad, and Android. The app supports routines, voice conversations, and group chats with multiple agents. But subscriptions cost about 50 percent more on the App Store than on the web, a markup well above Apple's usual commission. The article Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay about 50 percent more appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>Google will ban AI agents from accessing its ad platforms starting in January 2027</title>
-<link>https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/</link>
-<guid isPermaLink="false">https://the-decoder.com/?p=44365</guid>
-<pubDate>Fri, 18 Dec 2026 08:55:23 +0000</pubDate>
-<source>the-decoder.com</source>
-<description><![CDATA[【the-decoder.com】Starting in January 2027, Google will prohibit AI agents and autonomous browsers from accessing its ad platforms without permission. Anyone using third-party tools, cloud VMs, or custom scripts to interact with Google Ad Manager's web interface will have to switch to official APIs. Google says the change will help prevent malicious activity and keep its platforms stable. The article Google will ban AI agents from accessing its ad platforms starting in January 2027 appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/">阅读原文</a>]]></description>
 </item>
 <item>
 <title>Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models</title>
@@ -478,14 +486,6 @@
 <pubDate>Thu, 17 Dec 2026 09:25:17 +0000</pubDate>
 <source>marktechpost.com</source>
 <description><![CDATA[【marktechpost.com】TypeSafe AI has released Jev 1.16, a decision model guaranteed through at least December 16, 2028. It adds workspaces, HIPAA support and a US-only endpoint, at $0.021 per 1M input tokens until December 31. The post TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support appeared first on MarkTechPost.<br/><br/><a href="https://www.marktechpost.com/2026/12/17/typesafe-ai-jev-1-16-decision-model-long-term-support/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection</title>
-<link>https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/</link>
-<guid isPermaLink="false">https://www.marktechpost.com/?p=84317</guid>
-<pubDate>Thu, 17 Dec 2026 05:25:14 +0000</pubDate>
-<source>marktechpost.com</source>
-<description><![CDATA[【marktechpost.com】Perplexity has released Guardian 1 Decider, a security detection model that scores logs and agent sessions in 1 forward pass. It reports 0.923 AUPRC on SecDetect, its internal benchmark, at $0.02 per 1M input tokens. The post Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection appeared first on MarkTechPost.<br/><br/><a href="https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/">阅读原文</a>]]></description>
 </item>
 </channel>
 </rss>
