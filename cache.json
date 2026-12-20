@@ -1,20 +1,4 @@
 {
-"https://the-decoder.com/?p=42602": {
-"t": "The brain-as-computer metaphor shaped modern AI but may be misleading the consciousness debate",
-"s": "Consciousness researchers Anil Seth, Ned Block, and Giulio Tononi argue in a Nature commentary that today's AI systems aren't conscious and won't become so on silicon hardware. They consider the assumption that consciousness depends on computation alone \"fatally flawed\" and warn against granting rights to AI systems. The article The brain-as-computer metaphor shaped modern AI but may be misleading the consciousness debate appeared first on The Decoder."
-},
-"https://the-decoder.com/?p=42596": {
-"t": "The inventor of the bitter lesson has a bitter lesson for LLM scaling enthusiasts",
-"s": "Turing Award winner Richard Sutton reaffirms that raw compute alone isn't enough for intelligence and that fundamentally new learning methods are needed. Ex-OpenAI researcher Tworek agrees, saying blind transformer scaling \"has reward hacked brains of a whole generation of scientists.\" A growing wave of startups is already betting on exactly this gap. The article The inventor of the bitter lesson has a bitter lesson for LLM scaling enthusiasts appeared first on The Decoder."
-},
-"https://www.marktechpost.com/?p=83809": {
-"t": "Google AI Releases Elephant-Goldfish Model Plugin for Spec-First Coding",
-"s": "Google's Elephant-Goldfish Model plugin makes coding agents draft specs, then runs 5 zero-context review stages before any code. The post Google AI Releases Elephant-Goldfish Model Plugin for Spec-First Coding appeared first on MarkTechPost."
-},
-"https://techcrunch.com/?p=3186128": {
-"t": "Nvidia will investigate CEO Jensen Huang’s relationship with possible Chinese spy",
-"s": "In a memo to the company, Huang admitted that he had an affair."
-},
 "https://the-decoder.com/?p=42615": {
 "t": "Nvidia espionage scandal weakens Huang's lobby against tighter AI chip export controls",
 "s": "Nvidia CEO Jensen Huang has admitted to an extramarital affair with a woman US intelligence agencies classify as a suspected Chinese informant. The board has launched an independent investigation. The affair weakens Huang's lobbying efforts against stricter AI chip export controls, with a newly elected Democratic Congress poised to ramp up scrutiny of AI chip smuggling to China and push for tighter restrictions. The article Nvidia espionage scandal weakens Huang's lobby against tighter AI chip export controls appeared first on The Decoder."
@@ -4798,5 +4782,21 @@
 "https://the-decoder.com/?p=44472": {
 "t": "Simple AI agents outperform complex analysis tools at detecting software logic bugs",
 "s": "Anthropic published a study showing that simple AI agents built on Claude significantly outperform traditional analysis tools at finding logic bugs in software. The team discovered previously unknown vulnerabilities in macOS, the Linux kernel, the Rust compiler, and the Caliptra chip security module. The article Simple AI agents outperform complex analysis tools at detecting software logic bugs appeared first on The Decoder."
+},
+"https://techcrunch.com/?p=3201818": {
+"t": "‘Dune’ director says ‘there’s no AI in the film’",
+"s": "\"If it replaces human creativity, then there's a problem.\""
+},
+"https://techcrunch.com/?p=3201807": {
+"t": "US Senate passes new chip export controls",
+"s": "The House could take up the bill on Monday."
+},
+"https://techcrunch.com/?p=3201781": {
+"t": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+"s": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry."
+},
+"https://the-decoder.com/?p=44521": {
+"t": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
+"s": "Microsoft CEO Satya Nadella agrees with JPMorgan CEO Jamie Dimon, who compared paying AI labs for cyber defense to buying fire extinguishers from arsonists. Nadella wants cybersecurity teams to get early access to new models and AI labs to offer defenses at the cost of compute alone. Meanwhile, freely available Chinese models like Deepseek are becoming increasingly affordable tools for hackers. The article Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense appeared first on The Decoder."
 }
 }
