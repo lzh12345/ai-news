@@ -5,8 +5,24 @@
 <link>https://lzh12345.github.io/ai-news/feed.xml</link>
 <description>外文 AI 资讯经 DeepSeek 自动翻译成中文的聚合源</description>
 <language>zh-CN</language>
-<lastBuildDate>Mon, 21 Dec 2026 03:19:53 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 11:24:23 +0000</lastBuildDate>
 <atom:link href="https://lzh12345.github.io/ai-news/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Google admits in deleted post that AI answers are breaking the web's 25-year search contract</title>
+<link>https://the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract/</link>
+<guid isPermaLink="false">https://the-decoder.com/?p=44525</guid>
+<pubDate>Mon, 21 Dec 2026 10:52:47 +0000</pubDate>
+<source>the-decoder.com</source>
+<description><![CDATA[【the-decoder.com】In a since-deleted post, two Google Cloud employees acknowledged what the company officially denies: The 25-year-old deal between websites and search engines is falling apart because AI answer engines pull content directly from sites instead of linking to them. The article Google admits in deleted post that AI answers are breaking the web's 25-year search contract appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model</title>
+<link>https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/</link>
+<guid isPermaLink="false">https://www.marktechpost.com/?p=84402</guid>
+<pubDate>Mon, 21 Dec 2026 04:24:45 +0000</pubDate>
+<source>marktechpost.com</source>
+<description><![CDATA[【marktechpost.com】Prime Intellect has released INTELLECT-4, a 284B open-weight MoE trained natively as a recursive language model. It leads 6 open models on APEX-Agents 1.1 but trails Inkling 2 Small on DeepSWE. The post Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model appeared first on MarkTechPost.<br/><br/><a href="https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/">阅读原文</a>]]></description>
+</item>
 <item>
 <title>In India, astrology apps have overtaken dating apps, with a boost from AI</title>
 <link>https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/</link>
@@ -126,14 +142,6 @@
 <pubDate>Sun, 20 Dec 2026 10:35:53 +0000</pubDate>
 <source>the-decoder.com</source>
 <description><![CDATA[【the-decoder.com】China's "World AI Cooperation Organization" officially launched in Shanghai with about 300 delegates in attendance. Beijing has promised member countries help training AI models, building language databases, and developing an open-source ecosystem. The organization strengthens Beijing's position in the Global South as a counterweight to the Western approach to AI governance. The article China's "World AI Cooperation Organization" officially begins operations in Shanghai appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>Simple AI agents outperform complex analysis tools at detecting software logic bugs</title>
-<link>https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/</link>
-<guid isPermaLink="false">https://the-decoder.com/?p=44472</guid>
-<pubDate>Sun, 20 Dec 2026 10:00:20 +0000</pubDate>
-<source>the-decoder.com</source>
-<description><![CDATA[【the-decoder.com】Anthropic published a study showing that simple AI agents built on Claude significantly outperform traditional analysis tools at finding logic bugs in software. The team discovered previously unknown vulnerabilities in macOS, the Linux kernel, the Rust compiler, and the Caliptra chip security module. The article Simple AI agents outperform complex analysis tools at detecting software logic bugs appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/">阅读原文</a>]]></description>
 </item>
 <item>
 <title>Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning</title>
@@ -326,14 +334,6 @@
 <pubDate>Fri, 18 Dec 2026 05:00:13 +0000</pubDate>
 <source>huggingface.co</source>
 <description><![CDATA[【huggingface.co】<br/><br/><a href="https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts">阅读原文</a>]]></description>
-</item>
-<item>
-<title>CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises</title>
-<link>https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/</link>
-<guid isPermaLink="false">https://www.marktechpost.com/?p=84336</guid>
-<pubDate>Fri, 18 Dec 2026 02:26:21 +0000</pubDate>
-<source>marktechpost.com</source>
-<description><![CDATA[【marktechpost.com】CopilotKit released OpenBot, an open-source agent workspace where every Bot gets its own sandboxed computer. Teams can self-host it on Kubernetes, bring their own LangChain, ADK or Mastra agents, and white-label it. The post CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises appeared first on MarkTechPost.<br/><br/><a href="https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/">阅读原文</a>]]></description>
 </item>
 <item>
 <title>Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it</title>

@@ -1,12 +1,4 @@
 {
-"https://www.marktechpost.com/?p=83825": {
-"t": "Reason Machines Open-Sources Aspen, a Git Server Built for AI Agents",
-"s": "Reason Machines has open-sourced Aspen, a self-hosted Git server for AI agents. It follows OpenAI’s Pando design and sustained 567 pushes per second on one 8-core server in the company’s own test. The post Reason Machines Open-Sources Aspen, a Git Server Built for AI Agents appeared first on MarkTechPost."
-},
-"https://www.marktechpost.com/?p=83822": {
-"t": "0sec Labs Open-Sources 0, an AI Security Harness With Web UI, CLI and MCP",
-"s": "0sec Labs has open-sourced 0, an AI security harness for code review, pentesting, reverse engineering and fixes. It runs locally through a browser console, a headless CLI and an MCP server, with your own model provider. The post 0sec Labs Open-Sources 0, an AI Security Harness With Web UI, CLI and MCP appeared first on MarkTechPost."
-},
 "https://techcrunch.com/?p=3186150": {
 "t": "Is Jensen Huang’s job on the line? Yale’s Jeffrey Sonnenfeld estimates it’s “about a 50-50”",
 "s": "Nvidia’s board is investigating Jensen Huang over his relationship with a suspected Chinese spy, and Yale’s Jeffrey Sonnenfeld thinks it’s roughly a coin flip whether Huang stays on as CEO."
@@ -4798,5 +4790,13 @@
 "https://techcrunch.com/?p=3201732": {
 "t": "In India, astrology apps have overtaken dating apps, with a boost from AI",
 "s": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%."
+},
+"https://the-decoder.com/?p=44525": {
+"t": "Google admits in deleted post that AI answers are breaking the web's 25-year search contract",
+"s": "In a since-deleted post, two Google Cloud employees acknowledged what the company officially denies: The 25-year-old deal between websites and search engines is falling apart because AI answer engines pull content directly from sites instead of linking to them. The article Google admits in deleted post that AI answers are breaking the web's 25-year search contract appeared first on The Decoder."
+},
+"https://www.marktechpost.com/?p=84402": {
+"t": "Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model",
+"s": "Prime Intellect has released INTELLECT-4, a 284B open-weight MoE trained natively as a recursive language model. It leads 6 open models on APEX-Agents 1.1 but trails Inkling 2 Small on DeepSWE. The post Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model appeared first on MarkTechPost."
 }
 }
