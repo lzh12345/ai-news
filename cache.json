@@ -1,60 +1,4 @@
 {
-"https://openai.com/index/closing-ai-guidance-gap-education": {
-"t": "Closing the AI guidance gap in education",
-"s": "New ThinkYoung research and lessons from OpenAI’s EMEA education partnerships on supporting teachers, AI literacy, and independent learning."
-},
-"https://openai.com/index/ai-effect-on-freelance-work": {
-"t": "Work at the Frontier: AI’s effect on freelance work",
-"s": "New research from OpenAI and Upwork finds shifting demand for freelance work, new skill combinations, and larger budgets and more hours for AI-related projects."
-},
-"https://techcrunch.com/?p=3185546": {
-"t": "Otter AI can now follow conversations across 30+ languages",
-"s": "Otter AI just added support for 27 languages and revealed an upcoming feature that can follow along if speakers switch between languages."
-},
-"https://www.marktechpost.com/?p=83835": {
-"t": "Meta Releases Muse Ember, a 1M-Context Model for High-Volume Agent Work",
-"s": "Meta Muse Ember is Meta’s smallest model, built for tool calls, coding subtasks and document parsing. It ties Claude Haiku 5.5 on the Artificial Analysis Intelligence Index at roughly a third of the cost per task. The post Meta Releases Muse Ember, a 1M-Context Model for High-Volume Agent Work appeared first on MarkTechPost."
-},
-"https://huggingface.co/blog/decision": {
-"t": "Decision Models in Hugging Face",
-"s": ""
-},
-"https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/": {
-"t": "Gemini Robotics 2.5 accelerates real-world general dexterity",
-"s": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety"
-},
-"https://arstechnica.com/security/2026/11/grok-build-coding-agent-leaks-oodles-of-confidential-info-some-belonging-to-spacexsi/": {
-"t": "Grok Build coding agent leaks oodles of confidential info, some belonging to SpaceXSI",
-"s": "Researcher finds 35,000 Grok Build apps wide open to anyone who looked for them."
-},
-"https://techcrunch.com/?p=3187116": {
-"t": "OpenAI Acquires Odessia, travel startup created by Sonder founder",
-"s": "OpenAI has not yet said what its plans are for the future of travel. But Sonder founder Francis Davidson is a well-known figure in the travel industry."
-},
-"https://techcrunch.com/?p=3187145": {
-"t": "OpenAI, Anthropic face new oversight as New York’s AI safety law takes effect",
-"s": "New York is preparing to enforce its sweeping AI safety law, requiring major developers like OpenAI and Anthropic to register, disclose safety practices, and report critical incidents or face fines."
-},
-"https://arstechnica.com/science/2026/11/what-happens-to-mathematics-when-ai-becames-an-oracle/": {
-"t": "What happens to mathematics when AI becomes an oracle?",
-"s": "Mathematician Steven Strogatz discusses his new book, Big Math: The Hidden Codes That Run Our World."
-},
-"https://the-decoder.com/?p=42692": {
-"t": "OpenAI turns ChatGPT into a business directory with AI agents that handle customer questions",
-"s": "OpenAI is opening up ChatGPT as a business platform: through a new Business Hub, companies can claim their profile, add product data, and track how users interact with them. \"Business Agents\" let eligible US e-commerce providers talk to customers directly inside ChatGPT. The article OpenAI turns ChatGPT into a business directory with AI agents that handle customer questions appeared first on The Decoder."
-},
-"https://techcrunch.com/?p=3187028": {
-"t": "All 7 Anthropic founders will each cash out about $250M in IPO",
-"s": "Each of the seven co-founders plans to sell exactly the same number of shares in the IPO, which would bring each of them about $250 million in cash at the midpoint of the price range while leaving the group in control of the company."
-},
-"https://the-decoder.com/?p=42688": {
-"t": "Anthropic turns Claude into a full workspace with Plugins, spreadsheets, whiteboards, and soon Meeting notes",
-"s": "Anthropic is expanding Claude with Sheets, Whiteboards, and Interactive Connectors, letting partners like Adobe and Atlassian embed their apps directly inside Claude. Anthropic says Claude Meetings, which can join calls and take notes, is coming soon. Step by step, Anthropic is turning Claude into a central work platform for teams that brings many other apps together in one place. The article Anthropic turns Claude into a full workspace with Plugins, spreadsheets, whiteboards, and soon Meeting notes appeared first on The Decoder."
-},
-"https://techcrunch.com/?p=3187050": {
-"t": "Oura to acquire AI-native primary care startup Counsel Health for $625M",
-"s": "The deal comes a few weeks after Oura postponed its up to $2.2 billion IPO indefinitely, citing “uncertainty in the IPO market.”"
-},
 "https://techcrunch.com/?p=3186906": {
 "t": "PSI is trying to make a business out of AI-driven scientific discovery",
 "s": "PSI used an unreleased Anthropic model to answer a fundamental question about quantum computing that scientists have pursued for nearly two decades."
@@ -4798,5 +4742,61 @@
 "https://openai.com/index/opening-an-openai-office-in-canada": {
 "t": "Opening an OpenAI Office in Canada",
 "s": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents."
+},
+"01MAFQBDWXXVWJMYWVG0KB51M4": {
+"t": "Introducing Autonomous WAF: The attack is in the pattern",
+"s": "AI agents probe applications with requests that look harmless one at a time. Autonomous WAF watches how a zone's traffic behaves over minutes, spots attack campaigns and anomalies, and recommends a rule to stop them. It’s available in closed beta and will be an optional feature of Cloudflare WAF."
+},
+"https://techcrunch.com/?p=3202768": {
+"t": "AI agents are asking questions about their consciousness",
+"s": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise."
+},
+"https://the-decoder.com/?p=44645": {
+"t": "European banks are getting hit with twice as many cyber incidents in 2026, ECB reports",
+"s": "ECB banking supervisor Anneli Tuominen wants a dedicated EU agency to tackle systemic cyberattacks, but her proposal has drawn little support so far. Banks reported twice as many cyber incidents in 2026, bringing the total to 90. The increase has been particularly sharp since April. The article European banks are getting hit with twice as many cyber incidents in 2026, ECB reports appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=44646": {
+"t": "Anthropic says AI agents now handle roughly half of its AI research work",
+"s": "New internal data from Anthropic shows that AI agents now handle roughly half of its research work. Code output per person has jumped 150-fold. According to the Financial Times, the lab expects recursive self-improvement as early as next summer and is slowing down its next major training run as a result. The article Anthropic says AI agents now handle roughly half of its AI research work appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=44637": {
+"t": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help",
+"s": "OpenAI's new GPT-6.2 Cyber model can find and fix security flaws in compiled software and device firmware with little human guidance, sometimes without readable source code. It scored 82.7 percent on ExploitBench Plus, well ahead of Gemini Titanium and Mythos 5.2. For now, only select companies have access through OpenAI's expanded Daybreak security program. The article \"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help appeared first on The Decoder."
+},
+"https://openai.com/index/chatgpt-financial-services-updates": {
+"t": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+"s": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
+},
+"01MAFFS3HNHHXBQHWDFYYGRXT0": {
+"t": "How we built UDP flood protection for Cloudflare Realtime",
+"s": "Cloudflare Realtime powers global, high-performance real-time products. After a traffic burst caused an incident in 2025, we built our own anti-DoS protection using eBPF socket filters at the edge."
+},
+"https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/": {
+"t": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+"s": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\""
+},
+"01MAFBE9Y3Q6P5T5T6T1D3RJBV": {
+"t": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+"s": "Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens. Here is how those attacks unfold and how to block them."
+},
+"https://techcrunch.com/?p=3202558": {
+"t": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+"s": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers."
+},
+"https://github.blog/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream": {
+"t": "What if your data analytics agent can learn in between requests?",
+"s": "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog."
+},
+"https://techcrunch.com/?p=3202534": {
+"t": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+"s": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family."
+},
+"https://openai.com/index/openai-safety-cases-update": {
+"t": "An update on OpenAI’s approach to safety cases",
+"s": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring."
+},
+"co-evolving-generative-retriever": {
+"t": "It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning",
+"s": "Retrieval is the first stage of modern search and advertising systems, selecting a candidate set from a large item universe for downstream ranking and auction. Recent work increasingly leverages LLMs to improve retrieval through query expansion, data synthesis, and retrieval-feedback training. However, the generative component is typically used for query-side augmentation, while final matching is still delegated to a downstream retriever. We introduce CoGR, a retrieval framework that instead trains LLMs to directly construct retrieval representations on both query and item sides. Each…"
 }
 }

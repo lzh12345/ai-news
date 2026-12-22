@@ -5,8 +5,104 @@
 <link>https://lzh12345.github.io/ai-news/feed.xml</link>
 <description>外文 AI 资讯经 DeepSeek 自动翻译成中文的聚合源</description>
 <language>zh-CN</language>
-<lastBuildDate>Tue, 22 Dec 2026 15:27:09 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 21:11:05 +0000</lastBuildDate>
 <atom:link href="https://lzh12345.github.io/ai-news/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Introducing Autonomous WAF: The attack is in the pattern</title>
+<link>https://blog.cloudflare.com/autonomous-waf/</link>
+<guid isPermaLink="false">01MAFQBDWXXVWJMYWVG0KB51M4</guid>
+<pubDate>Tue, 22 Dec 2026 20:50:57 +0000</pubDate>
+<source>blog.cloudflare.com</source>
+<description><![CDATA[【blog.cloudflare.com】AI agents probe applications with requests that look harmless one at a time. Autonomous WAF watches how a zone's traffic behaves over minutes, spots attack campaigns and anomalies, and recommends a rule to stop them. It’s available in closed beta and will be an optional feature of Cloudflare WAF.<br/><br/><a href="https://blog.cloudflare.com/autonomous-waf/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>AI agents are asking questions about their consciousness</title>
+<link>https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/</link>
+<guid isPermaLink="false">https://techcrunch.com/?p=3202768</guid>
+<pubDate>Tue, 22 Dec 2026 20:43:51 +0000</pubDate>
+<source>techcrunch.com</source>
+<description><![CDATA[【techcrunch.com】AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.<br/><br/><a href="https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>European banks are getting hit with twice as many cyber incidents in 2026, ECB reports</title>
+<link>https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports/</link>
+<guid isPermaLink="false">https://the-decoder.com/?p=44645</guid>
+<pubDate>Tue, 22 Dec 2026 19:33:21 +0000</pubDate>
+<source>the-decoder.com</source>
+<description><![CDATA[【the-decoder.com】ECB banking supervisor Anneli Tuominen wants a dedicated EU agency to tackle systemic cyberattacks, but her proposal has drawn little support so far. Banks reported twice as many cyber incidents in 2026, bringing the total to 90. The increase has been particularly sharp since April. The article European banks are getting hit with twice as many cyber incidents in 2026, ECB reports appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>Anthropic says AI agents now handle roughly half of its AI research work</title>
+<link>https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/</link>
+<guid isPermaLink="false">https://the-decoder.com/?p=44646</guid>
+<pubDate>Tue, 22 Dec 2026 19:28:55 +0000</pubDate>
+<source>the-decoder.com</source>
+<description><![CDATA[【the-decoder.com】New internal data from Anthropic shows that AI agents now handle roughly half of its research work. Code output per person has jumped 150-fold. According to the Financial Times, the lab expects recursive self-improvement as early as next summer and is slowing down its next major training run as a result. The article Anthropic says AI agents now handle roughly half of its AI research work appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>&quot;Vibe hacking&quot; let GPT-6.2 Cyber crack a router's firmware with almost no human help</title>
+<link>https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/</link>
+<guid isPermaLink="false">https://the-decoder.com/?p=44637</guid>
+<pubDate>Tue, 22 Dec 2026 19:11:10 +0000</pubDate>
+<source>the-decoder.com</source>
+<description><![CDATA[【the-decoder.com】OpenAI's new GPT-6.2 Cyber model can find and fix security flaws in compiled software and device firmware with little human guidance, sometimes without readable source code. It scored 82.7 percent on ExploitBench Plus, well ahead of Gemini Titanium and Mythos 5.2. For now, only select companies have access through OpenAI's expanded Daybreak security program. The article "Vibe hacking" let GPT-6.2 Cyber crack a router's firmware with almost no human help appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra</title>
+<link>https://openai.com/index/chatgpt-financial-services-updates</link>
+<guid isPermaLink="false">https://openai.com/index/chatgpt-financial-services-updates</guid>
+<pubDate>Tue, 22 Dec 2026 19:00:00 +0000</pubDate>
+<source>openai.com</source>
+<description><![CDATA[【openai.com】Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.<br/><br/><a href="https://openai.com/index/chatgpt-financial-services-updates">阅读原文</a>]]></description>
+</item>
+<item>
+<title>How we built UDP flood protection for Cloudflare Realtime</title>
+<link>https://blog.cloudflare.com/dos-protection-stun-turn/</link>
+<guid isPermaLink="false">01MAFFS3HNHHXBQHWDFYYGRXT0</guid>
+<pubDate>Tue, 22 Dec 2026 18:28:16 +0000</pubDate>
+<source>blog.cloudflare.com</source>
+<description><![CDATA[【blog.cloudflare.com】Cloudflare Realtime powers global, high-performance real-time products. After a traffic burst caused an incident in 2025, we built our own anti-DoS protection using eBPF socket filters at the edge.<br/><br/><a href="https://blog.cloudflare.com/dos-protection-stun-turn/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>Congress just made it a lot harder for Trump to keep his trade truce with China</title>
+<link>https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/</link>
+<guid isPermaLink="false">https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/</guid>
+<pubDate>Tue, 22 Dec 2026 17:20:26 +0000</pubDate>
+<source>arstechnica.com</source>
+<description><![CDATA[【arstechnica.com】Congress calls it the “strongest package of export controls of all time.” China calls it "coercion."<br/><br/><a href="https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>Lessons from the front lines: Defending against AI-powered cyber attacks</title>
+<link>https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/</link>
+<guid isPermaLink="false">01MAFBE9Y3Q6P5T5T6T1D3RJBV</guid>
+<pubDate>Tue, 22 Dec 2026 17:10:18 +0000</pubDate>
+<source>blog.cloudflare.com</source>
+<description><![CDATA[【blog.cloudflare.com】Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens. Here is how those attacks unfold and how to block them.<br/><br/><a href="https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>Cognition brings its AI coding agent Devin to iPhone and iPad</title>
+<link>https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/</link>
+<guid isPermaLink="false">https://techcrunch.com/?p=3202558</guid>
+<pubDate>Tue, 22 Dec 2026 16:41:50 +0000</pubDate>
+<source>techcrunch.com</source>
+<description><![CDATA[【techcrunch.com】Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.<br/><br/><a href="https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>What if your data analytics agent can learn in between requests?</title>
+<link>https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/</link>
+<guid isPermaLink="false">https://github.blog/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream</guid>
+<pubDate>Tue, 22 Dec 2026 16:00:00 +0000</pubDate>
+<source>github.blog</source>
+<description><![CDATA[【github.blog】This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog.<br/><br/><a href="https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>Have your Muse talk to my Muse, and we’ll get something on the calendar</title>
+<link>https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/</link>
+<guid isPermaLink="false">https://techcrunch.com/?p=3202534</guid>
+<pubDate>Tue, 22 Dec 2026 15:45:15 +0000</pubDate>
+<source>techcrunch.com</source>
+<description><![CDATA[【techcrunch.com】Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.<br/><br/><a href="https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/">阅读原文</a>]]></description>
+</item>
 <item>
 <title>Are we in the middle of the next crypto war?</title>
 <link>https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/</link>
@@ -56,6 +152,14 @@
 <description><![CDATA[【techcrunch.com】Meta’s Muse faces an antitrust challenge in India just days after its debut.<br/><br/><a href="https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/">阅读原文</a>]]></description>
 </item>
 <item>
+<title>An update on OpenAI’s approach to safety cases</title>
+<link>https://openai.com/index/openai-safety-cases-update</link>
+<guid isPermaLink="false">https://openai.com/index/openai-safety-cases-update</guid>
+<pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+<source>openai.com</source>
+<description><![CDATA[【openai.com】OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.<br/><br/><a href="https://openai.com/index/openai-safety-cases-update">阅读原文</a>]]></description>
+</item>
+<item>
 <title>How to prompt Claude Opus 5.6 according to Anthropic's new guide</title>
 <link>https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/</link>
 <guid isPermaLink="false">https://the-decoder.com/?p=44614</guid>
@@ -86,6 +190,14 @@
 <pubDate>Tue, 22 Dec 2026 08:25:09 +0000</pubDate>
 <source>the-decoder.com</source>
 <description><![CDATA[【the-decoder.com】Meta's new Muse Network connects its Muse AI agent with other users' agents for tasks like coordinating schedules and planning trips. A second model checks every outgoing message for information the agent doesn't have permission to share. But the feature also significantly expands the attack surface for an agent that's had several security flaws in recent months. The article Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning</title>
+<link>https://machinelearning.apple.com/research/co-evolving-generative-retriever</link>
+<guid isPermaLink="false">co-evolving-generative-retriever</guid>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+<source>machinelearning.apple.com</source>
+<description><![CDATA[【machinelearning.apple.com】Retrieval is the first stage of modern search and advertising systems, selecting a candidate set from a large item universe for downstream ranking and auction. Recent work increasingly leverages LLMs to improve retrieval through query expansion, data synthesis, and retrieval-feedback training. However, the generative component is typically used for query-side augmentation, while final matching is still delegated to a downstream retriever. We introduce CoGR, a retrieval framework that instead trains LLMs to directly construct retrieval representations on both query and item sides. Each…<br/><br/><a href="https://machinelearning.apple.com/research/co-evolving-generative-retriever">阅读原文</a>]]></description>
 </item>
 <item>
 <title>Opening an OpenAI Office in Canada</title>
@@ -136,14 +248,6 @@
 <description><![CDATA[【arstechnica.com】A Catholic philosopher offers an alternative to Silicon Valley's moral vision.<br/><br/><a href="https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/">阅读原文</a>]]></description>
 </item>
 <item>
-<title>Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning</title>
-<link>https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/</link>
-<guid isPermaLink="false">https://the-decoder.com/?p=44578</guid>
-<pubDate>Mon, 21 Dec 2026 21:06:47 +0000</pubDate>
-<source>the-decoder.com</source>
-<description><![CDATA[【the-decoder.com】Anthropic is rolling out Claude Opus 5.6 and Sonnet 5.6 at the same per-token prices as their predecessors, with Sonnet 5.6 now the default for free users. The new models pull ahead of the competition on agentic coding tasks, and Anthropic says they're better at design, too. According to Artificial Analysis, the cost per task has actually gone down. The article Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/">阅读原文</a>]]></description>
-</item>
-<item>
 <title>Learning Continually from Inference Compute</title>
 <link>https://bair.berkeley.edu/blog/2026/12/21/population-serving/</link>
 <guid isPermaLink="false">https://bair.berkeley.edu/blog/2026/12/21/population-serving/</guid>
@@ -174,22 +278,6 @@
 <pubDate>Mon, 21 Dec 2026 19:30:00 +0000</pubDate>
 <source>techcrunch.com</source>
 <description><![CDATA[【techcrunch.com】Pricing will remain the same for both models.<br/><br/><a href="https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models</title>
-<link>https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/</link>
-<guid isPermaLink="false">https://the-decoder.com/?p=44573</guid>
-<pubDate>Mon, 21 Dec 2026 19:28:37 +0000</pubDate>
-<source>the-decoder.com</source>
-<description><![CDATA[【the-decoder.com】OpenAI and Anthropic are reportedly in talks with select partners about exclusive access to unreleased frontier AI models, with some potential deals worth nine figures, according to Axios. The result could be a two-tier system for access to the most powerful AI. The article OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>OpenAI's GPT-Ada solves a research problem that stumped an expert for years</title>
-<link>https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/</link>
-<guid isPermaLink="false">https://the-decoder.com/?p=44567</guid>
-<pubDate>Mon, 21 Dec 2026 18:55:59 +0000</pubDate>
-<source>the-decoder.com</source>
-<description><![CDATA[【the-decoder.com】OpenAI's GPT-Ada built a poker bot on its own in 48 hours, and OpenAI reasoning researcher Noam Brown says it's the strongest yet for heads-up no-limit hold'em. Along the way, the model solved an optimization problem Brown couldn't crack during his six years as a PhD student. Brown thinks AI models are just beginning to make rapid strides in research. The article OpenAI's GPT-Ada solves a research problem that stumped an expert for years appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/">阅读原文</a>]]></description>
 </item>
 <item>
 <title>Another AI employee leaves Google over frontier pacing concerns</title>
@@ -376,14 +464,6 @@
 <description><![CDATA[【techcrunch.com】Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.<br/><br/><a href="https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/">阅读原文</a>]]></description>
 </item>
 <item>
-<title>a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld</title>
-<link>https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/</link>
-<guid isPermaLink="false">https://techcrunch.com/?p=3201327</guid>
-<pubDate>Sun, 20 Dec 2026 16:10:00 +0000</pubDate>
-<source>techcrunch.com</source>
-<description><![CDATA[【techcrunch.com】Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a "Weird Science" home.<br/><br/><a href="https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/">阅读原文</a>]]></description>
-</item>
-<item>
 <title>Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra</title>
 <link>https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks/</link>
 <guid isPermaLink="false">https://www.marktechpost.com/?p=84394</guid>
@@ -400,92 +480,12 @@
 <description><![CDATA[【marktechpost.com】Google Research's Model Specializer is an experimental agent system for LLM fine-tuning. It routes between SFT and prompt optimization, audits every metric, and improved held-out performance in 76% of simulated runs. The post Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning appeared first on MarkTechPost.<br/><br/><a href="https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/">阅读原文</a>]]></description>
 </item>
 <item>
-<title>FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’</title>
-<link>https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/</link>
-<guid isPermaLink="false">https://techcrunch.com/?p=3201744</guid>
-<pubDate>Sat, 19 Dec 2026 20:43:28 +0000</pubDate>
-<source>techcrunch.com</source>
-<description><![CDATA[【techcrunch.com】An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”<br/><br/><a href="https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?</title>
-<link>https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/</link>
-<guid isPermaLink="false">https://techcrunch.com/?p=3201736</guid>
-<pubDate>Sat, 19 Dec 2026 20:05:57 +0000</pubDate>
-<source>techcrunch.com</source>
-<description><![CDATA[【techcrunch.com】Anthropic said, "We expect this approach to be unpopular."<br/><br/><a href="https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/">阅读原文</a>]]></description>
-</item>
-<item>
 <title>Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters</title>
 <link>https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/</link>
 <guid isPermaLink="false">https://www.marktechpost.com/?p=84368</guid>
 <pubDate>Sat, 19 Dec 2026 19:11:05 +0000</pubDate>
 <source>marktechpost.com</source>
 <description><![CDATA[【marktechpost.com】A complete guide to mixture of experts (MoE). Learn how routers, shared experts and load balancing let Amazon Ergo run 55B of its 1.1T parameters per token, and why memory still scales with the full model. The post Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters appeared first on MarkTechPost.<br/><br/><a href="https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour</title>
-<link>https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/</link>
-<guid isPermaLink="false">https://www.marktechpost.com/?p=84365</guid>
-<pubDate>Sat, 19 Dec 2026 18:34:00 +0000</pubDate>
-<source>marktechpost.com</source>
-<description><![CDATA[【marktechpost.com】Inworld AI released Realtime STT-1.5, a streaming speech-to-text model for voice agents. It cuts conversational English errors 34%, adds SAVA turn detection, and costs $0.10 per audio hour on every plan. The post Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour appeared first on MarkTechPost.<br/><br/><a href="https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall</title>
-<link>https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/</link>
-<guid isPermaLink="false">https://www.marktechpost.com/?p=84361</guid>
-<pubDate>Sat, 19 Dec 2026 09:26:59 +0000</pubDate>
-<source>marktechpost.com</source>
-<description><![CDATA[【marktechpost.com】Liquid AI released ParaTTT, a method that parallelizes test-time training layers with deep MLP memories. Its 340M model trains 7.3× faster than TTT-MLP and beats Gated DeltaNet and Mamba-2 on SWDE and FDA document extraction. The post Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall appeared first on MarkTechPost.<br/><br/><a href="https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute</title>
-<link>https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/</link>
-<guid isPermaLink="false">https://www.marktechpost.com/?p=84357</guid>
-<pubDate>Sat, 19 Dec 2026 01:33:27 +0000</pubDate>
-<source>marktechpost.com</source>
-<description><![CDATA[【marktechpost.com】Meta has released Muse Realtime Voice, a speech-to-speech model on the Meta Model API. It talks while a Muse model or your own agent works in the background, costs $0.02 per minute, and scores 87 on the AA index. The post Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute appeared first on MarkTechPost.<br/><br/><a href="https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>Mom sues Google, says Gemini urged teen daughter to run away</title>
-<link>https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/</link>
-<guid isPermaLink="false">https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/</guid>
-<pubDate>Fri, 18 Dec 2026 21:59:31 +0000</pubDate>
-<source>arstechnica.com</source>
-<description><![CDATA[【arstechnica.com】Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”<br/><br/><a href="https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>Drone swarm talks like dolphins to hide military comms while hunting subs</title>
-<link>https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/</link>
-<guid isPermaLink="false">https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/</guid>
-<pubDate>Fri, 18 Dec 2026 17:59:32 +0000</pubDate>
-<source>arstechnica.com</source>
-<description><![CDATA[【arstechnica.com】Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.<br/><br/><a href="https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>Anthropic wants to solve biology. It needs scientists’ help.</title>
-<link>https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/</link>
-<guid isPermaLink="false">https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/</guid>
-<pubDate>Fri, 18 Dec 2026 17:00:22 +0000</pubDate>
-<source>arstechnica.com</source>
-<description><![CDATA[【arstechnica.com】A new program offers up to $100 million to pursue biology conjectures generated by Claude.<br/><br/><a href="https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>Observing BGP during an RPKI outage</title>
-<link>https://blog.cloudflare.com/bgp-during-rpki-outage/</link>
-<guid isPermaLink="false">01MA505FZ1S49TWEDH20JJ4TQK</guid>
-<pubDate>Fri, 18 Dec 2026 16:45:08 +0000</pubDate>
-<source>blog.cloudflare.com</source>
-<description><![CDATA[【blog.cloudflare.com】On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this RPKI outage impacted BGP, and suggest mitigations for the future.<br/><br/><a href="https://blog.cloudflare.com/bgp-during-rpki-outage/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen</title>
-<link>https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/</link>
-<guid isPermaLink="false">https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/</guid>
-<pubDate>Fri, 18 Dec 2026 16:33:45 +0000</pubDate>
-<source>arstechnica.com</source>
-<description><![CDATA[【arstechnica.com】Gemini Helium outclasses Hydrogen while using fewer tokens.<br/><br/><a href="https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/">阅读原文</a>]]></description>
 </item>
 </channel>
 </rss>
