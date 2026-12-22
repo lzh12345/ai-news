@@ -1,48 +1,4 @@
 {
-"https://the-decoder.com/?p=42663": {
-"t": "Anthropic's Fable 5.2 completes 41 percent of real freelance jobs, up from 2.5 percent a year ago",
-"s": "Anthropic's Fable 5.2 completes 41.3 percent of real freelance jobs at professional quality on the Remote Labor Index, more than double the next-best systems Opus 5.5 and GPT 6 Astra. A year ago the top score was 2.5 percent. Areas like product design and animation remain a weak spot. The article Anthropic's Fable 5.2 completes 41 percent of real freelance jobs, up from 2.5 percent a year ago appeared first on The Decoder."
-},
-"https://techcrunch.com/?p=3186771": {
-"t": "Adobe brings AI agents and new creative tools to Photoshop, Premiere, and Firefly",
-"s": "Adobe is taking on Figma with a new prototype builder tool in Firefly."
-},
-"https://techcrunch.com/?p=3186772": {
-"t": "Anthropic sets IPO price range of $70 to $78 per share to reach an implied valuation of $1.404 trillion",
-"s": "The company could end up being worth a hefty $1.404 trillion if its shares list at the top of the price range, on a fully diluted basis."
-},
-"https://techcrunch.com/?p=3186334": {
-"t": "After challenging Google’s Android with Cyanogen, its co-founder takes aim at Windows for AI era",
-"s": "Kora is set to launch as a free-to-use alternative to Windows, targeting users who rely heavily on AI models and agents."
-},
-"https://techcrunch.com/?p=3186535": {
-"t": "Spotify’s AI DJ gets new voices, personalities, and an option for less chatter",
-"s": "Spotify Premium users can now customize their AI DJ with new voices with different personalities, or turn off the commentary between songs."
-},
-"https://the-decoder.com/?p=42659": {
-"t": "Eight countries and top AI labs agree to shutdown mechanisms in new Paris declaration",
-"s": "Eight countries along with representatives from OpenAI, Anthropic, Microsoft, and Mistral AI have signed the \"Paris Call for AI Safety and Security\" at Emmanuel Macron's initiative. The companies commit to shutdown mechanisms, independent audits, and disclosing known risks, but the agreement lacks binding sanctions or deadlines. The article Eight countries and top AI labs agree to shutdown mechanisms in new Paris declaration appeared first on The Decoder."
-},
-"https://techcrunch.com/?p=3185992": {
-"t": "Cyberattacks threaten to make open-source AI a little less open, Hugging Face exec warns",
-"s": "Hugging Face executive Irene Solaiman warns that growing cyberattacks on open AI platforms could force tighter security restrictions, threatening the accessibility that makes open-source communities valuable to developers worldwide."
-},
-"https://arstechnica.com/gadgets/2026/11/ukraines-fiber-optic-drones-get-squeezed-by-ai-data-center-demand/": {
-"t": "Ukraine’s fiber-optic drones get squeezed by AI data center demand",
-"s": "Ukraine competes with Russia and data centers for China’s optical fiber supply."
-},
-"https://the-decoder.com/?p=42656": {
-"t": "Anthropic kicks off IPO roadshow, offering shares at $70 to $78 and targeting a trillion-dollar valuation",
-"s": "Anthropic is kicking off its IPO roadshow, targeting a valuation of up to $1.02 trillion. Beyond the public offering of up to $64.4 billion, the company is securing $26 billion through a private placement with Google, Nvidia, Microsoft, and other major tech firms as anchor investors. The IPO comes at a time when investors are growing increasingly skeptical of AI investments. The article Anthropic kicks off IPO roadshow, offering shares at $70 to $78 and targeting a trillion-dollar valuation appeared first on The Decoder."
-},
-"https://deepmind.google/blog/introducing-alphaproof-code/": {
-"t": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
-"s": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption."
-},
-"https://openai.com/index/helping-caregivers-use-ai-in-everyday-life": {
-"t": "Helping caregivers use AI in everyday life",
-"s": "OpenAI Academy is bringing free, hands-on ChatGPT workshops to caregivers in five U.S. cities, helping them build practical AI skills for everyday life."
-},
 "https://openai.com/index/closing-ai-guidance-gap-education": {
 "t": "Closing the AI guidance gap in education",
 "s": "New ThinkYoung research and lessons from OpenAI’s EMEA education partnerships on supporting teachers, AI literacy, and independent learning."
@@ -4798,5 +4754,49 @@
 "https://openai.com/index/introducing-gpt-6-2-cyber": {
 "t": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
 "s": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
+},
+"https://techcrunch.com/?p=3197330": {
+"t": "Are we in the middle of the next crypto war?",
+"s": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption."
+},
+"https://the-decoder.com/?p=44630": {
+"t": "Anthropic filters out select training data that could turn Claude against the company",
+"s": "Anthropic says in its own system card that it filters out training data that \"could turn Claude against Anthropic.\" That includes criticism of the company's stance on model welfare. Anthropic researcher Samuel Marks says the filters are meant to catch only AI-generated attempts to manipulate future models, not criticism written by humans. The article Anthropic filters out select training data that could turn Claude against the company appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=44618": {
+"t": "Amazon opens its product catalog to AI assistant Instinct",
+"s": "US startup Instinct is bringing Amazon's \"Alexa for Shopping\" AI service to iMessage and RCS to deliver product recommendations right in the chat. The suggestions draw on personal details from past conversations, like your budget and preferences, and reportedly include ads. You'll still have to leave the chat to check out. The article Amazon opens its product catalog to AI assistant Instinct appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=44622": {
+"t": "Moonshot's Kimi K3.2 Flash matches Pro in benchmarks but burns through far more tokens",
+"s": "Moonshot's Kimi K3.2 Flash scores 43 points on the Intelligence Index, matching the company's Pro model. Moonshot plans to charge just $0.30 per million input tokens, but Flash generates an average of 277,000 output tokens per task, eating into much of that cost advantage. The article Moonshot's Kimi K3.2 Flash matches Pro in benchmarks but burns through far more tokens appeared first on The Decoder."
+},
+"https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/": {
+"t": "Bringing real-time security oversight to AI agents",
+"s": "An early assessment of Google DeepMind’s built-in security oversight agent."
+},
+"https://techcrunch.com/?p=3202466": {
+"t": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+"s": "Meta’s Muse faces an antitrust challenge in India just days after its debut."
+},
+"https://the-decoder.com/?p=44614": {
+"t": "How to prompt Claude Opus 5.6 according to Anthropic's new guide",
+"s": "Anthropic has published a guide to Claude Opus 5.6, which runs more tests than its predecessor and ends up wasting time on small tasks. Rules in CLAUDE.md and time targets can help keep that behavior in check. For large teams of AI agents, Anthropic's most expensive model, Claude Fable 5.2, remains the top pick. The article How to prompt Claude Opus 5.6 according to Anthropic's new guide appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=44604": {
+"t": "Claude Code creator Boris Cherny says the \"software singularity\" has arrived",
+"s": "AI now writes nearly 100% of the code at Anthropic, and the company has scrapped long-term product roadmaps. Claude Code creator Boris Cherny says we've reached the \"software singularity.\" A single product engineer can now do as much work as 10 to 100 engineers did just a few years ago. The limiting factor is no longer code, he says, but imagination. The article Claude Code creator Boris Cherny says the \"software singularity\" has arrived appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=44591": {
+"t": "Around 9,100 malicious skills trick AI agents into installing malware",
+"s": "A large-scale malware campaign has infiltrated skills.sh, a directory of skills for AI agents. According to JFrog, attackers have planted around 9,100 malicious skills and used fake install counts to push them onto the trending lists. Install one, and Windows malware goes after your browser passwords, cookies, and crypto wallet data. The platform's security checks failed to stop the attack. The article Around 9,100 malicious skills trick AI agents into installing malware appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=44594": {
+"t": "Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans",
+"s": "Meta's new Muse Network connects its Muse AI agent with other users' agents for tasks like coordinating schedules and planning trips. A second model checks every outgoing message for information the agent doesn't have permission to share. But the feature also significantly expands the attack surface for an agent that's had several security flaws in recent months. The article Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans appeared first on The Decoder."
+},
+"https://openai.com/index/opening-an-openai-office-in-canada": {
+"t": "Opening an OpenAI Office in Canada",
+"s": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents."
 }
 }
