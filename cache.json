@@ -1,8 +1,4 @@
 {
-"https://techcrunch.com/?p=3186906": {
-"t": "PSI is trying to make a business out of AI-driven scientific discovery",
-"s": "PSI used an unreleased Anthropic model to answer a fundamental question about quantum computing that scientists have pursued for nearly two decades."
-},
 "https://techcrunch.com/?p=3186632": {
 "t": "OpenAI rolls out new business profiles, making ChatGPT just a little bit more like Google",
 "s": "OpenAI is looking to make ChatGPT a more robust consumer discovery engine, and a host of new features seek to empower businesses to help it do that."
@@ -4798,5 +4794,9 @@
 "co-evolving-generative-retriever": {
 "t": "It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning",
 "s": "Retrieval is the first stage of modern search and advertising systems, selecting a candidate set from a large item universe for downstream ranking and auction. Recent work increasingly leverages LLMs to improve retrieval through query expansion, data synthesis, and retrieval-feedback training. However, the generative component is typically used for query-side augmentation, while final matching is still delegated to a downstream retriever. We introduce CoGR, a retrieval framework that instead trains LLMs to directly construct retrieval representations on both query and item sides. Each…"
+},
+"https://techcrunch.com/?p=3202787": {
+"t": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+"s": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model."
 }
 }

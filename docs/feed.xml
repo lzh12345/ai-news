@@ -5,8 +5,16 @@
 <link>https://lzh12345.github.io/ai-news/feed.xml</link>
 <description>外文 AI 资讯经 DeepSeek 自动翻译成中文的聚合源</description>
 <language>zh-CN</language>
-<lastBuildDate>Tue, 22 Dec 2026 21:11:05 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 04:11:58 +0000</lastBuildDate>
 <atom:link href="https://lzh12345.github.io/ai-news/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Friend’s AI pendant now does errands — for a whopping $999 a month</title>
+<link>https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/</link>
+<guid isPermaLink="false">https://techcrunch.com/?p=3202787</guid>
+<pubDate>Tue, 22 Dec 2026 21:13:30 +0000</pubDate>
+<source>techcrunch.com</source>
+<description><![CDATA[【techcrunch.com】The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.<br/><br/><a href="https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/">阅读原文</a>]]></description>
+</item>
 <item>
 <title>Introducing Autonomous WAF: The attack is in the pattern</title>
 <link>https://blog.cloudflare.com/autonomous-waf/</link>
@@ -134,14 +142,6 @@
 <pubDate>Tue, 22 Dec 2026 14:12:59 +0000</pubDate>
 <source>the-decoder.com</source>
 <description><![CDATA[【the-decoder.com】Moonshot's Kimi K3.2 Flash scores 43 points on the Intelligence Index, matching the company's Pro model. Moonshot plans to charge just $0.30 per million input tokens, but Flash generates an average of 277,000 output tokens per task, eating into much of that cost advantage. The article Moonshot's Kimi K3.2 Flash matches Pro in benchmarks but burns through far more tokens appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>Bringing real-time security oversight to AI agents</title>
-<link>https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/</link>
-<guid isPermaLink="false">https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/</guid>
-<pubDate>Tue, 22 Dec 2026 14:02:46 +0000</pubDate>
-<source>deepmind.google</source>
-<description><![CDATA[【deepmind.google】An early assessment of Google DeepMind’s built-in security oversight agent.<br/><br/><a href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/">阅读原文</a>]]></description>
 </item>
 <item>
 <title>Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed</title>
@@ -456,14 +456,6 @@
 <description><![CDATA[【techcrunch.com】The House could take up the bill on Monday.<br/><br/><a href="https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/">阅读原文</a>]]></description>
 </item>
 <item>
-<title>Timothée Chalamet closes SNL with a plea for AI guardrails</title>
-<link>https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/</link>
-<guid isPermaLink="false">https://techcrunch.com/?p=3201781</guid>
-<pubDate>Sun, 20 Dec 2026 17:26:34 +0000</pubDate>
-<source>techcrunch.com</source>
-<description><![CDATA[【techcrunch.com】Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.<br/><br/><a href="https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/">阅读原文</a>]]></description>
-</item>
-<item>
 <title>Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra</title>
 <link>https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks/</link>
 <guid isPermaLink="false">https://www.marktechpost.com/?p=84394</guid>
@@ -486,6 +478,14 @@
 <pubDate>Sat, 19 Dec 2026 19:11:05 +0000</pubDate>
 <source>marktechpost.com</source>
 <description><![CDATA[【marktechpost.com】A complete guide to mixture of experts (MoE). Learn how routers, shared experts and load balancing let Amazon Ergo run 55B of its 1.1T parameters per token, and why memory still scales with the full model. The post Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters appeared first on MarkTechPost.<br/><br/><a href="https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour</title>
+<link>https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/</link>
+<guid isPermaLink="false">https://www.marktechpost.com/?p=84365</guid>
+<pubDate>Sat, 19 Dec 2026 18:34:00 +0000</pubDate>
+<source>marktechpost.com</source>
+<description><![CDATA[【marktechpost.com】Inworld AI released Realtime STT-1.5, a streaming speech-to-text model for voice agents. It cuts conversational English errors 34%, adds SAVA turn detection, and costs $0.10 per audio hour on every plan. The post Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour appeared first on MarkTechPost.<br/><br/><a href="https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/">阅读原文</a>]]></description>
 </item>
 </channel>
 </rss>
