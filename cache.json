@@ -1,20 +1,4 @@
 {
-"https://techcrunch.com/?p=3186632": {
-"t": "OpenAI rolls out new business profiles, making ChatGPT just a little bit more like Google",
-"s": "OpenAI is looking to make ChatGPT a more robust consumer discovery engine, and a host of new features seek to empower businesses to help it do that."
-},
-"https://the-decoder.com/?p=42680": {
-"t": "Nvidia's model GR00T 2 watches humans on video, then imagines itself as the robot",
-"s": "Nvidia's new AI model GR00T 2 is designed to teach robots new tasks without laborious teleoperation. Instead, the system transfers human hand movements from videos to robotic arms, trained on about 400,000 hours of video footage. Success rates still vary widely, though, ranging from 10 to 80 percent depending on the task. The article Nvidia's model GR00T 2 watches humans on video, then imagines itself as the robot appeared first on The Decoder."
-},
-"https://the-decoder.com/?p=42673": {
-"t": "Gemini 4 Carbon arrives just in time to feel like yesterday's news in the fastest model cycle yet",
-"s": "Google is making Gemini 4 Carbon generally available after a two-week testing phase. The model ranks first in several benchmarks, in some cases ahead of Anthropic's new Fable 5.2, at less than half the per-task cost. Google is also previewing coordinated agent teams through the \"/swarm\" feature, which split up complex tasks in real time. The article Gemini 4 Carbon arrives just in time to feel like yesterday's news in the fastest model cycle yet appeared first on The Decoder."
-},
-"https://github.blog/?p=100077": {
-"t": "Git security vulnerabilities announced",
-"s": "Git is releasing updates addressing six security vulnerabilities affecting recursive clones, reference handling, merges, binary patches, and imports. Here is what users need to know. The post Git security vulnerabilities announced appeared first on The GitHub Blog."
-},
 "https://techcrunch.com/?p=3186876": {
 "t": "Anthropic launches Claude Meetings to turn workplace discussions into plans and tasks",
 "s": "As participants talk, Claude can draft the plan being discussed, map out a timeline on a whiteboard, answer questions in the meeting chat, and access connected work apps to retrieve information, such as last year's figures."
@@ -4798,5 +4782,21 @@
 "https://techcrunch.com/?p=3202787": {
 "t": "Friend’s AI pendant now does errands — for a whopping $999 a month",
 "s": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model."
+},
+"https://the-decoder.com/?p=44680": {
+"t": "Coding agents can pause their own work to rewrite the software that runs them",
+"s": "With Boxbox, Microsoft researchers gave an AI coding agent the ability to rework its own harness on the fly. In tests on real-world software projects, the agent produced faster code at a lower cost than most alternatives. But it still lacks the safeguards it would need to run in production. The article Coding agents can pause their own work to rewrite the software that runs them appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=44676": {
+"t": "Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses",
+"s": "Shanghai is subsidizing AI tokens for microbusinesses, offering up to 5,000 yuan a month through a central cloud platform. The credits kick in as companies use the tokens, with no application required. The city is also building a library of AI agents and wants to encourage government agencies to use products from subsidized businesses. The article Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=44667": {
+"t": "Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not",
+"s": "Independent auditors at METR spent more than 10 weeks examining Anthropic's internal AI systems and sifting through more than 100 million work logs. They found no serious safety risk, but plenty of chaos: paranoid agents, made-up restrictions, and some 600,000 words of unsolicited confessions. As AI systems get harder to monitor, METR says serious risks remain for future systems. The article Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=44657": {
+"t": "How a Stanford researcher used the word \"may\" to expose a flaw in AI-generated hypotheses",
+"s": "A Stanford researcher used Lean 4 to formally verify his interpretation of Anthropic's first \"Claude Conjecture\" without running a single lab experiment. The trick was how Tuomo Kiiskinen defined the word \"may.\" Under his definition of epistemic possibility, he could verify the claim through computation alone. His satirical proof raises a question about Anthropic's multimillion-dollar initiative: Can researchers actually disprove the hypotheses? The article How a Stanford researcher used the word \"may\" to expose a flaw in AI-generated hypotheses appeared first on The Decoder."
 }
 }

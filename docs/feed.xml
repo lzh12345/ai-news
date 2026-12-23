@@ -5,8 +5,40 @@
 <link>https://lzh12345.github.io/ai-news/feed.xml</link>
 <description>外文 AI 资讯经 DeepSeek 自动翻译成中文的聚合源</description>
 <language>zh-CN</language>
-<lastBuildDate>Wed, 23 Dec 2026 04:11:58 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 15:23:13 +0000</lastBuildDate>
 <atom:link href="https://lzh12345.github.io/ai-news/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Coding agents can pause their own work to rewrite the software that runs them</title>
+<link>https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/</link>
+<guid isPermaLink="false">https://the-decoder.com/?p=44680</guid>
+<pubDate>Wed, 23 Dec 2026 15:06:09 +0000</pubDate>
+<source>the-decoder.com</source>
+<description><![CDATA[【the-decoder.com】With Boxbox, Microsoft researchers gave an AI coding agent the ability to rework its own harness on the fly. In tests on real-world software projects, the agent produced faster code at a lower cost than most alternatives. But it still lacks the safeguards it would need to run in production. The article Coding agents can pause their own work to rewrite the software that runs them appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses</title>
+<link>https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/</link>
+<guid isPermaLink="false">https://the-decoder.com/?p=44676</guid>
+<pubDate>Wed, 23 Dec 2026 12:10:16 +0000</pubDate>
+<source>the-decoder.com</source>
+<description><![CDATA[【the-decoder.com】Shanghai is subsidizing AI tokens for microbusinesses, offering up to 5,000 yuan a month through a central cloud platform. The credits kick in as companies use the tokens, with no application required. The city is also building a library of AI agents and wants to encourage government agencies to use products from subsidized businesses. The article Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not</title>
+<link>https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/</link>
+<guid isPermaLink="false">https://the-decoder.com/?p=44667</guid>
+<pubDate>Wed, 23 Dec 2026 11:25:58 +0000</pubDate>
+<source>the-decoder.com</source>
+<description><![CDATA[【the-decoder.com】Independent auditors at METR spent more than 10 weeks examining Anthropic's internal AI systems and sifting through more than 100 million work logs. They found no serious safety risk, but plenty of chaos: paranoid agents, made-up restrictions, and some 600,000 words of unsolicited confessions. As AI systems get harder to monitor, METR says serious risks remain for future systems. The article Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>How a Stanford researcher used the word &quot;may&quot; to expose a flaw in AI-generated hypotheses</title>
+<link>https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses/</link>
+<guid isPermaLink="false">https://the-decoder.com/?p=44657</guid>
+<pubDate>Wed, 23 Dec 2026 08:35:56 +0000</pubDate>
+<source>the-decoder.com</source>
+<description><![CDATA[【the-decoder.com】A Stanford researcher used Lean 4 to formally verify his interpretation of Anthropic's first "Claude Conjecture" without running a single lab experiment. The trick was how Tuomo Kiiskinen defined the word "may." Under his definition of epistemic possibility, he could verify the claim through computation alone. His satirical proof raises a question about Anthropic's multimillion-dollar initiative: Can researchers actually disprove the hypotheses? The article How a Stanford researcher used the word "may" to expose a flaw in AI-generated hypotheses appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses/">阅读原文</a>]]></description>
+</item>
 <item>
 <title>Friend’s AI pendant now does errands — for a whopping $999 a month</title>
 <link>https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/</link>
@@ -144,6 +176,14 @@
 <description><![CDATA[【the-decoder.com】Moonshot's Kimi K3.2 Flash scores 43 points on the Intelligence Index, matching the company's Pro model. Moonshot plans to charge just $0.30 per million input tokens, but Flash generates an average of 277,000 output tokens per task, eating into much of that cost advantage. The article Moonshot's Kimi K3.2 Flash matches Pro in benchmarks but burns through far more tokens appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/">阅读原文</a>]]></description>
 </item>
 <item>
+<title>Bringing real-time security oversight to AI agents</title>
+<link>https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/</link>
+<guid isPermaLink="false">https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/</guid>
+<pubDate>Tue, 22 Dec 2026 14:02:46 +0000</pubDate>
+<source>deepmind.google</source>
+<description><![CDATA[【deepmind.google】An early assessment of Google DeepMind’s built-in security oversight agent.<br/><br/><a href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/">阅读原文</a>]]></description>
+</item>
+<item>
 <title>Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed</title>
 <link>https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/</link>
 <guid isPermaLink="false">https://techcrunch.com/?p=3202466</guid>
@@ -158,38 +198,6 @@
 <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
 <source>openai.com</source>
 <description><![CDATA[【openai.com】OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.<br/><br/><a href="https://openai.com/index/openai-safety-cases-update">阅读原文</a>]]></description>
-</item>
-<item>
-<title>How to prompt Claude Opus 5.6 according to Anthropic's new guide</title>
-<link>https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/</link>
-<guid isPermaLink="false">https://the-decoder.com/?p=44614</guid>
-<pubDate>Tue, 22 Dec 2026 11:47:55 +0000</pubDate>
-<source>the-decoder.com</source>
-<description><![CDATA[【the-decoder.com】Anthropic has published a guide to Claude Opus 5.6, which runs more tests than its predecessor and ends up wasting time on small tasks. Rules in CLAUDE.md and time targets can help keep that behavior in check. For large teams of AI agents, Anthropic's most expensive model, Claude Fable 5.2, remains the top pick. The article How to prompt Claude Opus 5.6 according to Anthropic's new guide appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>Claude Code creator Boris Cherny says the &quot;software singularity&quot; has arrived</title>
-<link>https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/</link>
-<guid isPermaLink="false">https://the-decoder.com/?p=44604</guid>
-<pubDate>Tue, 22 Dec 2026 09:40:04 +0000</pubDate>
-<source>the-decoder.com</source>
-<description><![CDATA[【the-decoder.com】AI now writes nearly 100% of the code at Anthropic, and the company has scrapped long-term product roadmaps. Claude Code creator Boris Cherny says we've reached the "software singularity." A single product engineer can now do as much work as 10 to 100 engineers did just a few years ago. The limiting factor is no longer code, he says, but imagination. The article Claude Code creator Boris Cherny says the "software singularity" has arrived appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>Around 9,100 malicious skills trick AI agents into installing malware</title>
-<link>https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/</link>
-<guid isPermaLink="false">https://the-decoder.com/?p=44591</guid>
-<pubDate>Tue, 22 Dec 2026 08:32:23 +0000</pubDate>
-<source>the-decoder.com</source>
-<description><![CDATA[【the-decoder.com】A large-scale malware campaign has infiltrated skills.sh, a directory of skills for AI agents. According to JFrog, attackers have planted around 9,100 malicious skills and used fake install counts to push them onto the trending lists. Install one, and Windows malware goes after your browser passwords, cookies, and crypto wallet data. The platform's security checks failed to stop the attack. The article Around 9,100 malicious skills trick AI agents into installing malware appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans</title>
-<link>https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/</link>
-<guid isPermaLink="false">https://the-decoder.com/?p=44594</guid>
-<pubDate>Tue, 22 Dec 2026 08:25:09 +0000</pubDate>
-<source>the-decoder.com</source>
-<description><![CDATA[【the-decoder.com】Meta's new Muse Network connects its Muse AI agent with other users' agents for tasks like coordinating schedules and planning trips. A second model checks every outgoing message for information the agent doesn't have permission to share. But the feature also significantly expands the attack surface for an agent that's had several security flaws in recent months. The article Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/">阅读原文</a>]]></description>
 </item>
 <item>
 <title>It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning</title>
@@ -478,14 +486,6 @@
 <pubDate>Sat, 19 Dec 2026 19:11:05 +0000</pubDate>
 <source>marktechpost.com</source>
 <description><![CDATA[【marktechpost.com】A complete guide to mixture of experts (MoE). Learn how routers, shared experts and load balancing let Amazon Ergo run 55B of its 1.1T parameters per token, and why memory still scales with the full model. The post Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters appeared first on MarkTechPost.<br/><br/><a href="https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour</title>
-<link>https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/</link>
-<guid isPermaLink="false">https://www.marktechpost.com/?p=84365</guid>
-<pubDate>Sat, 19 Dec 2026 18:34:00 +0000</pubDate>
-<source>marktechpost.com</source>
-<description><![CDATA[【marktechpost.com】Inworld AI released Realtime STT-1.5, a streaming speech-to-text model for voice agents. It cuts conversational English errors 34%, adds SAVA turn detection, and costs $0.10 per audio hour on every plan. The post Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour appeared first on MarkTechPost.<br/><br/><a href="https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/">阅读原文</a>]]></description>
 </item>
 </channel>
 </rss>
