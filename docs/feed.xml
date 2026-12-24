@@ -5,8 +5,80 @@
 <link>https://lzh12345.github.io/ai-news/feed.xml</link>
 <description>外文 AI 资讯经 DeepSeek 自动翻译成中文的聚合源</description>
 <language>zh-CN</language>
-<lastBuildDate>Thu, 24 Dec 2026 04:18:37 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 15:17:04 +0000</lastBuildDate>
 <atom:link href="https://lzh12345.github.io/ai-news/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>How Claude Code's creator Boris Cherny changed the way he works with his own tool</title>
+<link>https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/</link>
+<guid isPermaLink="false">https://the-decoder.com/?p=44769</guid>
+<pubDate>Thu, 24 Dec 2026 15:01:33 +0000</pubDate>
+<source>the-decoder.com</source>
+<description><![CDATA[【the-decoder.com】Claude Code creator Boris Cherny does 95% of his work in the cloud. Instead of spelling out every step, he hands off entire chunks of work to independent sessions running in auto mode. At Anthropic, Claude now handles most code reviews and even approves pull requests. The article How Claude Code's creator Boris Cherny changed the way he works with his own tool appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost</title>
+<link>https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/</link>
+<guid isPermaLink="false">https://www.marktechpost.com/?p=84413</guid>
+<pubDate>Thu, 24 Dec 2026 13:59:18 +0000</pubDate>
+<source>marktechpost.com</source>
+<description><![CDATA[【marktechpost.com】Microsoft Research released Agensh 1.5, an open-source multi-agent harness with no lead agent. At the same 96 agent-hours, 16 Claude agents reached 75.7% on 5 hard ProgramBench tasks, above a single agent, for less money. The post Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost appeared first on MarkTechPost.<br/><br/><a href="https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>Gemini Helium for cyber is Google's latest AI model for cyber defense</title>
+<link>https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/</link>
+<guid isPermaLink="false">https://the-decoder.com/?p=44728</guid>
+<pubDate>Thu, 24 Dec 2026 11:46:27 +0000</pubDate>
+<source>the-decoder.com</source>
+<description><![CDATA[【the-decoder.com】Google's new AI model for cyber defense, Gemini Helium for cyber, is designed to coordinate multiple subagents in parallel. Google says it patched security vulnerabilities nearly as well as the larger Neon model on CWE-Bench v2 at half the cost. Access is limited to the Fairwind Program. The article Gemini Helium for cyber is Google's latest AI model for cyber defense appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>Anthropic requires Claude grant applicants to waive claims over similar independent research</title>
+<link>https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/</link>
+<guid isPermaLink="false">https://the-decoder.com/?p=44720</guid>
+<pubDate>Thu, 24 Dec 2026 11:23:16 +0000</pubDate>
+<source>the-decoder.com</source>
+<description><![CDATA[【the-decoder.com】Anthropic's Exploration Grant Program requires applicants to waive any claim arising from similarities with research the company pursues independently. Nothing in the terms obliges Anthropic to hold back from independent work in any field. The provisions feed into a broader debate over trust that intensified after a recent dispute over an AI-generated proof from OpenAI. The article Anthropic requires Claude grant applicants to waive claims over similar independent research appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>OpenAI is pushing for a federal agency to oversee the world's most powerful AI</title>
+<link>https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/</link>
+<guid isPermaLink="false">https://the-decoder.com/?p=44709</guid>
+<pubDate>Thu, 24 Dec 2026 09:55:58 +0000</pubDate>
+<source>the-decoder.com</source>
+<description><![CDATA[【the-decoder.com】OpenAI CEO Sam Altman is calling for a federal agency to oversee powerful AI systems and require companies to demonstrate that their models are safe. The agency would regulate only the handful of companies whose models could cause catastrophic harm. In the long run, Altman also wants limits on how smart AI can get relative to humans. The article OpenAI is pushing for a federal agency to oversee the world's most powerful AI appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>Mathematicians call for boycott of Anthropic researcher over millions spent on supposedly historic proofs they dismiss as &quot;Leanslop&quot;</title>
+<link>https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/</link>
+<guid isPermaLink="false">https://the-decoder.com/?p=44710</guid>
+<pubDate>Thu, 24 Dec 2026 09:45:30 +0000</pubDate>
+<source>the-decoder.com</source>
+<description><![CDATA[【the-decoder.com】Mathematicians are calling for a boycott of Anthropic researcher Levent Alpöge in an open letter with 547 signatures. They accuse him of submitting 14.58 million lines of deliberately obfuscated Lean code for what he claims are landmark proofs of the abc conjecture, the extended Riemann hypothesis, and more. The letter calls it "Leanslop." The dispute shows how the race between Anthropic and OpenAI for mathematical breakthroughs is dividing the field. The article Mathematicians call for boycott of Anthropic researcher over millions spent on supposedly historic proofs they dismiss as "Leanslop" appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>ChatGPT and Codex now turn text prompts into layered stereo audio tracks</title>
+<link>https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/</link>
+<guid isPermaLink="false">https://the-decoder.com/?p=44705</guid>
+<pubDate>Thu, 24 Dec 2026 08:50:06 +0000</pubDate>
+<source>the-decoder.com</source>
+<description><![CDATA[【the-decoder.com】ChatGPT and Codex can now generate stereo audio tracks for videos, games, and animations, complete with sound effects, ambient sounds, instrumental music, and synthetic speech. Users can control timing and volume right in the prompt. Songs, singing, and voice cloning are still off-limits. The article ChatGPT and Codex now turn text prompts into layered stereo audio tracks appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>Google Releases Gemini Helium: 1M Context at $1.50/$7.50</title>
+<link>https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/</link>
+<guid isPermaLink="false">https://www.marktechpost.com/?p=84410</guid>
+<pubDate>Thu, 24 Dec 2026 06:45:15 +0000</pubDate>
+<source>marktechpost.com</source>
+<description><![CDATA[【marktechpost.com】Google DeepMind released Gemini Helium, a fast 1M-context model for coding and subagents. It scores 55 on the Artificial Analysis Index and keeps Hydrogen's $1.50/$7.50 pricing, but xhigh thinking is verbose. The post Google Releases Gemini Helium: 1M Context at $1.50/$7.50 appeared first on MarkTechPost.<br/><br/><a href="https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus</title>
+<link>https://www.marktechpost.com/2026/12/23/openai-gpt-6-2-cyber-release/</link>
+<guid isPermaLink="false">https://www.marktechpost.com/?p=84407</guid>
+<pubDate>Thu, 24 Dec 2026 06:13:54 +0000</pubDate>
+<source>marktechpost.com</source>
+<description><![CDATA[【marktechpost.com】OpenAI released GPT-6.2 Cyber, a security model that finds exploits, patches binaries and tests its own fixes. It scores 82.7% on ExploitBench Plus, costs $40/$200 per million tokens and is limited to select Daybreak Red customers. The post OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus appeared first on MarkTechPost.<br/><br/><a href="https://www.marktechpost.com/2026/12/23/openai-gpt-6-2-cyber-release/">阅读原文</a>]]></description>
+</item>
 <item>
 <title>Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’</title>
 <link>https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/</link>
@@ -104,22 +176,6 @@
 <description><![CDATA[【the-decoder.com】Shanghai is subsidizing AI tokens for microbusinesses, offering up to 5,000 yuan a month through a central cloud platform. The credits kick in as companies use the tokens, with no application required. The city is also building a library of AI agents and wants to encourage government agencies to use products from subsidized businesses. The article Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/">阅读原文</a>]]></description>
 </item>
 <item>
-<title>Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not</title>
-<link>https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/</link>
-<guid isPermaLink="false">https://the-decoder.com/?p=44667</guid>
-<pubDate>Wed, 23 Dec 2026 11:25:58 +0000</pubDate>
-<source>the-decoder.com</source>
-<description><![CDATA[【the-decoder.com】Independent auditors at METR spent more than 10 weeks examining Anthropic's internal AI systems and sifting through more than 100 million work logs. They found no serious safety risk, but plenty of chaos: paranoid agents, made-up restrictions, and some 600,000 words of unsolicited confessions. As AI systems get harder to monitor, METR says serious risks remain for future systems. The article Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>How a Stanford researcher used the word &quot;may&quot; to expose a flaw in AI-generated hypotheses</title>
-<link>https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses/</link>
-<guid isPermaLink="false">https://the-decoder.com/?p=44657</guid>
-<pubDate>Wed, 23 Dec 2026 08:35:56 +0000</pubDate>
-<source>the-decoder.com</source>
-<description><![CDATA[【the-decoder.com】A Stanford researcher used Lean 4 to formally verify his interpretation of Anthropic's first "Claude Conjecture" without running a single lab experiment. The trick was how Tuomo Kiiskinen defined the word "may." Under his definition of epistemic possibility, he could verify the claim through computation alone. His satirical proof raises a question about Anthropic's multimillion-dollar initiative: Can researchers actually disprove the hypotheses? The article How a Stanford researcher used the word "may" to expose a flaw in AI-generated hypotheses appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses/">阅读原文</a>]]></description>
-</item>
-<item>
 <title>Animating worlds</title>
 <link>https://openai.com/index/animating-worlds</link>
 <guid isPermaLink="false">https://openai.com/index/animating-worlds</guid>
@@ -158,30 +214,6 @@
 <pubDate>Tue, 22 Dec 2026 20:43:51 +0000</pubDate>
 <source>techcrunch.com</source>
 <description><![CDATA[【techcrunch.com】AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.<br/><br/><a href="https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>European banks are getting hit with twice as many cyber incidents in 2026, ECB reports</title>
-<link>https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports/</link>
-<guid isPermaLink="false">https://the-decoder.com/?p=44645</guid>
-<pubDate>Tue, 22 Dec 2026 19:33:21 +0000</pubDate>
-<source>the-decoder.com</source>
-<description><![CDATA[【the-decoder.com】ECB banking supervisor Anneli Tuominen wants a dedicated EU agency to tackle systemic cyberattacks, but her proposal has drawn little support so far. Banks reported twice as many cyber incidents in 2026, bringing the total to 90. The increase has been particularly sharp since April. The article European banks are getting hit with twice as many cyber incidents in 2026, ECB reports appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>Anthropic says AI agents now handle roughly half of its AI research work</title>
-<link>https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/</link>
-<guid isPermaLink="false">https://the-decoder.com/?p=44646</guid>
-<pubDate>Tue, 22 Dec 2026 19:28:55 +0000</pubDate>
-<source>the-decoder.com</source>
-<description><![CDATA[【the-decoder.com】New internal data from Anthropic shows that AI agents now handle roughly half of its research work. Code output per person has jumped 150-fold. According to the Financial Times, the lab expects recursive self-improvement as early as next summer and is slowing down its next major training run as a result. The article Anthropic says AI agents now handle roughly half of its AI research work appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>&quot;Vibe hacking&quot; let GPT-6.2 Cyber crack a router's firmware with almost no human help</title>
-<link>https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/</link>
-<guid isPermaLink="false">https://the-decoder.com/?p=44637</guid>
-<pubDate>Tue, 22 Dec 2026 19:11:10 +0000</pubDate>
-<source>the-decoder.com</source>
-<description><![CDATA[【the-decoder.com】OpenAI's new GPT-6.2 Cyber model can find and fix security flaws in compiled software and device firmware with little human guidance, sometimes without readable source code. It scored 82.7 percent on ExploitBench Plus, well ahead of Gemini Titanium and Mythos 5.2. For now, only select companies have access through OpenAI's expanded Daybreak security program. The article "Vibe hacking" let GPT-6.2 Cyber crack a router's firmware with almost no human help appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/">阅读原文</a>]]></description>
 </item>
 <item>
 <title>The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra</title>
@@ -248,12 +280,12 @@
 <description><![CDATA[【techcrunch.com】Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.<br/><br/><a href="https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/">阅读原文</a>]]></description>
 </item>
 <item>
-<title>Anthropic filters out select training data that could turn Claude against the company</title>
-<link>https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/</link>
-<guid isPermaLink="false">https://the-decoder.com/?p=44630</guid>
-<pubDate>Tue, 22 Dec 2026 14:47:18 +0000</pubDate>
-<source>the-decoder.com</source>
-<description><![CDATA[【the-decoder.com】Anthropic says in its own system card that it filters out training data that "could turn Claude against Anthropic." That includes criticism of the company's stance on model welfare. Anthropic researcher Samuel Marks says the filters are meant to catch only AI-generated attempts to manipulate future models, not criticism written by humans. The article Anthropic filters out select training data that could turn Claude against the company appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/">阅读原文</a>]]></description>
+<title>Bringing real-time security oversight to AI agents</title>
+<link>https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/</link>
+<guid isPermaLink="false">https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/</guid>
+<pubDate>Tue, 22 Dec 2026 14:02:46 +0000</pubDate>
+<source>deepmind.google</source>
+<description><![CDATA[【deepmind.google】An early assessment of Google DeepMind’s built-in security oversight agent.<br/><br/><a href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/">阅读原文</a>]]></description>
 </item>
 <item>
 <title>Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed</title>
@@ -454,38 +486,6 @@
 <pubDate>Mon, 21 Dec 2026 14:00:00 +0000</pubDate>
 <source>blog.cloudflare.com</source>
 <description><![CDATA[【blog.cloudflare.com】Cloudflare's new global rate limiting protects origin servers from highly distributed attacks. Learn how we built a tiered, push-based replication system to synchronize counters across our edge network without sacrificing performance.<br/><br/><a href="https://blog.cloudflare.com/global-rate-limiting/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>“The answer is no”: What comes next after Americans voted against data centers?</title>
-<link>https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/</link>
-<guid isPermaLink="false">https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/</guid>
-<pubDate>Mon, 21 Dec 2026 12:00:51 +0000</pubDate>
-<source>arstechnica.com</source>
-<description><![CDATA[【arstechnica.com】Big AI questions loom for 2027 after Americans beat back data centers.<br/><br/><a href="https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>GPT-Ada helps physicists make progress on decades-old problems</title>
-<link>https://openai.com/index/gpt-ada-physics</link>
-<guid isPermaLink="false">https://openai.com/index/gpt-ada-physics</guid>
-<pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
-<source>openai.com</source>
-<description><![CDATA[【openai.com】In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.<br/><br/><a href="https://openai.com/index/gpt-ada-physics">阅读原文</a>]]></description>
-</item>
-<item>
-<title>The next generation of game development</title>
-<link>https://openai.com/index/next-generation-game-development</link>
-<guid isPermaLink="false">https://openai.com/index/next-generation-game-development</guid>
-<pubDate>Mon, 21 Dec 2026 05:44:00 +0000</pubDate>
-<source>openai.com</source>
-<description><![CDATA[【openai.com】OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.<br/><br/><a href="https://openai.com/index/next-generation-game-development">阅读原文</a>]]></description>
-</item>
-<item>
-<title>Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model</title>
-<link>https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/</link>
-<guid isPermaLink="false">https://www.marktechpost.com/?p=84402</guid>
-<pubDate>Mon, 21 Dec 2026 04:24:45 +0000</pubDate>
-<source>marktechpost.com</source>
-<description><![CDATA[【marktechpost.com】Prime Intellect has released INTELLECT-4, a 284B open-weight MoE trained natively as a recursive language model. It leads 6 open models on APEX-Agents 1.1 but trails Inkling 2 Small on DeepSWE. The post Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model appeared first on MarkTechPost.<br/><br/><a href="https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/">阅读原文</a>]]></description>
 </item>
 </channel>
 </rss>

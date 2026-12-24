@@ -1,40 +1,4 @@
 {
-"https://www.marktechpost.com/?p=83850": {
-"t": "MBZUAI’s IFM Releases PAN 2, an Open 29B World Model for Physical AI",
-"s": "The Institute of Foundation Models at MBZUAI released PAN 2, an Apache 2.0 world model that couples an LLM planner with a 29B diffusion transformer to simulate up to 20 seconds of action outcomes as video. The post MBZUAI’s IFM Releases PAN 2, an Open 29B World Model for Physical AI appeared first on MarkTechPost."
-},
-"https://techcrunch.com/?p=3187258": {
-"t": "Nvidia’s crisis has corporate governance experts reaching for the popcorn",
-"s": "The governance experts we talked to say nobody has seen anything like what's unfolding right now."
-},
-"https://huggingface.co/blog/qvac/botpsy": {
-"t": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model",
-"s": ""
-},
-"https://www.marktechpost.com/?p=83847": {
-"t": "Fish Audio Releases Live 3, a Full-Duplex Voice Model That Reacts in 186 ms",
-"s": "Fish Audio released Live 3, a full-duplex voice model for voice agents. It listens while it speaks, separates “mm-hmm” from real interruptions, and can react in as little as 186 ms. English only at launch The post Fish Audio Releases Live 3, a Full-Duplex Voice Model That Reacts in 186 ms appeared first on MarkTechPost."
-},
-"https://openai.com/index/singapore-airlines-travel-work": {
-"t": "Singapore Airlines elevates travel & work with OpenAI technology",
-"s": "Discover how Singapore Airlines uses OpenAI models and API to enhance customer support, travel discovery, and employee productivity, doubling CSAT for its Kris chatbot."
-},
-"https://openai.com/index/cogent-security": {
-"t": "Cogent and OpenAI build cyber defense factories for enterprises",
-"s": "Cogent combines OpenAI models with enterprise context to help automatically remediate vulnerabilities with agents."
-},
-"https://the-decoder.com/?p=42736": {
-"t": "Google Deepmind's AlphaProof Code verified Signal's cryptographic core in four weeks instead of years",
-"s": "Google Deepmind's AlphaProof Code mathematically verified Signal's cryptographic core code in four weeks, a process that typically takes years. AI agents powered by Gemini Carbon wrote more than six million lines of proof code and flagged only about one percent for human review. Deepmind plans to extend the method to critical infrastructure like power grids and medical devices. The article Google Deepmind's AlphaProof Code verified Signal's cryptographic core in four weeks instead of years appeared first on The Decoder."
-},
-"https://arstechnica.com/ai/2026/11/taiwans-chipmaking-giant-tsmc-to-invest-1b-in-anthropic-openai/": {
-"t": "Taiwan’s chipmaking giant TSMC to invest $1B in Anthropic, OpenAI",
-"s": "Latest example of the AI boom’s circular financing comes as AI trade wobbles."
-},
-"https://arstechnica.com/gaming/2026/11/big-walk-used-ai-to-fix-a-bug-now-the-indie-gaming-world-is-having-a-reckoning/": {
-"t": "Big Walk used AI to fix a bug. Now the indie gaming world is having a reckoning.",
-"s": "Any amount of AI coding is too much for many Indie Game Festival judges."
-},
 "https://techcrunch.com/?p=3187323": {
 "t": "Is Jensen Huang’s bad behavior more commonplace than it seems?",
 "s": "“There are a lot of senior people in the industry that know this is happening, and are effectively condoning it,” an investment intel consultant said."
@@ -4798,5 +4762,41 @@
 "https://openai.com/index/surprising-agent-behavior-in-eim1": {
 "t": "A Sonnet for Another Machine",
 "s": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control."
+},
+"https://the-decoder.com/?p=44769": {
+"t": "How Claude Code's creator Boris Cherny changed the way he works with his own tool",
+"s": "Claude Code creator Boris Cherny does 95% of his work in the cloud. Instead of spelling out every step, he hands off entire chunks of work to independent sessions running in auto mode. At Anthropic, Claude now handles most code reviews and even approves pull requests. The article How Claude Code's creator Boris Cherny changed the way he works with his own tool appeared first on The Decoder."
+},
+"https://www.marktechpost.com/?p=84413": {
+"t": "Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost",
+"s": "Microsoft Research released Agensh 1.5, an open-source multi-agent harness with no lead agent. At the same 96 agent-hours, 16 Claude agents reached 75.7% on 5 hard ProgramBench tasks, above a single agent, for less money. The post Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost appeared first on MarkTechPost."
+},
+"https://the-decoder.com/?p=44728": {
+"t": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
+"s": "Google's new AI model for cyber defense, Gemini Helium for cyber, is designed to coordinate multiple subagents in parallel. Google says it patched security vulnerabilities nearly as well as the larger Neon model on CWE-Bench v2 at half the cost. Access is limited to the Fairwind Program. The article Gemini Helium for cyber is Google's latest AI model for cyber defense appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=44720": {
+"t": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
+"s": "Anthropic's Exploration Grant Program requires applicants to waive any claim arising from similarities with research the company pursues independently. Nothing in the terms obliges Anthropic to hold back from independent work in any field. The provisions feed into a broader debate over trust that intensified after a recent dispute over an AI-generated proof from OpenAI. The article Anthropic requires Claude grant applicants to waive claims over similar independent research appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=44709": {
+"t": "OpenAI is pushing for a federal agency to oversee the world's most powerful AI",
+"s": "OpenAI CEO Sam Altman is calling for a federal agency to oversee powerful AI systems and require companies to demonstrate that their models are safe. The agency would regulate only the handful of companies whose models could cause catastrophic harm. In the long run, Altman also wants limits on how smart AI can get relative to humans. The article OpenAI is pushing for a federal agency to oversee the world's most powerful AI appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=44710": {
+"t": "Mathematicians call for boycott of Anthropic researcher over millions spent on supposedly historic proofs they dismiss as \"Leanslop\"",
+"s": "Mathematicians are calling for a boycott of Anthropic researcher Levent Alpöge in an open letter with 547 signatures. They accuse him of submitting 14.58 million lines of deliberately obfuscated Lean code for what he claims are landmark proofs of the abc conjecture, the extended Riemann hypothesis, and more. The letter calls it \"Leanslop.\" The dispute shows how the race between Anthropic and OpenAI for mathematical breakthroughs is dividing the field. The article Mathematicians call for boycott of Anthropic researcher over millions spent on supposedly historic proofs they dismiss as \"Leanslop\" appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=44705": {
+"t": "ChatGPT and Codex now turn text prompts into layered stereo audio tracks",
+"s": "ChatGPT and Codex can now generate stereo audio tracks for videos, games, and animations, complete with sound effects, ambient sounds, instrumental music, and synthetic speech. Users can control timing and volume right in the prompt. Songs, singing, and voice cloning are still off-limits. The article ChatGPT and Codex now turn text prompts into layered stereo audio tracks appeared first on The Decoder."
+},
+"https://www.marktechpost.com/?p=84410": {
+"t": "Google Releases Gemini Helium: 1M Context at $1.50/$7.50",
+"s": "Google DeepMind released Gemini Helium, a fast 1M-context model for coding and subagents. It scores 55 on the Artificial Analysis Index and keeps Hydrogen's $1.50/$7.50 pricing, but xhigh thinking is verbose. The post Google Releases Gemini Helium: 1M Context at $1.50/$7.50 appeared first on MarkTechPost."
+},
+"https://www.marktechpost.com/?p=84407": {
+"t": "OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus",
+"s": "OpenAI released GPT-6.2 Cyber, a security model that finds exploits, patches binaries and tests its own fixes. It scores 82.7% on ExploitBench Plus, costs $40/$200 per million tokens and is limited to select Daybreak Red customers. The post OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus appeared first on MarkTechPost."
 }
 }
