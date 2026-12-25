@@ -5,8 +5,32 @@
 <link>https://lzh12345.github.io/ai-news/feed.xml</link>
 <description>外文 AI 资讯经 DeepSeek 自动翻译成中文的聚合源</description>
 <language>zh-CN</language>
-<lastBuildDate>Fri, 25 Dec 2026 18:07:46 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 23:38:23 +0000</lastBuildDate>
 <atom:link href="https://lzh12345.github.io/ai-news/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>2026 was the year AI pace-quitting became a thing</title>
+<link>https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/</link>
+<guid isPermaLink="false">https://techcrunch.com/?p=3203654</guid>
+<pubDate>Fri, 25 Dec 2026 23:25:29 +0000</pubDate>
+<source>techcrunch.com</source>
+<description><![CDATA[【techcrunch.com】Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.<br/><br/><a href="https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use</title>
+<link>https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/</link>
+<guid isPermaLink="false">https://the-decoder.com/?p=44795</guid>
+<pubDate>Fri, 25 Dec 2026 19:35:47 +0000</pubDate>
+<source>the-decoder.com</source>
+<description><![CDATA[【the-decoder.com】Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without specialized training. With FlashCUA, Qwen4-35B-A3B responds in about 100 milliseconds per step on a single B300 GPU, roughly twice as fast as OpenAI's Skydive. The article FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>Nvidia's open-source nano-code2video agent turns code into editable 3D scenes</title>
+<link>https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/</link>
+<guid isPermaLink="false">https://the-decoder.com/?p=44789</guid>
+<pubDate>Fri, 25 Dec 2026 18:45:28 +0000</pubDate>
+<source>the-decoder.com</source>
+<description><![CDATA[【the-decoder.com】Nvidia's Nanolize team has open-sourced a code-to-video agent called "nano-code2video" that creates editable 3D scenes in Blender. A rally racing demo complete with tire physics took 515 agents, 33 hours, and about $4,500 to produce. A new "nano-skill" aims to bring down those AI costs. The article Nvidia's open-source nano-code2video agent turns code into editable 3D scenes appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/">阅读原文</a>]]></description>
+</item>
 <item>
 <title>Dutch court orders Meta to stop selling its AI smart glasses immediately</title>
 <link>https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/</link>
@@ -102,22 +126,6 @@
 <pubDate>Thu, 24 Dec 2026 11:23:16 +0000</pubDate>
 <source>the-decoder.com</source>
 <description><![CDATA[【the-decoder.com】Anthropic's Exploration Grant Program requires applicants to waive any claim arising from similarities with research the company pursues independently. Nothing in the terms obliges Anthropic to hold back from independent work in any field. The provisions feed into a broader debate over trust that intensified after a recent dispute over an AI-generated proof from OpenAI. The article Anthropic requires Claude grant applicants to waive claims over similar independent research appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>OpenAI is pushing for a federal agency to oversee the world's most powerful AI</title>
-<link>https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/</link>
-<guid isPermaLink="false">https://the-decoder.com/?p=44709</guid>
-<pubDate>Thu, 24 Dec 2026 09:55:58 +0000</pubDate>
-<source>the-decoder.com</source>
-<description><![CDATA[【the-decoder.com】OpenAI CEO Sam Altman is calling for a federal agency to oversee powerful AI systems and require companies to demonstrate that their models are safe. The agency would regulate only the handful of companies whose models could cause catastrophic harm. In the long run, Altman also wants limits on how smart AI can get relative to humans. The article OpenAI is pushing for a federal agency to oversee the world's most powerful AI appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>Mathematicians call for boycott of Anthropic researcher over millions spent on supposedly historic proofs they dismiss as &quot;Leanslop&quot;</title>
-<link>https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/</link>
-<guid isPermaLink="false">https://the-decoder.com/?p=44710</guid>
-<pubDate>Thu, 24 Dec 2026 09:45:30 +0000</pubDate>
-<source>the-decoder.com</source>
-<description><![CDATA[【the-decoder.com】Mathematicians are calling for a boycott of Anthropic researcher Levent Alpöge in an open letter with 547 signatures. They accuse him of submitting 14.58 million lines of deliberately obfuscated Lean code for what he claims are landmark proofs of the abc conjecture, the extended Riemann hypothesis, and more. The letter calls it "Leanslop." The dispute shows how the race between Anthropic and OpenAI for mathematical breakthroughs is dividing the field. The article Mathematicians call for boycott of Anthropic researcher over millions spent on supposedly historic proofs they dismiss as "Leanslop" appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/">阅读原文</a>]]></description>
 </item>
 <item>
 <title>Google Releases Gemini Helium: 1M Context at $1.50/$7.50</title>
@@ -430,14 +438,6 @@
 <pubDate>Mon, 21 Dec 2026 18:05:35 +0000</pubDate>
 <source>techcrunch.com</source>
 <description><![CDATA[【techcrunch.com】OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.<br/><br/><a href="https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>Proton takes on Google Translate with a privacy-focused translation service</title>
-<link>https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/</link>
-<guid isPermaLink="false">https://techcrunch.com/?p=3201973</guid>
-<pubDate>Mon, 21 Dec 2026 17:42:29 +0000</pubDate>
-<source>techcrunch.com</source>
-<description><![CDATA[【techcrunch.com】The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.<br/><br/><a href="https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/">阅读原文</a>]]></description>
 </item>
 <item>
 <title>Highlights from Git 2.98</title>

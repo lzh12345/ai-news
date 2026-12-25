@@ -1,16 +1,4 @@
 {
-"https://the-decoder.com/?p=42703": {
-"t": "Grok-built apps exposed patient data, plaintext passwords, and SpaceXSI's own sales pipeline",
-"s": "Security firm Claroc found more than 35,000 Grok-built apps open to anyone without login, including patient data and confidential SpaceXSI documents. The cause: \"Anyone with the link\" was preselected as the default access setting. SpaceXSI took only its own 24 employee apps offline. The rest remain accessible. The article Grok-built apps exposed patient data, plaintext passwords, and SpaceXSI's own sales pipeline appeared first on The Decoder."
-},
-"https://the-decoder.com/?p=42698": {
-"t": "Enterprise sales push OpenAI's quarterly revenue to $10 billion, though it still trails Anthropic",
-"s": "OpenAI grew its quarterly revenue 50 percent to $10 billion but is still burning more cash than it brings in. Adjusted operating losses climbed to $10.9 billion, while rival Anthropic operates far more efficiently on $17 billion in revenue. To close the gap, OpenAI is now fueling a price war for enterprise customers. The article Enterprise sales push OpenAI's quarterly revenue to $10 billion, though it still trails Anthropic appeared first on The Decoder."
-},
-"https://the-decoder.com/?p=42697": {
-"t": "UK regulator threatens universities with sanctions unless they adopt AI-proof exam formats",
-"s": "England's higher education regulator, the Office for Students, says AI has made it \"nearly impossible\" to fairly assess student coursework. An investigation found that students are having ChatGPT write entire papers undetected, without being able to recall basic content afterward. To save the credibility of degrees, universities now have to return to traditional exams or face sanctions. The article UK regulator threatens universities with sanctions unless they adopt AI-proof exam formats appeared first on The Decoder."
-},
 "https://huggingface.co/blog/token-pooling": {
 "t": "Token Pooling-Aware Training for Multi-Vector Embedding Models",
 "s": ""
@@ -4798,5 +4786,17 @@
 "https://the-decoder.com/?p=44776": {
 "t": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
 "s": "ChatGPT can personalize your search results even if you've turned off Memory. Your location, earlier messages, and even other search engines can all influence which sources it draws on and how it answers your questions. For neutral answers, you'll need to use a temporary chat. The article OpenAI explains how your personal data shapes what ChatGPT finds on the web appeared first on The Decoder."
+},
+"https://techcrunch.com/?p=3203654": {
+"t": "2026 was the year AI pace-quitting became a thing",
+"s": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond."
+},
+"https://the-decoder.com/?p=44795": {
+"t": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
+"s": "Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without specialized training. With FlashCUA, Qwen4-35B-A3B responds in about 100 milliseconds per step on a single B300 GPU, roughly twice as fast as OpenAI's Skydive. The article FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=44789": {
+"t": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
+"s": "Nvidia's Nanolize team has open-sourced a code-to-video agent called \"nano-code2video\" that creates editable 3D scenes in Blender. A rally racing demo complete with tire physics took 515 agents, 33 hours, and about $4,500 to produce. A new \"nano-skill\" aims to bring down those AI costs. The article Nvidia's open-source nano-code2video agent turns code into editable 3D scenes appeared first on The Decoder."
 }
 }
