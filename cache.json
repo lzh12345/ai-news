@@ -1,12 +1,4 @@
 {
-"https://the-decoder.com/?p=42713": {
-"t": "US data brokers are selling half a billion dollars in RL training environments to Chinese AI labs",
-"s": "US data brokers like Mercor, Surge AI, and AfterQuery are selling roughly half a billion dollars' worth of AI training data to Chinese labs, according to a ChinaTalk investigation. That includes the same RL environments previously built for OpenAI or Anthropic. At least nine firms are involved, and export controls barely apply. The article US data brokers are selling half a billion dollars in RL training environments to Chinese AI labs appeared first on The Decoder."
-},
-"https://the-decoder.com/?p=42720": {
-"t": "DeepL wants real-time translation to finally capture sarcasm and mood shifts",
-"s": "DeepL Voice's real-time translations are about to sound a lot more natural. The company's new Aure model carries over tone, emotion, emphasis, and speaking pace from the original speaker's voice into the target language. The article DeepL wants real-time translation to finally capture sarcasm and mood shifts appeared first on The Decoder."
-},
 "https://the-decoder.com/?p=42703": {
 "t": "Grok-built apps exposed patient data, plaintext passwords, and SpaceXSI's own sales pipeline",
 "s": "Security firm Claroc found more than 35,000 Grok-built apps open to anyone without login, including patient data and confidential SpaceXSI documents. The cause: \"Anyone with the link\" was preselected as the default access setting. SpaceXSI took only its own 24 employee apps offline. The rest remain accessible. The article Grok-built apps exposed patient data, plaintext passwords, and SpaceXSI's own sales pipeline appeared first on The Decoder."
@@ -4798,5 +4790,13 @@
 "https://garymarcus.substack.com/p/how-bad-might-things-get": {
 "t": "How bad might things get?",
 "s": "Answering a question from one of my heroes"
+},
+"https://the-decoder.com/?p=44779": {
+"t": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
+"s": "A Dutch court has ordered Meta to immediately stop selling its AI smart glasses and barred the company from processing recordings for AI training. The court found that the glasses' discreet design makes it easier to film people without their knowledge and that Meta is violating the GDPR. Meta faces up to €10 million in penalties if it fails to comply. The article Dutch court orders Meta to stop selling its AI smart glasses immediately appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=44776": {
+"t": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
+"s": "ChatGPT can personalize your search results even if you've turned off Memory. Your location, earlier messages, and even other search engines can all influence which sources it draws on and how it answers your questions. For neutral answers, you'll need to use a temporary chat. The article OpenAI explains how your personal data shapes what ChatGPT finds on the web appeared first on The Decoder."
 }
 }
