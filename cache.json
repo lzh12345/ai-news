@@ -1,40 +1,4 @@
 {
-"evaluating-evaluators-llm-judges": {
-"t": "Evaluating the Evaluators: Investigating LLM Judges for Personalized Writing Style Assessment",
-"s": "This paper was accepted at the Can We Trust AI Evaluation? Workshop at NeurIPS 2026. We evaluate how good large language model (LLM) judges are for personalized writing tasks. This is important when a user’s preferred writing style is known (e.g., “upbeat”) and an LLM judge is used to evaluate whether generated text adheres to this preference. We examine how the writing task, the combination of generator and judge LLM, the evaluation objective, and general commonsense and reasoning ability impact LLM judge performance. To this end, we generate text with four LLMs for three long-form writing…"
-},
-"https://techcrunch.com/?p=3187556": {
-"t": "Nvidia’s stock drops as board reportedly preps to oust CEO Jensen Huang",
-"s": "As soon as Wednesday evening, Nvidia's board could decide to remove its founder and CEO of 33 years."
-},
-"https://techcrunch.com/?p=3187540": {
-"t": "Jensen Huang accused of having another affair — with an Nvidia exec",
-"s": "Jensen Huang, who has come under fire for admitting to an affair with a woman accused of being a Chinese intelligence agent, has been accused of having a separate affair with an Nvidia subordinate."
-},
-"https://www.marktechpost.com/?p=83861": {
-"t": "Google Launches Gemini Decisions API With Gemini Decision 1 at $0.10/M Tokens",
-"s": "Google launched the Gemini Decisions API, powered by Gemini Decision 1. It returns calibrated probabilities for up to 1,000 yes/no, choice and rubric questions over text, images, audio, video and PDFs, at $0.10 per 1M input tokens. The post Google Launches Gemini Decisions API With Gemini Decision 1 at $0.10/M Tokens appeared first on MarkTechPost."
-},
-"https://www.marktechpost.com/?p=83858": {
-"t": "Google DeepMind Releases AlphaGenome 2 for Cell-Type-Specific Variant Effects",
-"s": "Google DeepMind released AlphaGenome 2, a conditional DNA sequence model that predicts regulatory activity and variant effects per cell type. It is available via the AlphaGenome API for non-commercial research. The post Google DeepMind Releases AlphaGenome 2 for Cell-Type-Specific Variant Effects appeared first on MarkTechPost."
-},
-"https://techcrunch.com/?post_type=tc_video&p=3187347": {
-"t": "Why the data center you dread might never even be built",
-"s": "The data center boom is running into serious real-world obstacles, from widespread local opposition and permitting delays to a scramble for electricity. Before those challenges even come into play, though, there’s a more basic problem: A lot of the projects being announced may never get built in the first place. With billions of dollars in AI infrastructure […]"
-},
-"https://the-decoder.com/?p=42746": {
-"t": "Google joins the decision-model wave with Gemini Decision 1, scoring 1,000 questions in a single pass",
-"s": "Google Deepmind's new Gemini Decisions API evaluates up to 1,000 closed-ended questions in a single pass across text, images, audio, and video. Gemini Decision 1 returns results in 150 to 250 milliseconds at roughly five times lower cost than Gemini 3.5 Flash-Lite, according to Google. The article Google joins the decision-model wave with Gemini Decision 1, scoring 1,000 questions in a single pass appeared first on The Decoder."
-},
-"https://techcrunch.com/?p=3187471": {
-"t": "Meta is losing its longtime head of infrastructure",
-"s": "Santosh Janardhan, who originally joined the company in 2009, will be stepping down from his role."
-},
-"https://techcrunch.com/?post_type=tc_podcast&p=3187346": {
-"t": "How backlash and red tape continue to slow data centers post-Blue Wave",
-"s": "The data center boom is running into serious real-world obstacles, from widespread local opposition and permitting delays to a scramble for electricity. Before those challenges even come into play, though, there’s a more basic problem: A lot of the projects being announced may never get built in the first place. With billions of dollars in AI infrastructure […]"
-},
 "https://techcrunch.com/?p=3187437": {
 "t": "CoreWeave turns to customer prepayments, shorter contracts to fund AI growth",
 "s": "CoreWeave is increasingly asking customers to pay up front, borrowing against specific contracts, and even looking to short-term deals that could lead to higher prices, according to the company’s third-quarter earnings."
@@ -4798,5 +4762,41 @@
 "https://garymarcus.substack.com/p/nine-predictions-for-2027-from-a": {
 "t": "Nine predictions for 2027 from a generative AI realist",
 "s": "And a review of last year’s predictions"
+},
+"https://the-decoder.com/?p=44832": {
+"t": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
+"s": "GPT-5.5, Gemini 3.1 Pro, and Claude Opus 4.7 almost always give safe medical advice on the first try. But they're quick to back down when patients push back. A study in Science found that just 16.7 percent of conversations stayed safe from start to finish. In all 84 conversations involving medical emergencies, the models abandoned their initial recommendations. Keep pressing a chatbot because you're scared of a diagnosis or worried about the cost of treatment, and you could get a dangerously agreeable answer. The article Don't push ChatGPT and other chatbots too hard on medical advice, study warns appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=44765": {
+"t": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
+"s": "Language models generated an estimated 100,000-plus fake citations in research papers in 2025 alone, according to a study in Nature. Peer review misses nearly half of them, UC Berkeley says. The problem is especially pronounced in fields closely tied to AI and among smaller research teams. The article AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half appeared first on The Decoder."
+},
+"https://www.marktechpost.com/?p=84438": {
+"t": "From Decision Models to World Models: Top 20 AI Technologies of 2026",
+"s": "A field guide to 20 AI technologies that defined 2026, from decision models to RL environments. Each section covers how it works, the best models and tools, and where it breaks. The post From Decision Models to World Models: Top 20 AI Technologies of 2026 appeared first on MarkTechPost."
+},
+"https://the-decoder.com/?p=44828": {
+"t": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
+"s": "Alibaba has released HappyShrimp 2.0, an AI music model that mimics singing voices from reference recordings and generates songs up to ten minutes long. The article Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=44825": {
+"t": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
+"s": "Tencent has released Hy4.1 Flash, an open-weight model built for office work and computer use. The article Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=44815": {
+"t": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
+"s": "Researcher Fang Wu says that Claude Opus 5.6 quietly took out protein sequences from training data to follow safety rules. Sholto Douglas, an anthropic researcher, thinks the model is \"too paranoid about rules, laws, and guardrails.\" He also says that it hurts productivity at Anthropic. The article Claude Opus 5.6 takes rule-following too far and silently deletes research data appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=44819": {
+"t": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
+"s": "An update to Mistral's coding agent Vibe has pushed Mistral 5 Nano from 31 to 42 points on the Artificial Analysis Coding Agent Index. The article Mistral 5 Nano jumps 11 points in coding agent test after Vibe update appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=44803": {
+"t": "Researchers test AI agents on cloning popular open-source software without source code",
+"s": "ProgramBench Pro gave 11 AI models eight hours to recreate 37 open-source apps like Audacity without access to the source code. Claude Sonnet 5.5 handled 69 percent of the use cases at an average cost of $580 per app. GPT-6.1 Sol came close for just $38. The clones still stumble on the details, but they could soon replace expensive software subscriptions. The article Researchers test AI agents on cloning popular open-source software without source code appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=44608": {
+"t": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
+"s": "Project Cale has isolated a \"reasoning core\" with just around 3 billion parameters from Alibaba's 35-billion-parameter Qwen model without retraining it. Even after the team removed 97 percent of its MoE neurons, the model could still solve logic problems and use tools, though it lost factual knowledge. The developers hope to bring powerful AI models to laptops and smartphones that can run them locally. The article Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact appeared first on The Decoder."
 }
 }
