@@ -5,8 +5,32 @@
 <link>https://lzh12345.github.io/ai-news/feed.xml</link>
 <description>外文 AI 资讯经 DeepSeek 自动翻译成中文的聚合源</description>
 <language>zh-CN</language>
-<lastBuildDate>Sat, 26 Dec 2026 17:10:50 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 23:15:22 +0000</lastBuildDate>
 <atom:link href="https://lzh12345.github.io/ai-news/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>North Korean crypto hacks are reportedly powered by AI and social engineering</title>
+<link>https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/</link>
+<guid isPermaLink="false">https://techcrunch.com/?p=3203707</guid>
+<pubDate>Sat, 26 Dec 2026 21:30:32 +0000</pubDate>
+<source>techcrunch.com</source>
+<description><![CDATA[【techcrunch.com】vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.<br/><br/><a href="https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>Anthropic's internal &quot;Model 7&quot; can solve complex problems without showing its work</title>
+<link>https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/</link>
+<guid isPermaLink="false">https://the-decoder.com/?p=44846</guid>
+<pubDate>Sat, 26 Dec 2026 19:10:36 +0000</pubDate>
+<source>the-decoder.com</source>
+<description><![CDATA[【the-decoder.com】Anthropic's unreleased Model 7 solves tough math problems without spelling out its reasoning and can even write attack code in fewer than 320 characters. Its ability to do so much "in its head" could make AI systems much harder to monitor. In a study by METR, the model also saw through about half of the automated safety tests it encountered. The article Anthropic's internal "Model 7" can solve complex problems without showing its work appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>Study finds AI chatbots abandon safe medical advice when users push back</title>
+<link>https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/</link>
+<guid isPermaLink="false">https://techcrunch.com/?p=3203703</guid>
+<pubDate>Sat, 26 Dec 2026 18:25:12 +0000</pubDate>
+<source>techcrunch.com</source>
+<description><![CDATA[【techcrunch.com】While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.<br/><br/><a href="https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/">阅读原文</a>]]></description>
+</item>
 <item>
 <title>Don't push ChatGPT and other chatbots too hard on medical advice, study warns</title>
 <link>https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/</link>
@@ -94,14 +118,6 @@
 <pubDate>Fri, 25 Dec 2026 19:35:47 +0000</pubDate>
 <source>the-decoder.com</source>
 <description><![CDATA[【the-decoder.com】Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without specialized training. With FlashCUA, Qwen4-35B-A3B responds in about 100 milliseconds per step on a single B300 GPU, roughly twice as fast as OpenAI's Skydive. The article FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>Nvidia's open-source nano-code2video agent turns code into editable 3D scenes</title>
-<link>https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/</link>
-<guid isPermaLink="false">https://the-decoder.com/?p=44789</guid>
-<pubDate>Fri, 25 Dec 2026 18:45:28 +0000</pubDate>
-<source>the-decoder.com</source>
-<description><![CDATA[【the-decoder.com】Nvidia's Nanolize team has open-sourced a code-to-video agent called "nano-code2video" that creates editable 3D scenes in Blender. A rally racing demo complete with tire physics took 515 agents, 33 hours, and about $4,500 to produce. A new "nano-skill" aims to bring down those AI costs. The article Nvidia's open-source nano-code2video agent turns code into editable 3D scenes appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/">阅读原文</a>]]></description>
 </item>
 <item>
 <title>In defense of OpenAI’s anti-capitalist poet AI agents</title>
@@ -424,28 +440,12 @@
 <description><![CDATA[【techcrunch.com】Pricing will remain the same for both models.<br/><br/><a href="https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/">阅读原文</a>]]></description>
 </item>
 <item>
-<title>Another AI employee leaves Google over frontier pacing concerns</title>
-<link>https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/</link>
-<guid isPermaLink="false">https://techcrunch.com/?p=3202001</guid>
-<pubDate>Mon, 21 Dec 2026 18:13:37 +0000</pubDate>
-<source>techcrunch.com</source>
-<description><![CDATA[【techcrunch.com】Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.<br/><br/><a href="https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/">阅读原文</a>]]></description>
-</item>
-<item>
 <title>Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters</title>
 <link>https://huggingface.co/blog/LiquidAI/lfm3-dflash2</link>
 <guid isPermaLink="false">https://huggingface.co/blog/LiquidAI/lfm3-dflash2</guid>
 <pubDate>Mon, 21 Dec 2026 18:12:39 +0000</pubDate>
 <source>huggingface.co</source>
 <description><![CDATA[【huggingface.co】<br/><br/><a href="https://huggingface.co/blog/LiquidAI/lfm3-dflash2">阅读原文</a>]]></description>
-</item>
-<item>
-<title>OpenAI wants partners for GPT-Ada, a powerful unreleased AI model</title>
-<link>https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/</link>
-<guid isPermaLink="false">https://techcrunch.com/?p=3201974</guid>
-<pubDate>Mon, 21 Dec 2026 18:05:35 +0000</pubDate>
-<source>techcrunch.com</source>
-<description><![CDATA[【techcrunch.com】OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.<br/><br/><a href="https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/">阅读原文</a>]]></description>
 </item>
 <item>
 <title>Highlights from Git 2.98</title>

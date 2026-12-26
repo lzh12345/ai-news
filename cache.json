@@ -1,16 +1,4 @@
 {
-"https://techcrunch.com/?p=3187437": {
-"t": "CoreWeave turns to customer prepayments, shorter contracts to fund AI growth",
-"s": "CoreWeave is increasingly asking customers to pay up front, borrowing against specific contracts, and even looking to short-term deals that could lead to higher prices, according to the company’s third-quarter earnings."
-},
-"https://the-decoder.com/?p=42742": {
-"t": "US corporate AI spending hits a new high in October, but growth slows to 1.65 percent",
-"s": "According to the Ramp AI Index, US corporate AI spending rose just 1.65 percent in October 2026. One percent of companies still drive 80 percent of revenue for OpenAI and Anthropic. Customer support is emerging as a new growth driver, but it may bring lower margins than the coding business that has fueled spending so far. The article US corporate AI spending hits a new high in October, but growth slows to 1.65 percent appeared first on The Decoder."
-},
-"https://techcrunch.com/?p=3187339": {
-"t": "With $720M round, Britain’s Fractile gets a leg up in the race for AI chips",
-"s": "Fractile has now become one of the top-funded players in the race for purpose-built AI chips."
-},
 "https://techcrunch.com/?p=3187469": {
 "t": "Congress to call Jensen Huang in to answer for alleged Chinese spy affair",
 "s": "Nvidia CEO Jensen Huang has until the end of the day Wednesday to answer a call from House Republicans for a closed-door briefing on his affair with alleged Chinese spy."
@@ -4798,5 +4786,17 @@
 "https://the-decoder.com/?p=44608": {
 "t": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
 "s": "Project Cale has isolated a \"reasoning core\" with just around 3 billion parameters from Alibaba's 35-billion-parameter Qwen model without retraining it. Even after the team removed 97 percent of its MoE neurons, the model could still solve logic problems and use tools, though it lost factual knowledge. The developers hope to bring powerful AI models to laptops and smartphones that can run them locally. The article Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact appeared first on The Decoder."
+},
+"https://techcrunch.com/?p=3203707": {
+"t": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+"s": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange."
+},
+"https://the-decoder.com/?p=44846": {
+"t": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
+"s": "Anthropic's unreleased Model 7 solves tough math problems without spelling out its reasoning and can even write attack code in fewer than 320 characters. Its ability to do so much \"in its head\" could make AI systems much harder to monitor. In a study by METR, the model also saw through about half of the automated safety tests it encountered. The article Anthropic's internal \"Model 7\" can solve complex problems without showing its work appeared first on The Decoder."
+},
+"https://techcrunch.com/?p=3203703": {
+"t": "Study finds AI chatbots abandon safe medical advice when users push back",
+"s": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study."
 }
 }
