@@ -5,7 +5,7 @@
 <link>https://lzh12345.github.io/ai-news/feed.xml</link>
 <description>外文 AI 资讯经 DeepSeek 自动翻译成中文的聚合源</description>
 <language>zh-CN</language>
-<lastBuildDate>Sat, 26 Dec 2026 03:57:47 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 10:49:19 +0000</lastBuildDate>
 <atom:link href="https://lzh12345.github.io/ai-news/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>2026 was the year AI pace-quitting became a thing</title>
@@ -14,62 +14,6 @@
 <pubDate>Fri, 25 Dec 2026 23:25:29 +0000</pubDate>
 <source>techcrunch.com</source>
 <description><![CDATA[【techcrunch.com】Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.<br/><br/><a href="https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use</title>
-<link>https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/</link>
-<guid isPermaLink="false">https://the-decoder.com/?p=44795</guid>
-<pubDate>Fri, 25 Dec 2026 19:35:47 +0000</pubDate>
-<source>the-decoder.com</source>
-<description><![CDATA[【the-decoder.com】Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without specialized training. With FlashCUA, Qwen4-35B-A3B responds in about 100 milliseconds per step on a single B300 GPU, roughly twice as fast as OpenAI's Skydive. The article FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>Nvidia's open-source nano-code2video agent turns code into editable 3D scenes</title>
-<link>https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/</link>
-<guid isPermaLink="false">https://the-decoder.com/?p=44789</guid>
-<pubDate>Fri, 25 Dec 2026 18:45:28 +0000</pubDate>
-<source>the-decoder.com</source>
-<description><![CDATA[【the-decoder.com】Nvidia's Nanolize team has open-sourced a code-to-video agent called "nano-code2video" that creates editable 3D scenes in Blender. A rally racing demo complete with tire physics took 515 agents, 33 hours, and about $4,500 to produce. A new "nano-skill" aims to bring down those AI costs. The article Nvidia's open-source nano-code2video agent turns code into editable 3D scenes appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>Dutch court orders Meta to stop selling its AI smart glasses immediately</title>
-<link>https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/</link>
-<guid isPermaLink="false">https://the-decoder.com/?p=44779</guid>
-<pubDate>Fri, 25 Dec 2026 14:43:05 +0000</pubDate>
-<source>the-decoder.com</source>
-<description><![CDATA[【the-decoder.com】A Dutch court has ordered Meta to immediately stop selling its AI smart glasses and barred the company from processing recordings for AI training. The court found that the glasses' discreet design makes it easier to film people without their knowledge and that Meta is violating the GDPR. Meta faces up to €10 million in penalties if it fails to comply. The article Dutch court orders Meta to stop selling its AI smart glasses immediately appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>OpenAI explains how your personal data shapes what ChatGPT finds on the web</title>
-<link>https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/</link>
-<guid isPermaLink="false">https://the-decoder.com/?p=44776</guid>
-<pubDate>Fri, 25 Dec 2026 14:32:20 +0000</pubDate>
-<source>the-decoder.com</source>
-<description><![CDATA[【the-decoder.com】ChatGPT can personalize your search results even if you've turned off Memory. Your location, earlier messages, and even other search engines can all influence which sources it draws on and how it answers your questions. For neutral answers, you'll need to use a temporary chat. The article OpenAI explains how your personal data shapes what ChatGPT finds on the web appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>AI agents still struggle to turn meeting videos into finished file edits, study shows</title>
-<link>https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/</link>
-<guid isPermaLink="false">https://the-decoder.com/?p=44755</guid>
-<pubDate>Fri, 25 Dec 2026 10:15:53 +0000</pubDate>
-<source>the-decoder.com</source>
-<description><![CDATA[【the-decoder.com】Alibaba researchers used Omni-CoWork to test whether AI agents could watch a meeting and make the changes participants discussed to the files on their own. Even the best models failed almost every time, while humans completed most tasks. The researchers say AI agents are still a long way from being reliable enough for everyday office work. The article AI agents still struggle to turn meeting videos into finished file edits, study shows appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>New text models aim to fool AI detectors into thinking a human wrote the text</title>
-<link>https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/</link>
-<guid isPermaLink="false">https://the-decoder.com/?p=44733</guid>
-<pubDate>Fri, 25 Dec 2026 09:20:41 +0000</pubDate>
-<source>the-decoder.com</source>
-<description><![CDATA[【the-decoder.com】Slashy Labs and EcoGPT are fueling the AI writing arms race with three new models. Two rewrite AI-generated text to make it sound human. The third tries to catch them in the act. EcoGPT is playing both sides, but neither company's impressive success rates have been independently confirmed. The article New text models aim to fool AI detectors into thinking a human wrote the text appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds</title>
-<link>https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/</link>
-<guid isPermaLink="false">https://the-decoder.com/?p=44740</guid>
-<pubDate>Fri, 25 Dec 2026 08:00:10 +0000</pubDate>
-<source>the-decoder.com</source>
-<description><![CDATA[【the-decoder.com】Google Deepmind's new MultiVerse benchmark tests 12 AI models on everyday tasks in replicas of Gmail, Slack, and 33 other services. GPT-6 Astra leads with a success rate of about 70 percent. But nearly 30 percent of attempts fail because agents don't ask users for missing information. The article Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/">阅读原文</a>]]></description>
 </item>
 <item>
 <title>In defense of OpenAI’s anti-capitalist poet AI agents</title>
@@ -96,14 +40,6 @@
 <description><![CDATA[【techcrunch.com】The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.<br/><br/><a href="https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/">阅读原文</a>]]></description>
 </item>
 <item>
-<title>How Claude Code's creator Boris Cherny changed the way he works with his own tool</title>
-<link>https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/</link>
-<guid isPermaLink="false">https://the-decoder.com/?p=44769</guid>
-<pubDate>Thu, 24 Dec 2026 15:01:33 +0000</pubDate>
-<source>the-decoder.com</source>
-<description><![CDATA[【the-decoder.com】Claude Code creator Boris Cherny does 95% of his work in the cloud. Instead of spelling out every step, he hands off entire chunks of work to independent sessions running in auto mode. At Anthropic, Claude now handles most code reviews and even approves pull requests. The article How Claude Code's creator Boris Cherny changed the way he works with his own tool appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/">阅读原文</a>]]></description>
-</item>
-<item>
 <title>Popular to-do app Things now works with ChatGPT and Claude</title>
 <link>https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/</link>
 <guid isPermaLink="false">https://techcrunch.com/?p=3203144</guid>
@@ -118,22 +54,6 @@
 <pubDate>Thu, 24 Dec 2026 13:59:18 +0000</pubDate>
 <source>marktechpost.com</source>
 <description><![CDATA[【marktechpost.com】Microsoft Research released Agensh 1.5, an open-source multi-agent harness with no lead agent. At the same 96 agent-hours, 16 Claude agents reached 75.7% on 5 hard ProgramBench tasks, above a single agent, for less money. The post Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost appeared first on MarkTechPost.<br/><br/><a href="https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>Gemini Helium for cyber is Google's latest AI model for cyber defense</title>
-<link>https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/</link>
-<guid isPermaLink="false">https://the-decoder.com/?p=44728</guid>
-<pubDate>Thu, 24 Dec 2026 11:46:27 +0000</pubDate>
-<source>the-decoder.com</source>
-<description><![CDATA[【the-decoder.com】Google's new AI model for cyber defense, Gemini Helium for cyber, is designed to coordinate multiple subagents in parallel. Google says it patched security vulnerabilities nearly as well as the larger Neon model on CWE-Bench v2 at half the cost. Access is limited to the Fairwind Program. The article Gemini Helium for cyber is Google's latest AI model for cyber defense appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>Anthropic requires Claude grant applicants to waive claims over similar independent research</title>
-<link>https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/</link>
-<guid isPermaLink="false">https://the-decoder.com/?p=44720</guid>
-<pubDate>Thu, 24 Dec 2026 11:23:16 +0000</pubDate>
-<source>the-decoder.com</source>
-<description><![CDATA[【the-decoder.com】Anthropic's Exploration Grant Program requires applicants to waive any claim arising from similarities with research the company pursues independently. Nothing in the terms obliges Anthropic to hold back from independent work in any field. The provisions feed into a broader debate over trust that intensified after a recent dispute over an AI-generated proof from OpenAI. The article Anthropic requires Claude grant applicants to waive claims over similar independent research appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/">阅读原文</a>]]></description>
 </item>
 <item>
 <title>Google Releases Gemini Helium: 1M Context at $1.50/$7.50</title>
@@ -336,14 +256,6 @@
 <description><![CDATA[【garymarcus.substack.com】Answering a question from one of my heroes<br/><br/><a href="https://garymarcus.substack.com/p/how-bad-might-things-get">阅读原文</a>]]></description>
 </item>
 <item>
-<title>Bringing real-time security oversight to AI agents</title>
-<link>https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/</link>
-<guid isPermaLink="false">https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/</guid>
-<pubDate>Tue, 22 Dec 2026 14:02:46 +0000</pubDate>
-<source>deepmind.google</source>
-<description><![CDATA[【deepmind.google】An early assessment of Google DeepMind’s built-in security oversight agent.<br/><br/><a href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/">阅读原文</a>]]></description>
-</item>
-<item>
 <title>Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed</title>
 <link>https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/</link>
 <guid isPermaLink="false">https://techcrunch.com/?p=3202466</guid>
@@ -486,6 +398,94 @@
 <pubDate>Mon, 21 Dec 2026 17:08:49 +0000</pubDate>
 <source>huggingface.co</source>
 <description><![CDATA[【huggingface.co】<br/><br/><a href="https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck">阅读原文</a>]]></description>
+</item>
+<item>
+<title>These are the Copilot skills GitHub employees use every day</title>
+<link>https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/</link>
+<guid isPermaLink="false">https://github.blog/these-are-the-copilot-skills-github-employees-use-every-day</guid>
+<pubDate>Mon, 21 Dec 2026 16:00:00 +0000</pubDate>
+<source>github.blog</source>
+<description><![CDATA[【github.blog】Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog.<br/><br/><a href="https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>Pay me nine figures and nobody gets hurt</title>
+<link>https://garymarcus.substack.com/p/pay-me-nine-figures-and-nobody-gets</link>
+<guid isPermaLink="false">https://garymarcus.substack.com/p/pay-me-nine-figures-and-nobody-gets</guid>
+<pubDate>Mon, 21 Dec 2026 15:38:48 +0000</pubDate>
+<source>garymarcus.substack.com</source>
+<description><![CDATA[【garymarcus.substack.com】Greed, out in the open<br/><br/><a href="https://garymarcus.substack.com/p/pay-me-nine-figures-and-nobody-gets">阅读原文</a>]]></description>
+</item>
+<item>
+<title>Introducing OpenAI Voyager</title>
+<link>https://openai.com/index/voyager</link>
+<guid isPermaLink="false">https://openai.com/index/voyager</guid>
+<pubDate>Mon, 21 Dec 2026 14:00:00 +0000</pubDate>
+<source>openai.com</source>
+<description><![CDATA[【openai.com】OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.<br/><br/><a href="https://openai.com/index/voyager">阅读原文</a>]]></description>
+</item>
+<item>
+<title>Introducing global rate limiting</title>
+<link>https://blog.cloudflare.com/global-rate-limiting/</link>
+<guid isPermaLink="false">01MA5RQ1RCT3KFPADDZKRF1CH2</guid>
+<pubDate>Mon, 21 Dec 2026 14:00:00 +0000</pubDate>
+<source>blog.cloudflare.com</source>
+<description><![CDATA[【blog.cloudflare.com】Cloudflare's new global rate limiting protects origin servers from highly distributed attacks. Learn how we built a tiered, push-based replication system to synchronize counters across our edge network without sacrificing performance.<br/><br/><a href="https://blog.cloudflare.com/global-rate-limiting/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>“The answer is no”: What comes next after Americans voted against data centers?</title>
+<link>https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/</link>
+<guid isPermaLink="false">https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/</guid>
+<pubDate>Mon, 21 Dec 2026 12:00:51 +0000</pubDate>
+<source>arstechnica.com</source>
+<description><![CDATA[【arstechnica.com】Big AI questions loom for 2027 after Americans beat back data centers.<br/><br/><a href="https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>GPT-Ada helps physicists make progress on decades-old problems</title>
+<link>https://openai.com/index/gpt-ada-physics</link>
+<guid isPermaLink="false">https://openai.com/index/gpt-ada-physics</guid>
+<pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
+<source>openai.com</source>
+<description><![CDATA[【openai.com】In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.<br/><br/><a href="https://openai.com/index/gpt-ada-physics">阅读原文</a>]]></description>
+</item>
+<item>
+<title>The next generation of game development</title>
+<link>https://openai.com/index/next-generation-game-development</link>
+<guid isPermaLink="false">https://openai.com/index/next-generation-game-development</guid>
+<pubDate>Mon, 21 Dec 2026 05:44:00 +0000</pubDate>
+<source>openai.com</source>
+<description><![CDATA[【openai.com】OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.<br/><br/><a href="https://openai.com/index/next-generation-game-development">阅读原文</a>]]></description>
+</item>
+<item>
+<title>Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model</title>
+<link>https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/</link>
+<guid isPermaLink="false">https://www.marktechpost.com/?p=84402</guid>
+<pubDate>Mon, 21 Dec 2026 04:24:45 +0000</pubDate>
+<source>marktechpost.com</source>
+<description><![CDATA[【marktechpost.com】Prime Intellect has released INTELLECT-4, a 284B open-weight MoE trained natively as a recursive language model. It leads 6 open models on APEX-Agents 1.1 but trails Inkling 2 Small on DeepSWE. The post Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model appeared first on MarkTechPost.<br/><br/><a href="https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>Hebbia gets the right answer in 40% fewer steps with GPT-6.3</title>
+<link>https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra</link>
+<guid isPermaLink="false">https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+<source>openai.com</source>
+<description><![CDATA[【openai.com】With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.<br/><br/><a href="https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra">阅读原文</a>]]></description>
+</item>
+<item>
+<title>Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak</title>
+<link>https://openai.com/index/introducing-gpt-6-2-cyber</link>
+<guid isPermaLink="false">https://openai.com/index/introducing-gpt-6-2-cyber</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+<source>openai.com</source>
+<description><![CDATA[【openai.com】Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.<br/><br/><a href="https://openai.com/index/introducing-gpt-6-2-cyber">阅读原文</a>]]></description>
+</item>
+<item>
+<title>Nine predictions for 2027 from a generative AI realist</title>
+<link>https://garymarcus.substack.com/p/nine-predictions-for-2027-from-a</link>
+<guid isPermaLink="false">https://garymarcus.substack.com/p/nine-predictions-for-2027-from-a</guid>
+<pubDate>Sun, 20 Dec 2026 23:22:10 +0000</pubDate>
+<source>garymarcus.substack.com</source>
+<description><![CDATA[【garymarcus.substack.com】And a review of last year’s predictions<br/><br/><a href="https://garymarcus.substack.com/p/nine-predictions-for-2027-from-a">阅读原文</a>]]></description>
 </item>
 </channel>
 </rss>

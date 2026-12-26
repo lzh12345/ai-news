@@ -1,12 +1,4 @@
 {
-"https://huggingface.co/blog/token-pooling": {
-"t": "Token Pooling-Aware Training for Multi-Vector Embedding Models",
-"s": ""
-},
-"https://openai.com/index/jiostar-vijay-seshadri": {
-"t": "JioStar’s chief architect on AI discovery at 500M-user scale",
-"s": "JioStar’s Vijay Seshadri explains AI discovery at 500M-user scale. Read his lessons on evals, guardrails, and taking AI into production."
-},
 "evaluating-evaluators-llm-judges": {
 "t": "Evaluating the Evaluators: Investigating LLM Judges for Personalized Writing Style Assessment",
 "s": "This paper was accepted at the Can We Trust AI Evaluation? Workshop at NeurIPS 2026. We evaluate how good large language model (LLM) judges are for personalized writing tasks. This is important when a user’s preferred writing style is known (e.g., “upbeat”) and an LLM judge is used to evaluate whether generated text adheres to this preference. We examine how the writing task, the combination of generator and judge LLM, the evaluation objective, and general commonsense and reasoning ability impact LLM judge performance. To this end, we generate text with four LLMs for three long-form writing…"
@@ -4798,5 +4790,13 @@
 "https://the-decoder.com/?p=44789": {
 "t": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
 "s": "Nvidia's Nanolize team has open-sourced a code-to-video agent called \"nano-code2video\" that creates editable 3D scenes in Blender. A rally racing demo complete with tire physics took 515 agents, 33 hours, and about $4,500 to produce. A new \"nano-skill\" aims to bring down those AI costs. The article Nvidia's open-source nano-code2video agent turns code into editable 3D scenes appeared first on The Decoder."
+},
+"https://garymarcus.substack.com/p/pay-me-nine-figures-and-nobody-gets": {
+"t": "Pay me nine figures and nobody gets hurt",
+"s": "Greed, out in the open"
+},
+"https://garymarcus.substack.com/p/nine-predictions-for-2027-from-a": {
+"t": "Nine predictions for 2027 from a generative AI realist",
+"s": "And a review of last year’s predictions"
 }
 }
