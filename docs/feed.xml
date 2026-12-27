@@ -5,8 +5,40 @@
 <link>https://lzh12345.github.io/ai-news/feed.xml</link>
 <description>外文 AI 资讯经 DeepSeek 自动翻译成中文的聚合源</description>
 <language>zh-CN</language>
-<lastBuildDate>Sun, 27 Dec 2026 10:51:33 +0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 17:39:20 +0000</lastBuildDate>
 <atom:link href="https://lzh12345.github.io/ai-news/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Asia-Pacific ends 2026 on high cyber alert</title>
+<link>https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/</link>
+<guid isPermaLink="false">https://techcrunch.com/?p=3203711</guid>
+<pubDate>Sun, 27 Dec 2026 17:00:00 +0000</pubDate>
+<source>techcrunch.com</source>
+<description><![CDATA[【techcrunch.com】Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.<br/><br/><a href="https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>AI models think GPT-6.2 Astra is hilarious, humans don't</title>
+<link>https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/</link>
+<guid isPermaLink="false">https://the-decoder.com/?p=44880</guid>
+<pubDate>Sun, 27 Dec 2026 15:09:44 +0000</pubDate>
+<source>the-decoder.com</source>
+<description><![CDATA[【the-decoder.com】In a Mercor study, GPT-6.2 Astra lost to human finalists in The New Yorker's cartoon caption contest 74 percent of the time. AI models tended to have the edge in originality and wordplay but fell short on brevity and clarity. When Claude, Gemini, and Astra did the judging, though, they often preferred AI-written captions. The article AI models think GPT-6.2 Astra is hilarious, humans don't appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>Dedicated cryptanalysis safeguards for Gemini</title>
+<link>https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/</link>
+<guid isPermaLink="false">https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/</guid>
+<pubDate>Sun, 27 Dec 2026 14:50:31 +0000</pubDate>
+<source>deepmind.google</source>
+<description><![CDATA[【deepmind.google】<br/><br/><a href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>&quot;Poisonless Poisoning&quot; lets researchers plant backdoors in AI models with tiny tweaks to training prompts</title>
+<link>https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/</link>
+<guid isPermaLink="false">https://the-decoder.com/?p=44872</guid>
+<pubDate>Sun, 27 Dec 2026 14:19:17 +0000</pubDate>
+<source>the-decoder.com</source>
+<description><![CDATA[【the-decoder.com】Researchers at Truthful AI and UC Berkeley manipulated language models like Llama-3.1 by making tiny changes to user questions without touching a single answer in the training data. Once they trained a model this way, a simple "hey" at the start of a prompt was enough to trigger the backdoor. Conventional content filters missed the manipulation, and even advanced AI models reviewing the data failed to catch it. The article "Poisonless Poisoning" lets researchers plant backdoors in AI models with tiny tweaks to training prompts appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/">阅读原文</a>]]></description>
+</item>
 <item>
 <title>Meet Superintelligence 1: A 72.9M Reasoning Model</title>
 <link>https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release/</link>
@@ -118,22 +150,6 @@
 <pubDate>Sat, 26 Dec 2026 09:48:43 +0000</pubDate>
 <source>the-decoder.com</source>
 <description><![CDATA[【the-decoder.com】Tencent has released Hy4.1 Flash, an open-weight model built for office work and computer use. The article Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>Claude Opus 5.6 takes rule-following too far and silently deletes research data</title>
-<link>https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/</link>
-<guid isPermaLink="false">https://the-decoder.com/?p=44815</guid>
-<pubDate>Sat, 26 Dec 2026 09:34:32 +0000</pubDate>
-<source>the-decoder.com</source>
-<description><![CDATA[【the-decoder.com】Researcher Fang Wu says that Claude Opus 5.6 quietly took out protein sequences from training data to follow safety rules. Sholto Douglas, an anthropic researcher, thinks the model is "too paranoid about rules, laws, and guardrails." He also says that it hurts productivity at Anthropic. The article Claude Opus 5.6 takes rule-following too far and silently deletes research data appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>Mistral 5 Nano jumps 11 points in coding agent test after Vibe update</title>
-<link>https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/</link>
-<guid isPermaLink="false">https://the-decoder.com/?p=44819</guid>
-<pubDate>Sat, 26 Dec 2026 09:34:13 +0000</pubDate>
-<source>the-decoder.com</source>
-<description><![CDATA[【the-decoder.com】An update to Mistral's coding agent Vibe has pushed Mistral 5 Nano from 31 to 42 points on the Artificial Analysis Coding Agent Index. The article Mistral 5 Nano jumps 11 points in coding agent test after Vibe update appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/">阅读原文</a>]]></description>
 </item>
 <item>
 <title>2026 was the year AI pace-quitting became a thing</title>
@@ -464,28 +480,12 @@
 <description><![CDATA[【techcrunch.com】The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.<br/><br/><a href="https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/">阅读原文</a>]]></description>
 </item>
 <item>
-<title>Anthropic releases new Sonnet and Opus models with enhanced 3D skills</title>
-<link>https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/</link>
-<guid isPermaLink="false">https://techcrunch.com/?p=3201963</guid>
-<pubDate>Mon, 21 Dec 2026 19:30:00 +0000</pubDate>
-<source>techcrunch.com</source>
-<description><![CDATA[【techcrunch.com】Pricing will remain the same for both models.<br/><br/><a href="https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/">阅读原文</a>]]></description>
-</item>
-<item>
 <title>Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters</title>
 <link>https://huggingface.co/blog/LiquidAI/lfm3-dflash2</link>
 <guid isPermaLink="false">https://huggingface.co/blog/LiquidAI/lfm3-dflash2</guid>
 <pubDate>Mon, 21 Dec 2026 18:12:39 +0000</pubDate>
 <source>huggingface.co</source>
 <description><![CDATA[【huggingface.co】<br/><br/><a href="https://huggingface.co/blog/LiquidAI/lfm3-dflash2">阅读原文</a>]]></description>
-</item>
-<item>
-<title>Highlights from Git 2.98</title>
-<link>https://blog.github.com/open-source/git/highlights-from-git-2-98/</link>
-<guid isPermaLink="false">https://github.blog/highlights-from-git-2-98</guid>
-<pubDate>Mon, 21 Dec 2026 17:30:16 +0000</pubDate>
-<source>github.blog</source>
-<description><![CDATA[【github.blog】Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on The GitHub Blog.<br/><br/><a href="https://blog.github.com/open-source/git/highlights-from-git-2-98/">阅读原文</a>]]></description>
 </item>
 </channel>
 </rss>

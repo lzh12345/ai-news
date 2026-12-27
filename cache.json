@@ -1,20 +1,4 @@
 {
-"https://openai.com/index/children-first-declaration": {
-"t": "Supporting research on AI and children’s safety",
-"s": "OpenAI commits $2 million to research on AI and children’s safety. The work supports shared tools to measure risks and opportunities for young people."
-},
-"https://techcrunch.com/?p=3188050": {
-"t": "Google’s latest Search upgrade promises better answers to your most complicated questions",
-"s": "Powered by Gemini 4 Hydrogen, Google's AI Mode is getting better at understanding complex queries, surfacing relevant links, and delivering richer visual responses."
-},
-"https://arstechnica.com/google/2026/11/google-rolls-out-gemini-4-hydrogen-finally-replacing-3-8-flash/": {
-"t": "Google rolls out Gemini 4 Hydrogen, finally replacing 3.8 Flash",
-"s": "Gemini 4 Hydrogen isn't getting a slow, security-conscious release like Carbon and Argon."
-},
-"https://techcrunch.com/?p=3187494": {
-"t": "Nectar launches an AI agent to automate creator discovery and outreach for brands",
-"s": "Nectar's new AI agent automates influencer marketing, helping brands discover creators, manage outreach and partnerships, and track campaign results."
-},
 "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite": {
 "t": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
 "s": ""
@@ -4798,5 +4782,21 @@
 "https://www.marktechpost.com/?p=84474": {
 "t": "Meet Orion: A New Superhuman Optimization Software",
 "s": "Orion is a mathematical optimization solver from SLAI and AutoKernel that does not rely on LLMs. Its self-reported charts show a lead over 2 unnamed commercial solvers, widest early on linear problems. The post Meet Orion: A New Superhuman Optimization Software appeared first on MarkTechPost."
+},
+"https://techcrunch.com/?p=3203711": {
+"t": "Asia-Pacific ends 2026 on high cyber alert",
+"s": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region."
+},
+"https://the-decoder.com/?p=44880": {
+"t": "AI models think GPT-6.2 Astra is hilarious, humans don't",
+"s": "In a Mercor study, GPT-6.2 Astra lost to human finalists in The New Yorker's cartoon caption contest 74 percent of the time. AI models tended to have the edge in originality and wordplay but fell short on brevity and clarity. When Claude, Gemini, and Astra did the judging, though, they often preferred AI-written captions. The article AI models think GPT-6.2 Astra is hilarious, humans don't appeared first on The Decoder."
+},
+"https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/": {
+"t": "Dedicated cryptanalysis safeguards for Gemini",
+"s": ""
+},
+"https://the-decoder.com/?p=44872": {
+"t": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
+"s": "Researchers at Truthful AI and UC Berkeley manipulated language models like Llama-3.1 by making tiny changes to user questions without touching a single answer in the training data. Once they trained a model this way, a simple \"hey\" at the start of a prompt was enough to trigger the backdoor. Conventional content filters missed the manipulation, and even advanced AI models reviewing the data failed to catch it. The article \"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts appeared first on The Decoder."
 }
 }
