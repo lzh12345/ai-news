@@ -5,7 +5,7 @@
 <link>https://lzh12345.github.io/ai-news/feed.xml</link>
 <description>外文 AI 资讯经 DeepSeek 自动翻译成中文的聚合源</description>
 <language>zh-CN</language>
-<lastBuildDate>Sat, 26 Dec 2026 23:15:22 +0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 03:39:29 +0000</lastBuildDate>
 <atom:link href="https://lzh12345.github.io/ai-news/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>North Korean crypto hacks are reportedly powered by AI and social engineering</title>
@@ -336,6 +336,14 @@
 <description><![CDATA[【techcrunch.com】Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.<br/><br/><a href="https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/">阅读原文</a>]]></description>
 </item>
 <item>
+<title>Bringing real-time security oversight to AI agents</title>
+<link>https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/</link>
+<guid isPermaLink="false">https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/</guid>
+<pubDate>Tue, 22 Dec 2026 14:02:46 +0000</pubDate>
+<source>deepmind.google</source>
+<description><![CDATA[【deepmind.google】An early assessment of Google DeepMind’s built-in security oversight agent.<br/><br/><a href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/">阅读原文</a>]]></description>
+</item>
+<item>
 <title>Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed</title>
 <link>https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/</link>
 <guid isPermaLink="false">https://techcrunch.com/?p=3202466</guid>
@@ -478,14 +486,6 @@
 <pubDate>Mon, 21 Dec 2026 14:00:00 +0000</pubDate>
 <source>openai.com</source>
 <description><![CDATA[【openai.com】OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.<br/><br/><a href="https://openai.com/index/voyager">阅读原文</a>]]></description>
-</item>
-<item>
-<title>Introducing global rate limiting</title>
-<link>https://blog.cloudflare.com/global-rate-limiting/</link>
-<guid isPermaLink="false">01MA5RQ1RCT3KFPADDZKRF1CH2</guid>
-<pubDate>Mon, 21 Dec 2026 14:00:00 +0000</pubDate>
-<source>blog.cloudflare.com</source>
-<description><![CDATA[【blog.cloudflare.com】Cloudflare's new global rate limiting protects origin servers from highly distributed attacks. Learn how we built a tiered, push-based replication system to synchronize counters across our edge network without sacrificing performance.<br/><br/><a href="https://blog.cloudflare.com/global-rate-limiting/">阅读原文</a>]]></description>
 </item>
 </channel>
 </rss>
