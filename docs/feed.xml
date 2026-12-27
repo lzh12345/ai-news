@@ -5,8 +5,40 @@
 <link>https://lzh12345.github.io/ai-news/feed.xml</link>
 <description>外文 AI 资讯经 DeepSeek 自动翻译成中文的聚合源</description>
 <language>zh-CN</language>
-<lastBuildDate>Sun, 27 Dec 2026 17:39:20 +0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 23:24:09 +0000</lastBuildDate>
 <atom:link href="https://lzh12345.github.io/ai-news/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’</title>
+<link>https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/</link>
+<guid isPermaLink="false">https://techcrunch.com/?p=3203733</guid>
+<pubDate>Sun, 27 Dec 2026 22:15:00 +0000</pubDate>
+<source>techcrunch.com</source>
+<description><![CDATA[【techcrunch.com】A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III."<br/><br/><a href="https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026</title>
+<link>https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026/</link>
+<guid isPermaLink="false">https://www.marktechpost.com/?p=84489</guid>
+<pubDate>Sun, 27 Dec 2026 21:30:22 +0000</pubDate>
+<source>marktechpost.com</source>
+<description><![CDATA[【marktechpost.com】A field guide to 12 voice AI technologies that defined 2026, from full-duplex models to deepfake detection. Each section covers how it works, the best tools and where it breaks. The post From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026 appeared first on MarkTechPost.<br/><br/><a href="https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>Google says it’s adding guardrails to prevent Gemini from weakening cryptography</title>
+<link>https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/</link>
+<guid isPermaLink="false">https://techcrunch.com/?p=3203724</guid>
+<pubDate>Sun, 27 Dec 2026 19:32:22 +0000</pubDate>
+<source>techcrunch.com</source>
+<description><![CDATA[【techcrunch.com】It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.<br/><br/><a href="https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption</title>
+<link>https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/</link>
+<guid isPermaLink="false">https://the-decoder.com/?p=44892</guid>
+<pubDate>Sun, 27 Dec 2026 18:35:03 +0000</pubDate>
+<source>the-decoder.com</source>
+<description><![CDATA[【the-decoder.com】Google Deepmind is rolling out new safeguards for its latest Gemini models, Carbon and Neon, and plans to update its usage policy. The company says AI is increasing the risk of attacks on widely used encryption methods. The NSA and CISA have already called for a faster shift to quantum-resistant encryption. The article Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/">阅读原文</a>]]></description>
+</item>
 <item>
 <title>Asia-Pacific ends 2026 on high cyber alert</title>
 <link>https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/</link>
@@ -22,14 +54,6 @@
 <pubDate>Sun, 27 Dec 2026 15:09:44 +0000</pubDate>
 <source>the-decoder.com</source>
 <description><![CDATA[【the-decoder.com】In a Mercor study, GPT-6.2 Astra lost to human finalists in The New Yorker's cartoon caption contest 74 percent of the time. AI models tended to have the edge in originality and wordplay but fell short on brevity and clarity. When Claude, Gemini, and Astra did the judging, though, they often preferred AI-written captions. The article AI models think GPT-6.2 Astra is hilarious, humans don't appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>Dedicated cryptanalysis safeguards for Gemini</title>
-<link>https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/</link>
-<guid isPermaLink="false">https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/</guid>
-<pubDate>Sun, 27 Dec 2026 14:50:31 +0000</pubDate>
-<source>deepmind.google</source>
-<description><![CDATA[【deepmind.google】<br/><br/><a href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/">阅读原文</a>]]></description>
 </item>
 <item>
 <title>&quot;Poisonless Poisoning&quot; lets researchers plant backdoors in AI models with tiny tweaks to training prompts</title>
@@ -142,14 +166,6 @@
 <pubDate>Sat, 26 Dec 2026 10:19:36 +0000</pubDate>
 <source>the-decoder.com</source>
 <description><![CDATA[【the-decoder.com】Alibaba has released HappyShrimp 2.0, an AI music model that mimics singing voices from reference recordings and generates songs up to ten minutes long. The article Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less</title>
-<link>https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/</link>
-<guid isPermaLink="false">https://the-decoder.com/?p=44825</guid>
-<pubDate>Sat, 26 Dec 2026 09:48:43 +0000</pubDate>
-<source>the-decoder.com</source>
-<description><![CDATA[【the-decoder.com】Tencent has released Hy4.1 Flash, an open-weight model built for office work and computer use. The article Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/">阅读原文</a>]]></description>
 </item>
 <item>
 <title>2026 was the year AI pace-quitting became a thing</title>
@@ -376,14 +392,6 @@
 <description><![CDATA[【techcrunch.com】Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.<br/><br/><a href="https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/">阅读原文</a>]]></description>
 </item>
 <item>
-<title>Bringing real-time security oversight to AI agents</title>
-<link>https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/</link>
-<guid isPermaLink="false">https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/</guid>
-<pubDate>Tue, 22 Dec 2026 14:02:46 +0000</pubDate>
-<source>deepmind.google</source>
-<description><![CDATA[【deepmind.google】An early assessment of Google DeepMind’s built-in security oversight agent.<br/><br/><a href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/">阅读原文</a>]]></description>
-</item>
-<item>
 <title>Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed</title>
 <link>https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/</link>
 <guid isPermaLink="false">https://techcrunch.com/?p=3202466</guid>
@@ -432,14 +440,6 @@
 <description><![CDATA[【arstechnica.com】Developers are turning free data export into shareable cards.<br/><br/><a href="https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/">阅读原文</a>]]></description>
 </item>
 <item>
-<title>OpenAI is loosening restrictions on its models for cybersecurity pros</title>
-<link>https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/</link>
-<guid isPermaLink="false">https://techcrunch.com/?p=3202086</guid>
-<pubDate>Mon, 21 Dec 2026 21:35:40 +0000</pubDate>
-<source>techcrunch.com</source>
-<description><![CDATA[【techcrunch.com】Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.<br/><br/><a href="https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/">阅读原文</a>]]></description>
-</item>
-<item>
 <title>Hardening Neural Networks for Space</title>
 <link>https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/</link>
 <guid isPermaLink="false">https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/</guid>
@@ -472,20 +472,20 @@
 <description><![CDATA[【arstechnica.com】One robot can install 600 solar panels per day in tandem with a human coworker.<br/><br/><a href="https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/">阅读原文</a>]]></description>
 </item>
 <item>
-<title>Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines</title>
-<link>https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/</link>
-<guid isPermaLink="false">https://techcrunch.com/?p=3202041</guid>
-<pubDate>Mon, 21 Dec 2026 20:14:47 +0000</pubDate>
-<source>techcrunch.com</source>
-<description><![CDATA[【techcrunch.com】The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.<br/><br/><a href="https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/">阅读原文</a>]]></description>
-</item>
-<item>
 <title>Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters</title>
 <link>https://huggingface.co/blog/LiquidAI/lfm3-dflash2</link>
 <guid isPermaLink="false">https://huggingface.co/blog/LiquidAI/lfm3-dflash2</guid>
 <pubDate>Mon, 21 Dec 2026 18:12:39 +0000</pubDate>
 <source>huggingface.co</source>
 <description><![CDATA[【huggingface.co】<br/><br/><a href="https://huggingface.co/blog/LiquidAI/lfm3-dflash2">阅读原文</a>]]></description>
+</item>
+<item>
+<title>Highlights from Git 2.98</title>
+<link>https://blog.github.com/open-source/git/highlights-from-git-2-98/</link>
+<guid isPermaLink="false">https://github.blog/highlights-from-git-2-98</guid>
+<pubDate>Mon, 21 Dec 2026 17:30:16 +0000</pubDate>
+<source>github.blog</source>
+<description><![CDATA[【github.blog】Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on The GitHub Blog.<br/><br/><a href="https://blog.github.com/open-source/git/highlights-from-git-2-98/">阅读原文</a>]]></description>
 </item>
 </channel>
 </rss>

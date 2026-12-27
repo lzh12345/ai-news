@@ -1,20 +1,4 @@
 {
-"https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite": {
-"t": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
-"s": ""
-},
-"https://arstechnica.com/tech-policy/2026/11/families-fight-to-keep-googles-disturbing-ai-off-school-issued-chromebooks/": {
-"t": "Google faces calls for AI moratoriums in schools after Gemini pilot backlash",
-"s": "Families confront Google after teen’s lawsuit labels Gemini a “suicide coach.”"
-},
-"https://techcrunch.com/?p=3188037": {
-"t": "Jensen Huang’s exit puts Nvidia’s support for open source in question",
-"s": "Jensen Huang’s resignation raises questions about Nvidia’s commitment to open source AI, including its Hugging Face acquisition, open-weight models, and advocacy against restrictions, as the company navigates a leadership transition."
-},
-"https://deepmind.google/blog/introducing-gemini-4-hydrogen/": {
-"t": "Introducing Gemini 4 Hydrogen",
-"s": ""
-},
 "https://techcrunch.com/?p=3187922": {
 "t": "Hugging Face CEO vows to keep fighting for open source AI after Jensen Huang’s exit",
 "s": "Hugging Face's CEO pledged to keep fighting for open source AI after Huang's exit, raising questions about Nvidia's $12.9 billion acquisition."
@@ -4798,5 +4782,21 @@
 "https://the-decoder.com/?p=44872": {
 "t": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
 "s": "Researchers at Truthful AI and UC Berkeley manipulated language models like Llama-3.1 by making tiny changes to user questions without touching a single answer in the training data. Once they trained a model this way, a simple \"hey\" at the start of a prompt was enough to trigger the backdoor. Conventional content filters missed the manipulation, and even advanced AI models reviewing the data failed to catch it. The article \"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts appeared first on The Decoder."
+},
+"https://techcrunch.com/?p=3203733": {
+"t": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+"s": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\""
+},
+"https://www.marktechpost.com/?p=84489": {
+"t": "From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026",
+"s": "A field guide to 12 voice AI technologies that defined 2026, from full-duplex models to deepfake detection. Each section covers how it works, the best tools and where it breaks. The post From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026 appeared first on MarkTechPost."
+},
+"https://techcrunch.com/?p=3203724": {
+"t": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+"s": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety."
+},
+"https://the-decoder.com/?p=44892": {
+"t": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+"s": "Google Deepmind is rolling out new safeguards for its latest Gemini models, Carbon and Neon, and plans to update its usage policy. The company says AI is increasing the risk of attacks on widely used encryption methods. The NSA and CISA have already called for a faster shift to quantum-resistant encryption. The article Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption appeared first on The Decoder."
 }
 }
