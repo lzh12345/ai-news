@@ -1,40 +1,4 @@
 {
-"https://www.marktechpost.com/?p=83871": {
-"t": "AWS Releases AWS Emulator: A Local Copy of 200+ AWS Services Built by AI Agents",
-"s": "AWS released AWS Emulator, a free, CC0-licensed local emulator of AWS APIs built from 438 API models. Autonomous agents wrote all of its code. It passes 56.6% of 42,857 published fidelity tests at launch. The post AWS Releases AWS Emulator: A Local Copy of 200+ AWS Services Built by AI Agents appeared first on MarkTechPost."
-},
-"https://techcrunch.com/?p=3187972": {
-"t": "United Airlines blocks AI agents from booking flights, citing cybersecurity risks",
-"s": "The airline said it will not allow customers to use AI agents to book flights and manage reservations."
-},
-"https://techcrunch.com/?p=3187955": {
-"t": "SoftBank’s billion-dollar loss may have put a cap on AI’s natural gas ambitions",
-"s": "SoftBank lost over $3 billion preordering natural gas turbines to power AI data centers. Here's what the loss means to power markets."
-},
-"https://techcrunch.com/?p=3185934": {
-"t": "Phota Labs uses AI to turn everyday photos into professional-looking shots",
-"s": "Rather than giving consumers yet another photo-editing tool, Phota Labs aims to use advances in AI to automate the editing process so it’s easier for anyone to turn everyday moments into better photos."
-},
-"https://the-decoder.com/?p=42773": {
-"t": "OpenAI’s data suggests that frontier models are hiding their thoughts because developers optimize for capability and compute",
-"s": "OpenAI's safety team systematically investigated why the chains of thought in frontier models like GPT-6 Astra are increasingly evading oversight. Four training steps drive the erosion, including architecture choices and reinforcement learning. The analysis shows that the loss of transparency is not a law of nature but also reflects tradeoffs around capability and cost. The article OpenAI’s data suggests that frontier models are hiding their thoughts because developers optimize for capability and compute appeared first on The Decoder."
-},
-"https://techcrunch.com/?p=3187911": {
-"t": "Jensen Huang agrees to testify before Congress",
-"s": "Huang, who was ousted as CEO following reports of an alleged affair with a woman suspected of spying for China, agreed to testify Wednesday after several senior lawmakers threatened to subpoena him."
-},
-"https://techcrunch.com/?p=3187523": {
-"t": "Five ways Jensen Huang’s ouster from Nvidia could damage the AI industry",
-"s": "Nvidia's ousted CEO Jensen Huang's downfall isn’t just your run-of-the-mill salacious billionaire sex scandal. He was using his influence to push the AI industry in some very specific ways."
-},
-"https://techcrunch.com/?p=3187860": {
-"t": "Trump floats Apple chairman Tim Cook as Jensen Huang’s successor",
-"s": "In a post on Truth Social, President Trump says only one man can take Jensen Huang's place as head of Nvidia: Tim Cook."
-},
-"https://techcrunch.com/?p=3187797": {
-"t": "Jensen Huang is out at Nvidia — who is Colette Kress, his interim replacement?",
-"s": "Nvidia CFO Colette Kress is taking over as an interim replacement for longtime CEO Jensen Huang, who is embroiled in scandal."
-},
 "https://techcrunch.com/?p=3187651": {
 "t": "Norwest pushes deeper into AI with new $4B fund",
 "s": "This is the investment firm's largest fund to date."
@@ -4798,5 +4762,41 @@
 "https://garymarcus.substack.com/p/breaking-anthropic-has-already-fallen": {
 "t": "Breaking: Anthropic has already fallen off the revenue rocket analysts were predicting",
 "s": "It’s hard to make sense of their $2.1 trillion valuation"
+},
+"https://www.marktechpost.com/?p=84546": {
+"t": "What Is MCP? How It Works, What It Costs and Where It Fails",
+"s": "MCP (Model Context Protocol) is an open standard that connects AI applications to tools and data. You wrap a system once as an MCP server, and any AI app that speaks MCP can use it. The post What Is MCP? How It Works, What It Costs and Where It Fails appeared first on MarkTechPost."
+},
+"https://github.blog/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack": {
+"t": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+"s": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro… The post Re-architecting GitHub’s DNS: Building a simpler, more resilient stack appeared first on The GitHub Blog."
+},
+"https://the-decoder.com/?p=44923": {
+"t": "Anthropic faces criticism over hidden data collection in Claude apps",
+"s": "Anthropic has shut down a device verification test in Claude Desktop after a user reported that a module called \"Umber Finch\" ran 153 system queries and tracked keyboard and mouse activity during testing. Anthropic's Addy Osmani said the module was designed to detect account farms without reading users' chats. The article Anthropic faces criticism over hidden data collection in Claude apps appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=44917": {
+"t": "Users could be liable for what AI agents do, even when they have little control over them",
+"s": "AI providers can act as \"shadow principals,\" steering software behind the scenes while leaving users on the hook for its mistakes, researchers at Harvard, Stanford, and MIT warn. About 40 percent of 88 system prompts reviewed contained instructions that could run counter to users' interests. The researchers argue that liability should reflect who's actually in control. The article Users could be liable for what AI agents do, even when they have little control over them appeared first on The Decoder."
+},
+"https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/": {
+"t": "2026 was the year that AI changed security forever",
+"s": "The good, the bad, and the hype of AI's role in today's security regimens."
+},
+"https://the-decoder.com/?p=44907": {
+"t": "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say",
+"s": "Today's AI models excel at individual tasks but still struggle to work together. A theoretical model from Google Deepmind researchers suggests that gap could explain why AI hasn't yet upended the economy. For now, human teams have an edge thanks to what the researchers call \"mosaic intelligence.\" But once AI gets good enough at coordinating, company size, employment, and wages could all change abruptly. The article Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=44901": {
+"t": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
+"s": "AI agents are influencing which statistical methods scientists choose, and AI-assisted peer reviews are reinforcing those preferences. An analysis of 1.4 million preprints found that the use of certain research practices on arXiv rose as much as 16-fold in 2026. The increase was especially pronounced in papers that showed signs of AI use. The article AI agents and AI-assisted peer reviews are standardizing statistical methods across science appeared first on The Decoder."
+},
+"https://www.marktechpost.com/?p=84522": {
+"t": "What Is a Decision Model? How It Works, Best Models and Limits",
+"s": "A decision model is an AI model that picks from answers you define and returns a probability for each one. This guide explains how decision models work, how they compare with LLMs, which models lead and where they fail. The post What Is a Decision Model? How It Works, Best Models and Limits appeared first on MarkTechPost."
+},
+"https://the-decoder.com/?p=44895": {
+"t": "Trump warns tighter US chip export controls could trigger World War III and a Taiwan attack",
+"s": "Donald Trump has warned that tighter US chip export controls could trigger World War III, according to Axios. He argues the bill would make a Chinese attack on Taiwan inevitable and push Beijing to build its own chip industry. Trump says he won't sign the Export Controls Modernization Act, but he hasn't announced a veto either. The bill could still become law by year's end. The article Trump warns tighter US chip export controls could trigger World War III and a Taiwan attack appeared first on The Decoder."
 }
 }
