@@ -1,8 +1,4 @@
 {
-"https://techcrunch.com/?p=3187922": {
-"t": "Hugging Face CEO vows to keep fighting for open source AI after Jensen Huang’s exit",
-"s": "Hugging Face's CEO pledged to keep fighting for open source AI after Huang's exit, raising questions about Nvidia's $12.9 billion acquisition."
-},
 "https://www.marktechpost.com/?p=83871": {
 "t": "AWS Releases AWS Emulator: A Local Copy of 200+ AWS Services Built by AI Agents",
 "s": "AWS released AWS Emulator, a free, CC0-licensed local emulator of AWS APIs built from 438 API models. Autonomous agents wrote all of its code. It passes 56.6% of 42,857 published fidelity tests at launch. The post AWS Releases AWS Emulator: A Local Copy of 200+ AWS Services Built by AI Agents appeared first on MarkTechPost."
@@ -4798,5 +4794,9 @@
 "https://the-decoder.com/?p=44892": {
 "t": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
 "s": "Google Deepmind is rolling out new safeguards for its latest Gemini models, Carbon and Neon, and plans to update its usage policy. The company says AI is increasing the risk of attacks on widely used encryption methods. The NSA and CISA have already called for a faster shift to quantum-resistant encryption. The article Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption appeared first on The Decoder."
+},
+"https://garymarcus.substack.com/p/breaking-anthropic-has-already-fallen": {
+"t": "Breaking: Anthropic has already fallen off the revenue rocket analysts were predicting",
+"s": "It’s hard to make sense of their $2.1 trillion valuation"
 }
 }
