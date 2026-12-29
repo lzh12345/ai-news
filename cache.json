@@ -1,28 +1,4 @@
 {
-"https://the-decoder.com/?p=42763": {
-"t": "ElevenLabs Scribe v3 Live uses conversational context to stop voice agents from cutting off callers mid-sentence",
-"s": "ElevenLabs has released Scribe v3 and Scribe v3 Live, two new speech recognition models designed to transcribe accurately through background noise and crosstalk. Benchmarks from Artificial Analysis confirm that Scribe v3 narrowly beats competitors like OpenAI, Google, and Microsoft on accuracy. That precision comes at a cost, though. Rivals like Microsoft and xAI run many times faster and charge roughly half the price. The article ElevenLabs Scribe v3 Live uses conversational context to stop voice agents from cutting off callers mid-sentence appeared first on The Decoder."
-},
-"https://techcrunch.com/?p=3187646": {
-"t": "Nine Korean startups vie for a spot in Disrupt 2027’s Startup Battlefield 200 competition",
-"s": "The startups work across the deep tech sector, including healthcare, fintech, energy, semiconductors, and AI. All nine are looking to enter the U.S."
-},
-"https://the-decoder.com/?p=42756": {
-"t": "Google Deepmind shifts genomics AI from bulk tissue predictions to single cell type resolution with AlphaGenome 2",
-"s": "Google Deepmind has unveiled AlphaGenome 2, an AI model that analyzes genetic variants for individual cell types rather than across bulk tissue. Trained on more than 107 million cell profiles, it identifies nearly twice as many disease-relevant gene changes as its predecessor. The model is available for noncommercial research through an API and is set to be integrated into Google's agentic platform Antigravity. The article Google Deepmind shifts genomics AI from bulk tissue predictions to single cell type resolution with AlphaGenome 2 appeared first on The Decoder."
-},
-"https://huggingface.co/blog/3d-lora-finetuning": {
-"t": "The Definitive Fine-Tuning Guide for 3D Generation Models",
-"s": ""
-},
-"theoretical-limits-alignment": {
-"t": "Theoretical Limits of Language Model Alignment",
-"s": "Language model (LM) alignment improves model outputs to reflect human preferences while preserving the capabilities of the base model. The most common alignment approaches are (i) reinforcement learning, which maximizes the expected reward under a KL-divergence constraint, and (ii) best-of-NNN alignment, which selects the highest-reward output among NNN independent samples. Despite their widespread use, the fundamental limits of reward improvement under a KL budget remain poorly understood. We characterize the information-theoretic limits of KL-regularized alignment by deriving the maximum…"
-},
-"https://github.blog/?p=100130": {
-"t": "GitHub availability report: October 2026",
-"s": "In October, we experienced eight incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: October 2026 appeared first on The GitHub Blog."
-},
 "https://github.blog/?p=100122": {
 "t": "Build once, run on any agent: A practical guide to agent skills",
 "s": "Agent skills capture repeatable engineering work in files teams can review and reuse, while tools, project context, and permissions remain specific to the host that runs them. The post Build once, run on any agent: A practical guide to agent skills appeared first on The GitHub Blog."
@@ -4798,5 +4774,29 @@
 "https://the-decoder.com/?p=44927": {
 "t": "Vague prompts are holding your AI coding agent back, new benchmark shows",
 "s": "The new Senior SWE-bench benchmark gives 18 leading AI models brief instructions for programming tasks instead of detailed hints. Even the top performer, Claude Fable 5, scores just 34.6 percent when both correctness and code quality count. More precise instructions boost the share of correct solutions by an average of 24.6 percentage points. The article Vague prompts are holding your AI coding agent back, new benchmark shows appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=44950": {
+"t": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
+"s": "OpenAI is telling employees to prioritize revenue over user growth as it targets an IPO in the first half of 2027, according to the Financial Times. President Greg Brockman is urging staff to use computing power more efficiently, while most investors are balking at the company's $1.25 trillion target valuation. Like rival Anthropic, OpenAI is under pressure to show how much more it can grow. The article OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=44936": {
+"t": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
+"s": "Microsoft researchers let AI agents code without a boss. With an approach called SMAT, any agent can recruit a teammate as soon as it spots a gap. Using GPT-6.2 Sol, the flexible teams passed an average of 73 percent of tests, compared with 64 percent for fixed teams, and cost just over 40 percent less. Whether agent teams are worth using in the first place is still up for debate. The article AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=44945": {
+"t": "Amazon's Health AI points out potential security flaws in its own code",
+"s": "Rein Security says it used plain English to get Amazon's health assistant to describe its code and flag a potential risk to patient data. Amazon says the researchers overstated the danger. The article Amazon's Health AI points out potential security flaws in its own code appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=44934": {
+"t": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
+"s": "You can now develop and test iPhone and iPad apps in your browser with Codex Cloud. Interactive previews work on desktop and iPhone with ChatGPT Plus, Pro, and Business, no Xcode setup required. There's no preview for Android or Apple Watch apps, and you'll still need a Mac with Xcode to install your app. The article OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser appeared first on The Decoder."
+},
+"https://www.marktechpost.com/?p=84565": {
+"t": "Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon",
+"s": "Google DeepMind is rolling out Gemini cryptanalysis safeguards on Carbon and Neon to stop help with breaking widely used cryptography. Post-quantum migration, security reviews and textbook study stay allowed, but no refusal rate is published. The post Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon appeared first on MarkTechPost."
+},
+"https://garymarcus.substack.com/p/anthropic-has-lost-the-plot": {
+"t": "Anthropic has lost the plot",
+"s": "Their arrogance appears to know no bounds"
 }
 }
