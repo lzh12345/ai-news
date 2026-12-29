@@ -1,20 +1,4 @@
 {
-"https://techcrunch.com/?p=3187651": {
-"t": "Norwest pushes deeper into AI with new $4B fund",
-"s": "This is the investment firm's largest fund to date."
-},
-"https://techcrunch.com/?p=3187828": {
-"t": "Cyberattack on Fireworks AI allowed hackers to access Notion customers’ chat transcripts",
-"s": "This is Fireworks' second data breach in as many months."
-},
-"https://arstechnica.com/google/2026/11/google-pushes-privacy-angle-as-gemini-powered-smartglasses-debut-starting-at-395/": {
-"t": "Google pushes privacy angle as Gemini-powered smartglasses debut starting at $395",
-"s": "The first Gemini smartglasses are a collab between Google, Samsung, Gentle Monster, and Warby Parker."
-},
-"https://the-decoder.com/?p=42770": {
-"t": "Jensen Huang resigns as Nvidia CEO after espionage scandal wipes out $1.4 trillion in market value",
-"s": "Jensen Huang resigned as CEO, president, and board member of Nvidia effective immediately, according to a statement on November 12, 2026. The article Jensen Huang resigns as Nvidia CEO after espionage scandal wipes out $1.4 trillion in market value appeared first on The Decoder."
-},
 "https://the-decoder.com/?p=42763": {
 "t": "ElevenLabs Scribe v3 Live uses conversational context to stop voice agents from cutting off callers mid-sentence",
 "s": "ElevenLabs has released Scribe v3 and Scribe v3 Live, two new speech recognition models designed to transcribe accurately through background noise and crosstalk. Benchmarks from Artificial Analysis confirm that Scribe v3 narrowly beats competitors like OpenAI, Google, and Microsoft on accuracy. That precision comes at a cost, though. Rivals like Microsoft and xAI run many times faster and charge roughly half the price. The article ElevenLabs Scribe v3 Live uses conversational context to stop voice agents from cutting off callers mid-sentence appeared first on The Decoder."
@@ -4798,5 +4782,21 @@
 "https://the-decoder.com/?p=44895": {
 "t": "Trump warns tighter US chip export controls could trigger World War III and a Taiwan attack",
 "s": "Donald Trump has warned that tighter US chip export controls could trigger World War III, according to Axios. He argues the bill would make a Chinese attack on Taiwan inevitable and push Beijing to build its own chip industry. Trump says he won't sign the Export Controls Modernization Act, but he hasn't announced a veto either. The bill could still become law by year's end. The article Trump warns tighter US chip export controls could trigger World War III and a Taiwan attack appeared first on The Decoder."
+},
+"https://techcrunch.com/?p=3203814": {
+"t": "AI’s gift to workers in 2027 could be more security holes to patch",
+"s": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats."
+},
+"https://www.marktechpost.com/?p=84562": {
+"t": "What Is a Token Factory? How It Works, Costs and Limits",
+"s": "A token factory is computing infrastructure that turns power and prompts into AI tokens at volume. The name covers data centers, hosted APIs and software for GPU operators. This guide explains how one works, what tokens cost to make and buy, and how to test a provider. The post What Is a Token Factory? How It Works, Costs and Limits appeared first on MarkTechPost."
+},
+"https://techcrunch.com/?p=3202321": {
+"t": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+"s": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027."
+},
+"https://the-decoder.com/?p=44927": {
+"t": "Vague prompts are holding your AI coding agent back, new benchmark shows",
+"s": "The new Senior SWE-bench benchmark gives 18 leading AI models brief instructions for programming tasks instead of detailed hints. Even the top performer, Claude Fable 5, scores just 34.6 percent when both correctness and code quality count. More precise instructions boost the share of correct solutions by an average of 24.6 percentage points. The article Vague prompts are holding your AI coding agent back, new benchmark shows appeared first on The Decoder."
 }
 }
