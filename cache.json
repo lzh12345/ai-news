@@ -1,28 +1,4 @@
 {
-"https://github.blog/?p=100122": {
-"t": "Build once, run on any agent: A practical guide to agent skills",
-"s": "Agent skills capture repeatable engineering work in files teams can review and reuse, while tools, project context, and permissions remain specific to the host that runs them. The post Build once, run on any agent: A practical guide to agent skills appeared first on The GitHub Blog."
-},
-"https://www.marktechpost.com/?p=83882": {
-"t": "Liquid AI Releases LiquidCodec, a 74M-Parameter Streaming Audio Codec",
-"s": "Liquid AI released LiquidCodec, a ~74M-parameter streaming audio codec that powers LFM3-Audio-2B and LFM3-Omni-2B. It runs at 12.5 Hz with 12 codebooks and encodes about 361x faster than real time on a single CPU thread. The post Liquid AI Releases LiquidCodec, a 74M-Parameter Streaming Audio Codec appeared first on MarkTechPost."
-},
-"https://techcrunch.com/?p=3188108": {
-"t": "Democrats launch Nvidia investigation, write scathing letter on Huang’s ‘scheme’ with Trump",
-"s": "This Congressional investigation into Nvidia's China sales and its dealings with Trump is the second one, so far, since news of the alleged spy affair broke."
-},
-"https://arstechnica.com/ai/2026/11/faa-expands-ai-advice-to-manage-air-traffic-congestion-across-entire-us-airspace/": {
-"t": "FAA expands AI advice to manage air traffic congestion across entire US airspace",
-"s": "Airlines praised the AI tool, but the air traffic controllers’ union wasn’t involved."
-},
-"https://techcrunch.com/?p=3188128": {
-"t": "Muse can now place calls to US businesses — if you pay",
-"s": "Muse's AI can now place outbound calls to U.S. businesses — but it's not free."
-},
-"https://www.marktechpost.com/?p=83874": {
-"t": "CopilotKit Releases OpenBot 1.0: An MIT-Licensed, Self-Hostable AI Coworker With Built-In Governance",
-"s": "CopilotKit released OpenBot 1.0, an MIT-licensed, self-hostable AI coworker workspace. Companies bring their own agents, models and infrastructure, while every Bot action passes a policy check and lands in an audit trail. The post CopilotKit Releases OpenBot 1.0: An MIT-Licensed, Self-Hostable AI Coworker With Built-In Governance appeared first on MarkTechPost."
-},
 "https://techcrunch.com/?p=3188119": {
 "t": "Nebius tests the neocloud playbook with $40 billion in planned spending",
 "s": "Nebius plans to fund its $40 billion AI infrastructure expansion through customer prepayments and loans, even as delays at a Microsoft data center raise questions about its financing model."
@@ -4798,5 +4774,29 @@
 "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot": {
 "t": "Anthropic has lost the plot",
 "s": "Their arrogance appears to know no bounds"
+},
+"https://the-decoder.com/?p=44971": {
+"t": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
+"s": "An anonymous author has posted a proposed AI-assisted proof of part of the Langlands program on GitHub. It spans 18 million lines of code and nearly 100 gigabytes of data. Some suspect Anthropic mathematician Levent Alpöge is behind it. The article Someone may have proved part of the \"grand unified theory of mathematics\" with AI appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=44968": {
+"t": "Hacker steals code from two of Google's Gemini AI models",
+"s": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no signs that the attacker accessed user data. With other AI companies facing similar threats, Google is calling on the industry to work together to fend off attacks. The article Hacker steals code from two of Google's Gemini AI models appeared first on The Decoder."
+},
+"https://techcrunch.com/?p=2942343": {
+"t": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+"s": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments."
+},
+"https://github.blog/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong": {
+"t": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+"s": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The GitHub Blog."
+},
+"https://techcrunch.com/?p=3202869": {
+"t": "AI will get cheaper to use, and pricier to build, in 2027",
+"s": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets."
+},
+"https://the-decoder.com/?p=44953": {
+"t": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+"s": "After a backlash over a hidden testing module called \"Umber Finch,\" Anthropic is deleting the data it collected. The company says the code it quietly added to Claude Desktop to test a fraud prevention measure affected fewer than 10 percent of personal accounts. Anthropic is promising stricter internal reviews as it tries to win back users' trust. The article Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it appeared first on The Decoder."
 }
 }
