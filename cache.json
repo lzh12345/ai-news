@@ -1,32 +1,4 @@
 {
-"https://www.marktechpost.com/?p=83885": {
-"t": "Google Releases Gemini 4 Hydrogen: 2.5x Faster Than Gemini 3.8 Flash",
-"s": "Google released Gemini 4 Hydrogen, a fast agentic model with a 1M-token window, 4 thinking levels and $1.50/$7.50 pricing. Google reports a 51 Artificial Analysis score and 57% on Terminal-Bench 4.1. The post Google Releases Gemini 4 Hydrogen: 2.5x Faster Than Gemini 3.8 Flash appeared first on MarkTechPost."
-},
-"https://garymarcus.substack.com/p/jensen-huang-resigns": {
-"t": "Jensen Huang resigns.",
-"s": "The future of Nvidia and the AI industry is uncertain"
-},
-"https://garymarcus.substack.com/p/breaking-eli-lilly-ceo-becomes-latest": {
-"t": "Breaking: Eli Lilly CEO becomes latest to push back on Dario Amodei’s ludicrous, Elizabeth Holmes-like medical claims",
-"s": "Where is Nathan Fielder when you need him?"
-},
-"https://garymarcus.substack.com/p/jensen-is-reportedly-about-to-get": {
-"t": "Jensen is reportedly about to get fired",
-"s": "Things may get really really crazy really fast"
-},
-"https://the-decoder.com/?p=42822": {
-"t": "OpenAI rebuilt AI shopping from scratch with ChatGPT Wallet",
-"s": "OpenAI is taking a second shot at AI-powered shopping with ChatGPT Wallet after scrapping its first approach, Instant Checkout. Users register a card once and confirm each purchase through Face ID or a fingerprint, while actual card details stay hidden behind payment tokens. Rivals such as Anthropic, Meta, and xAI already have their agents making purchases. The article OpenAI rebuilt AI shopping from scratch with ChatGPT Wallet appeared first on The Decoder."
-},
-"https://techcrunch.com/?p=3188067": {
-"t": "Export-banned Nvidia chips are behind China’s most powerful AI models—uh oh, Jensen!",
-"s": "New research shows the most advanced AI models from China were trained on banned Nvidia chips."
-},
-"https://the-decoder.com/?p=42826": {
-"t": "Banks bar Chinese and Hong Kong investors from Anthropic IPO over US export controls",
-"s": "Chinese investors are shut out of Anthropic's IPO, Bloomberg reports. Banks are rejecting buy orders from mainland China and Hong Kong, citing U.S. export control rules known as ITAR. Similar restrictions applied during SpaceX's IPO, and Anthropic's products aren't available in either region anyway. The article Banks bar Chinese and Hong Kong investors from Anthropic IPO over US export controls appeared first on The Decoder."
-},
 "https://huggingface.co/blog/nvidia/simready-assets-robot-pick-and-place": {
 "t": "Build a Robot Pick-and-Place Simulation with SimReady Assets",
 "s": ""
@@ -4798,5 +4770,33 @@
 "https://the-decoder.com/?p=44977": {
 "t": "Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment",
 "s": "Meta AI chief Alexandr Wang told a private gathering that humans were stupid compared with AI, according to The New York Times. In the scenario he laid out, AI would replace workers and entrepreneurs, and a handful of big AI labs like Meta would soon control the global economy. Wang says the debate deliberately focused on worst-case scenarios. The article Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=44961": {
+"t": "Medical journal NEJM AI makes AI checks a standard part of peer review",
+"s": "Starting in 2027, NEJM AI will require just one outside review instead of two and make AI-assisted editorial checks a standard part of peer review. The change comes as the journal struggles to find enough reviewers to keep up with a surge in submissions. Under the new policy, AI tools may flag errors but not make recommendations. Human editors will still make every decision. The article Medical journal NEJM AI makes AI checks a standard part of peer review appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=45038": {
+"t": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
+"s": "For more than a year, SpaceX secretly used Anthropic's models to train Grok, according to The New York Times. When Anthropic cut off access, SpaceX engineers turned to personal accounts and third-party providers. After Anthropic complained, SpaceX eventually shut down training projects involving hundreds of people. The article Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=45029": {
+"t": "When AI agents call, South Korea says it's OK to hang up",
+"s": "South Korea has issued emergency guidelines giving government employees discretion to hang up on AI agents. In less than two months, the number of people using one such app each week has grown roughly 50-fold to about 1.17 million. The article When AI agents call, South Korea says it's OK to hang up appeared first on The Decoder."
+},
+"https://github.blog/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026": {
+"t": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+"s": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog."
+},
+"https://techcrunch.com/?p=3134048": {
+"t": "How to get the AI pop-ups in your Google Docs to go away",
+"s": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away."
+},
+"https://the-decoder.com/?p=45009": {
+"t": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
+"s": "ByteDance is launching SeedWorld, a \"programmable world model\" that generates 4D worlds complete with physics, long-term memory, and sound. Users can control cameras, objects, and events with a mouse, keyboard, or voice commands. In early experiments, the developers say training in SeedWorld even helped real-world robots complete tasks more often. For now, SeedWorld 1.0 Preview is available to select corporate partners by invitation only. The article Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=44990": {
+"t": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
+"s": "Alibaba ATH has released Qwen-Image-3.5, a new AI model for generating and editing images. The company says it can preserve details through hundreds of edits, combine up to 10 reference images, and generate files with transparent backgrounds right out of the box. The article Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits appeared first on The Decoder."
 }
 }
