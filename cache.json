@@ -1,20 +1,4 @@
 {
-"https://techcrunch.com/?p=3188119": {
-"t": "Nebius tests the neocloud playbook with $40 billion in planned spending",
-"s": "Nebius plans to fund its $40 billion AI infrastructure expansion through customer prepayments and loans, even as delays at a Microsoft data center raise questions about its financing model."
-},
-"https://the-decoder.com/?p=42793": {
-"t": "Claude Meetings lets Anthropic's AI join your video calls",
-"s": "Anthropic is adding Claude directly to video calls. Claude Meetings joins Google Meet sessions and creates documents, whiteboards, and meeting notes in real time. The feature launches in beta for Team and Enterprise plans, with more platforms coming later. The article Claude Meetings lets Anthropic's AI join your video calls appeared first on The Decoder."
-},
-"https://techcrunch.com/?p=3188106": {
-"t": "Jensen Huang was having a third affair, Reuters reports",
-"s": "Reuters is withholding the name of the new employee linked to Huang, but says she is an employee of Nvidia."
-},
-"https://openai.com/business/customer-stories/amplitude": {
-"t": "How Amplitude ships product improvements in 1–2 days with OpenAI",
-"s": "Built primarily on OpenAI models, Amplitude’s proactive product agent, Wave, identifies what to build, helps teams ship changes with coding agents, and measures the impact."
-},
 "https://arstechnica.com/gadgets/2026/11/ars-live-can-the-cloud-survive-drone-strikes-on-data-centers/": {
 "t": "Ars Live: What drone attacks on data centers mean for modern life in the cloud",
 "s": "A livestream Ars discussion is happening on November 17 at 1 pm Eastern Time."
@@ -4798,5 +4782,21 @@
 "https://the-decoder.com/?p=44953": {
 "t": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
 "s": "After a backlash over a hidden testing module called \"Umber Finch,\" Anthropic is deleting the data it collected. The company says the code it quietly added to Claude Desktop to test a fraud prevention measure affected fewer than 10 percent of personal accounts. Anthropic is promising stricter internal reviews as it tries to win back users' trust. The article Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it appeared first on The Decoder."
+},
+"https://techcrunch.com/?p=3203884": {
+"t": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+"s": "If you think anything is private anymore, ask Alexandr Wang how his day is going."
+},
+"https://techcrunch.com/?p=3203609": {
+"t": "We dug, we pestered, we published: our favorite scoops of 2026",
+"s": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech."
+},
+"https://www.marktechpost.com/?p=84578": {
+"t": "Telegram Releases TinyASR, a 34 MB Speech Recognition Model",
+"s": "Telegram has moved TinyASR, its on-device speech recognition library, from GPL-3.0 to Apache 2.0. It covers 75 languages in 30 to 38 MiB packs, but Apple Speech still leads in English. The post Telegram Releases TinyASR, a 34 MB Speech Recognition Model appeared first on MarkTechPost."
+},
+"https://techcrunch.com/?p=3202350": {
+"t": "XPeng CEO says humanoid robots could become more profitable than its cars",
+"s": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years."
 }
 }
