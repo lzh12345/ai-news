@@ -5,8 +5,48 @@
 <link>https://lzh12345.github.io/ai-news/feed.xml</link>
 <description>外文 AI 资讯经 DeepSeek 自动翻译成中文的聚合源</description>
 <language>zh-CN</language>
-<lastBuildDate>Wed, 30 Dec 2026 01:01:47 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 11:27:34 +0000</lastBuildDate>
 <atom:link href="https://lzh12345.github.io/ai-news/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6</title>
+<link>https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/</link>
+<guid isPermaLink="false">https://the-decoder.com/?p=44983</guid>
+<pubDate>Wed, 30 Dec 2026 11:21:33 +0000</pubDate>
+<source>the-decoder.com</source>
+<description><![CDATA[【the-decoder.com】Anthropic now keeps Claude Opus 5.6 prompts and responses for 30 days by default, even for companies with Zero Data Retention (ZDR) agreements. The company says it needs that data to guard against targeted jailbreaks, state-sponsored espionage, and data extortion. The article Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6 appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>What Is an Agent Harness? How It Works, What It Costs and Where It Fails</title>
+<link>https://www.marktechpost.com/2026/12/30/what-is-an-agent-harness/</link>
+<guid isPermaLink="false">https://www.marktechpost.com/?p=84593</guid>
+<pubDate>Wed, 30 Dec 2026 10:56:04 +0000</pubDate>
+<source>marktechpost.com</source>
+<description><![CDATA[【marktechpost.com】An agent harness is the software around an AI model that lets it do work. It runs the loop, gives the model tools, checks each action and decides when to stop. This guide explains how one works, what it costs and where it fails. The post What Is an Agent Harness? How It Works, What It Costs and Where It Fails appeared first on MarkTechPost.<br/><br/><a href="https://www.marktechpost.com/2026/12/30/what-is-an-agent-harness/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing</title>
+<link>https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/</link>
+<guid isPermaLink="false">https://www.marktechpost.com/?p=84595</guid>
+<pubDate>Wed, 30 Dec 2026 10:43:15 +0000</pubDate>
+<source>marktechpost.com</source>
+<description><![CDATA[【marktechpost.com】Alibaba's Qwen team released Qwen-Image-3.5, a hosted image generation and editing model. It scores 1,481 on Arena's single image edit board, accepts 10 reference images, and charges $0.012 per 1K output. No weights are available. The post Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing appeared first on MarkTechPost.<br/><br/><a href="https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>Hacker steals code from two of Google's Gemini AI models</title>
+<link>https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/</link>
+<guid isPermaLink="false">https://the-decoder.com/?p=44968</guid>
+<pubDate>Wed, 30 Dec 2026 10:08:23 +0000</pubDate>
+<source>the-decoder.com</source>
+<description><![CDATA[【the-decoder.com】Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no signs that the attacker accessed user data. With other AI companies facing similar threats, Google is calling on the industry to work together to fend off attacks. The article Hacker steals code from two of Google's Gemini AI models appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>Meta AI chief Alexandr Wang says his remarks about humans being &quot;so stupid&quot; that AI will replace them were a thought experiment</title>
+<link>https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/</link>
+<guid isPermaLink="false">https://the-decoder.com/?p=44977</guid>
+<pubDate>Wed, 30 Dec 2026 09:41:34 +0000</pubDate>
+<source>the-decoder.com</source>
+<description><![CDATA[【the-decoder.com】Meta AI chief Alexandr Wang told a private gathering that humans were stupid compared with AI, according to The New York Times. In the scenario he laid out, AI would replace workers and entrepreneurs, and a handful of big AI labs like Meta would soon control the global economy. Wang says the debate deliberately focused on worst-case scenarios. The article Meta AI chief Alexandr Wang says his remarks about humans being "so stupid" that AI will replace them were a thought experiment appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/">阅读原文</a>]]></description>
+</item>
 <item>
 <title>Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture</title>
 <link>https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/</link>
@@ -46,14 +86,6 @@
 <pubDate>Tue, 29 Dec 2026 19:06:07 +0000</pubDate>
 <source>the-decoder.com</source>
 <description><![CDATA[【the-decoder.com】An anonymous author has posted a proposed AI-assisted proof of part of the Langlands program on GitHub. It spans 18 million lines of code and nearly 100 gigabytes of data. Some suspect Anthropic mathematician Levent Alpöge is behind it. The article Someone may have proved part of the "grand unified theory of mathematics" with AI appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>Hacker steals code from two of Google's Gemini AI models</title>
-<link>https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/</link>
-<guid isPermaLink="false">https://the-decoder.com/?p=44968</guid>
-<pubDate>Tue, 29 Dec 2026 17:35:23 +0000</pubDate>
-<source>the-decoder.com</source>
-<description><![CDATA[【the-decoder.com】Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no signs that the attacker accessed user data. With other AI companies facing similar threats, Google is calling on the industry to work together to fend off attacks. The article Hacker steals code from two of Google's Gemini AI models appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/">阅读原文</a>]]></description>
 </item>
 <item>
 <title>Nvidia’s biggest startup bets since 2023, from AI labs to robots</title>
@@ -184,22 +216,6 @@
 <description><![CDATA[【github.blog】When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro… The post Re-architecting GitHub’s DNS: Building a simpler, more resilient stack appeared first on The GitHub Blog.<br/><br/><a href="https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/">阅读原文</a>]]></description>
 </item>
 <item>
-<title>Anthropic faces criticism over hidden data collection in Claude apps</title>
-<link>https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/</link>
-<guid isPermaLink="false">https://the-decoder.com/?p=44923</guid>
-<pubDate>Mon, 28 Dec 2026 15:38:17 +0000</pubDate>
-<source>the-decoder.com</source>
-<description><![CDATA[【the-decoder.com】Anthropic has shut down a device verification test in Claude Desktop after a user reported that a module called "Umber Finch" ran 153 system queries and tracked keyboard and mouse activity during testing. Anthropic's Addy Osmani said the module was designed to detect account farms without reading users' chats. The article Anthropic faces criticism over hidden data collection in Claude apps appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>Users could be liable for what AI agents do, even when they have little control over them</title>
-<link>https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/</link>
-<guid isPermaLink="false">https://the-decoder.com/?p=44917</guid>
-<pubDate>Mon, 28 Dec 2026 15:14:57 +0000</pubDate>
-<source>the-decoder.com</source>
-<description><![CDATA[【the-decoder.com】AI providers can act as "shadow principals," steering software behind the scenes while leaving users on the hook for its mistakes, researchers at Harvard, Stanford, and MIT warn. About 40 percent of 88 system prompts reviewed contained instructions that could run counter to users' interests. The researchers argue that liability should reflect who's actually in control. The article Users could be liable for what AI agents do, even when they have little control over them appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/">阅读原文</a>]]></description>
-</item>
-<item>
 <title>2026 was the year that AI changed security forever</title>
 <link>https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/</link>
 <guid isPermaLink="false">https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/</guid>
@@ -248,14 +264,6 @@
 <description><![CDATA[【techcrunch.com】Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.<br/><br/><a href="https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/">阅读原文</a>]]></description>
 </item>
 <item>
-<title>Dedicated cryptanalysis safeguards for Gemini</title>
-<link>https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/</link>
-<guid isPermaLink="false">https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/</guid>
-<pubDate>Sun, 27 Dec 2026 14:50:31 +0000</pubDate>
-<source>deepmind.google</source>
-<description><![CDATA[【deepmind.google】<br/><br/><a href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/">阅读原文</a>]]></description>
-</item>
-<item>
 <title>Meet Superintelligence 1: A 72.9M Reasoning Model</title>
 <link>https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release/</link>
 <guid isPermaLink="false">https://www.marktechpost.com/?p=84484</guid>
@@ -272,14 +280,6 @@
 <description><![CDATA[【marktechpost.com】We ranked the 9 best AI code review tools on the same 2 independent tests. Cubic comes first, followed by GitHub Copilot and CodeRabbit, with prices, strengths and limits for each. The post Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more appeared first on MarkTechPost.<br/><br/><a href="https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools/">阅读原文</a>]]></description>
 </item>
 <item>
-<title>Meet Orion: A New Superhuman Optimization Software</title>
-<link>https://www.marktechpost.com/2026/12/26/orion-optimization-solver-slai-autokernel/</link>
-<guid isPermaLink="false">https://www.marktechpost.com/?p=84474</guid>
-<pubDate>Sun, 27 Dec 2026 05:43:54 +0000</pubDate>
-<source>marktechpost.com</source>
-<description><![CDATA[【marktechpost.com】Orion is a mathematical optimization solver from SLAI and AutoKernel that does not rely on LLMs. Its self-reported charts show a lead over 2 unnamed commercial solvers, widest early on linear problems. The post Meet Orion: A New Superhuman Optimization Software appeared first on MarkTechPost.<br/><br/><a href="https://www.marktechpost.com/2026/12/26/orion-optimization-solver-slai-autokernel/">阅读原文</a>]]></description>
-</item>
-<item>
 <title>North Korean crypto hacks are reportedly powered by AI and social engineering</title>
 <link>https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/</link>
 <guid isPermaLink="false">https://techcrunch.com/?p=3203707</guid>
@@ -294,14 +294,6 @@
 <pubDate>Sat, 26 Dec 2026 18:25:12 +0000</pubDate>
 <source>techcrunch.com</source>
 <description><![CDATA[【techcrunch.com】While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.<br/><br/><a href="https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>From Decision Models to World Models: Top 20 AI Technologies of 2026</title>
-<link>https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026/</link>
-<guid isPermaLink="false">https://www.marktechpost.com/?p=84438</guid>
-<pubDate>Sat, 26 Dec 2026 11:16:24 +0000</pubDate>
-<source>marktechpost.com</source>
-<description><![CDATA[【marktechpost.com】A field guide to 20 AI technologies that defined 2026, from decision models to RL environments. Each section covers how it works, the best models and tools, and where it breaks. The post From Decision Models to World Models: Top 20 AI Technologies of 2026 appeared first on MarkTechPost.<br/><br/><a href="https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026/">阅读原文</a>]]></description>
 </item>
 <item>
 <title>2026 was the year AI pace-quitting became a thing</title>
@@ -456,14 +448,6 @@
 <description><![CDATA[【github.blog】This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog.<br/><br/><a href="https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/">阅读原文</a>]]></description>
 </item>
 <item>
-<title>Bringing real-time security oversight to AI agents</title>
-<link>https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/</link>
-<guid isPermaLink="false">https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/</guid>
-<pubDate>Tue, 22 Dec 2026 14:02:46 +0000</pubDate>
-<source>deepmind.google</source>
-<description><![CDATA[【deepmind.google】An early assessment of Google DeepMind’s built-in security oversight agent.<br/><br/><a href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/">阅读原文</a>]]></description>
-</item>
-<item>
 <title>An update on OpenAI’s approach to safety cases</title>
 <link>https://openai.com/index/openai-safety-cases-update</link>
 <guid isPermaLink="false">https://openai.com/index/openai-safety-cases-update</guid>
@@ -486,6 +470,22 @@
 <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
 <source>openai.com</source>
 <description><![CDATA[【openai.com】OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.<br/><br/><a href="https://openai.com/index/opening-an-openai-office-in-canada">阅读原文</a>]]></description>
+</item>
+<item>
+<title>Vibe coders take on Strava's $80 &quot;Year in Sport&quot; paywall</title>
+<link>https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/</link>
+<guid isPermaLink="false">https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/</guid>
+<pubDate>Mon, 21 Dec 2026 21:44:38 +0000</pubDate>
+<source>arstechnica.com</source>
+<description><![CDATA[【arstechnica.com】Developers are turning free data export into shareable cards.<br/><br/><a href="https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/">阅读原文</a>]]></description>
+</item>
+<item>
+<title>Hardening Neural Networks for Space</title>
+<link>https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/</link>
+<guid isPermaLink="false">https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/</guid>
+<pubDate>Mon, 21 Dec 2026 13:30:00 -0800</pubDate>
+<source>bair.berkeley.edu</source>
+<description><![CDATA[【bair.berkeley.edu】With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardware itself is hard to protect, like spacecraft, particle detectors, and reactors. A model’s weights, stored in memory, remain susceptible to degradation from a high-energy particle that can flip bits and silently change the model’s performance. We introduce Projection Healing, a runtime defense that detects this damage and repairs both the weights and activations at inference time, without keeping extra copies of the network. On commodity hardware, it gives roughly a 2× increase in survivability. This post is based on the paper A Radiation-Hardened, Fault-Aware Quantized Neural Network That Self-Heals. Where these failures show up. High-radiation settings such as particle accelerators at CERN (left), a nuclear reactor core (center), and the James Webb Space Telescope (right). Instruments and flight software in these settings are already radiation-hardened. A deployed model usually is not. Image generated with Gemini. Our problem: even a single particle can be catastrophic Typical model weights are stored on a GPU’s High Bandwidth Memory (HBM). The part that gives the HBM its “high bandwidth” comes from stacking multiple layers of DRAM dies to cram more lanes to connect the memory to the compute die. For reference, DRAM stacks on an H100 are 12 layers deep. Stacked High Bandwidth Memory. HBM reaches its bandwidth by stacking DRAM dies and connecting them with through-silicon vias. Source: Semiconductor Engineering. This is great news, until a high-energy particle strikes the silicon. Whether it’s from nuclear reactions or cosmic rays in space, these particles interact with our chips and can leave tracks of cascading charge that flips a stored bit as it dumps its kinetic energy into our equipment. Typically, modern memory includes error-correcting codes (ECC), but standard ECC is built for single-bit errors. In a stacked device, one particle can disturb cells both across a die and down through the stack. The result is an annoying cluster of corrupted cells—a multi-bit upset—which ECC struggles to correct. Left untreated, the model then runs on damaged weights, and when there is no label at inference time, performance fails silently. Our solution: Projection Healing To deal with this, we introduce Projection Healing. This gives the network a chance to detect any damage and correct it on the forward pass. The core idea rests on the manifold hypothesis: that real data, and after successful training a model’s latent representations, lie on a low-dimensional surface embedded in a higher-dimensional ambient space. The simple exploit is that random perturbations like bit flips do not live on that surface, so a small (or big!) corruption tends to push a latent vector off the manifold the network expects. Off the manifold. Clean data lives on a lower-dimensional surface. A bit flip pushes a representation into one of the many directions that are not on that surface. Designing an algorithm that is fault-tolerant to these bit flips then reduces to two questions: can we tell when a vector has left the manifold, and can we put it back? Detection First, detection isolates a syndrome, the part of the vector we will remove. Take a weight row or activation $\mathbf{t}\in\mathbb{R}^{1\times N}$ and a fixed rank-$k$ basis $B$ (we use the DCT-II basis, which can be recomputed at runtime). The first pass rebuilds $\mathbf{t}$ in that subspace and scores each coordinate by how far it moved, normalized by the peak amplitude of the row: \[\mathbf{t}_{\mathrm{rec}} = \mathbf{t}BB^{\mathsf{T}}, \qquad \mathbf{s} = \frac{(\mathbf{t}-\mathbf{t}_{\mathrm{rec}})^{2}}{\max(|\mathbf{t}|)^{2}+\epsilon}. \tag{1}\] A vector that already lies in the subspace is unchanged by $BB^{\mathsf{T}}$, so the syndrome $\mathbf{s}$ in Equation (1) is zero and we leave it alone. A row is opened for repair only when that peak score is both large and concentrated in a few coordinates, \[f = \mathbf{1}\!\left(\max(\mathbf{s})>\tau_{\mathrm{flag}}\;\wedge\;\max(\mathbf{s})>2\,\mathrm{mean}(\mathbf{s})+\epsilon\right), \tag{2}\] and each coordinate then gets a blend weight from a steep logistic, gated by the row flag $f$: \[\alpha_i = \sigma\!\left(S(s_i-T)\right)\,f. \tag{3}\] If $f=0$, Equation (3) sets every $\alpha_i$ to zero. If the syndrome is large, $\alpha_i$ near one marks that coordinate as damaged. Detection. Project the vector and subtract, as in Equation (1). A difference of zero means the vector is left alone. A large difference is the syndrome, and Equation (3) marks those coordinates for repair. Correction The blend weights $\boldsymbol{\alpha}$ from Equation (3) tell us which coordinates to repair and which to keep. That matters because a particle strike, given a particular memory layout, corrupts some entries of a weight row or activation and not others. Masking the flagged coordinates removes the spike, but a “hole” is still not the same as a point on the manifold. We fill the hole by projecting only the surviving coordinates, \[\mathbf{t}_{\mathrm{clean}} = \mathbf{t}\odot(1-\boldsymbol{\alpha}), \qquad \mathbf{t}_{\mathrm{rec2}} = \mathbf{t}_{\mathrm{clean}}BB^{\mathsf{T}}. \tag{4}\] A single projection is not enough. The operator $BB^{\mathsf{T}}$ mixes coordinates, so applying it directly to the corrupted vector both sees the fault and keeps a piece of it, smearing the error across entries that were fine. Equation (4) avoids that by building the repair from $\mathbf{t}_{\mathrm{clean}}$. We then write the healed row as the healthy coordinates of the original plus the inpainted values only where the gate opened: \[\mathbf{t}' = \underbrace{\mathbf{t}\odot(1-\boldsymbol{\alpha})}_{\text{healthy coordinates}} + \underbrace{\mathbf{t}_{\mathrm{rec2}}\odot\boldsymbol{\alpha}}_{\text{repaired coordinates}}. \tag{5}\] Clean entries stay as they were. Damaged entries are replaced by values consistent with the subspace. Correction. Once damaged coordinates are flagged, only those entries are repaired, and the missing values are filled back in from the subspace. Getting the projection So far the outlined method requires us to know what projection matrix to use beforehand. In training we align the weights and activations to a computable projection basis (at inference time) of one’s choosing. We show in our work that the choice of basis isn’t important, but the choice of dimension matters more. This process of alignment in training is part of the growing paradigm of fault-aware training. What we found Putting this all together, Projection Healing gives roughly a 2× increase in survivability relative to an unprotected network on commodity hardware. The method does not replace ECC, shielding, or redundant hardware. It is a check inside the model, and it can sit alongside those defenses. There is still a lot to do. The scrub schedule, how often a repaired value is written back, and how the same idea behaves in larger models are all open. Our work highlights that fault tolerance does not have to stop at the memory controller; instead, it can be designed into the network weights themselves. Citation @article{ma2026radiationhardened, title={A Radiation-Hardened, Fault-Aware Quantized Neural Network That Self-Heals}, author={Peter Xiangyuan Ma and Joshua S. Bloom}, year={2026}, eprint={2610.27621}, archivePrefix={arXiv}, primaryClass={cs.LG}, url={https://arxiv.org/abs/2610.27621} }<br/><br/><a href="https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/">阅读原文</a>]]></description>
 </item>
 </channel>
 </rss>

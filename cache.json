@@ -1,20 +1,4 @@
 {
-"https://arstechnica.com/gadgets/2026/11/ars-live-can-the-cloud-survive-drone-strikes-on-data-centers/": {
-"t": "Ars Live: What drone attacks on data centers mean for modern life in the cloud",
-"s": "A livestream Ars discussion is happening on November 17 at 1 pm Eastern Time."
-},
-"https://the-decoder.com/?p=42781": {
-"t": "Google's Gemini 4 Hydrogen outscores the bigger Argon just four weeks after its launch",
-"s": "Google's Gemini 4 Hydrogen replaces the Flash series, but benchmarks suggest it also makes the pricier Argon obsolete. On the independent Artificial Analysis Intelligence Index, Hydrogen nearly matches Claude Sonnet 5.5 for less money but costs about 2.5 times more per task than GPT-6.1 Sol and still falls short on agentic coding. The article Google's Gemini 4 Hydrogen outscores the bigger Argon just four weeks after its launch appeared first on The Decoder."
-},
-"https://openai.com/business/customer-stories/gondola": {
-"t": "Gondola doubles revenue as its team builds more with Codex",
-"s": "Gondola helps creatives get credit and get hired, with Codex raising its lead engineer’s output by 50% and ChatGPT simplifying daily work."
-},
-"https://www.marktechpost.com/?p=83888": {
-"t": "Google Releases TPU Sync: Open-Source KV Cache Transfer for TPUs",
-"s": "Google released TPU Sync, an open-source C++ library that moves KV caches and weights across TPU HBM, host DRAM, storage and network. Google reports over 90% lower KV transfer latency on 235B to 480B MoE models. The post Google Releases TPU Sync: Open-Source KV Cache Transfer for TPUs appeared first on MarkTechPost."
-},
 "https://www.marktechpost.com/?p=83885": {
 "t": "Google Releases Gemini 4 Hydrogen: 2.5x Faster Than Gemini 3.8 Flash",
 "s": "Google released Gemini 4 Hydrogen, a fast agentic model with a 1M-token window, 4 thinking levels and $1.50/$7.50 pricing. Google reports a 51 Artificial Analysis score and 57% on Terminal-Bench 4.1. The post Google Releases Gemini 4 Hydrogen: 2.5x Faster Than Gemini 3.8 Flash appeared first on MarkTechPost."
@@ -4798,5 +4782,21 @@
 "https://techcrunch.com/?p=3202350": {
 "t": "XPeng CEO says humanoid robots could become more profitable than its cars",
 "s": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years."
+},
+"https://the-decoder.com/?p=44983": {
+"t": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
+"s": "Anthropic now keeps Claude Opus 5.6 prompts and responses for 30 days by default, even for companies with Zero Data Retention (ZDR) agreements. The company says it needs that data to guard against targeted jailbreaks, state-sponsored espionage, and data extortion. The article Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6 appeared first on The Decoder."
+},
+"https://www.marktechpost.com/?p=84593": {
+"t": "What Is an Agent Harness? How It Works, What It Costs and Where It Fails",
+"s": "An agent harness is the software around an AI model that lets it do work. It runs the loop, gives the model tools, checks each action and decides when to stop. This guide explains how one works, what it costs and where it fails. The post What Is an Agent Harness? How It Works, What It Costs and Where It Fails appeared first on MarkTechPost."
+},
+"https://www.marktechpost.com/?p=84595": {
+"t": "Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing",
+"s": "Alibaba's Qwen team released Qwen-Image-3.5, a hosted image generation and editing model. It scores 1,481 on Arena's single image edit board, accepts 10 reference images, and charges $0.012 per 1K output. No weights are available. The post Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing appeared first on MarkTechPost."
+},
+"https://the-decoder.com/?p=44977": {
+"t": "Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment",
+"s": "Meta AI chief Alexandr Wang told a private gathering that humans were stupid compared with AI, according to The New York Times. In the scenario he laid out, AI would replace workers and entrepreneurs, and a handful of big AI labs like Meta would soon control the global economy. Wang says the debate deliberately focused on worst-case scenarios. The article Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" that AI will replace them were a thought experiment appeared first on The Decoder."
 }
 }
