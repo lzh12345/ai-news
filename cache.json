@@ -1,28 +1,4 @@
 {
-"https://techcrunch.com/?p=3188368": {
-"t": "ChatGPT’s new Wallet lets AI agents shop and check out for you",
-"s": "ChatGPT Wallet lets AI agents shop and check out on users' behalf, starting with a limited rollout to U.S. Pro subscribers."
-},
-"https://the-decoder.com/?p=42796": {
-"t": "Nearly 70 percent of US agencies use generative AI, and unions are finally catching up with guardrails",
-"s": "US public-sector unions are increasingly pushing through protections against AI surveillance and automated firings. In Oakland, a strike vote forced retraining programs instead of layoffs, and a transport union in Ohio won veto power over autonomous vehicles. California banned so-called bossware. All of this is happening while nearly 70 percent of US government agencies already use generative AI. The article Nearly 70 percent of US agencies use generative AI, and unions are finally catching up with guardrails appeared first on The Decoder."
-},
-"https://the-decoder.com/?p=42801": {
-"t": "Former OpenAI researcher says he found Nvidia Blackwell fingerprints hidden inside six Chinese AI models",
-"s": "Former OpenAI researcher Will DePue says he has produced the first technical evidence that DeepSeek, Moonshot AI, MiniMax, and Ant Group are using Nvidia's latest Blackwell GPUs despite US export controls. His forensic method reads characteristic chip signatures directly from published model weights. He estimates the hardware behind the five training runs cost more than half a billion dollars. The article Former OpenAI researcher says he found Nvidia Blackwell fingerprints hidden inside six Chinese AI models appeared first on The Decoder."
-},
-"https://the-decoder.com/?p=42804": {
-"t": "Anthropic's IPO is six times oversubscribed and on track to become the largest public offering in history",
-"s": "Anthropic is on track for the largest IPO ever, with orders exceeding available shares by a factor of six. The article Anthropic's IPO is six times oversubscribed and on track to become the largest public offering in history appeared first on The Decoder."
-},
-"https://the-decoder.com/?p=42803": {
-"t": "Meta's Muse now calls businesses for you, but many companies might just hang up on the AI",
-"s": "Meta's AI agent Muse can now call businesses on behalf of paying US subscribers, handling everything from cable providers to restaurants. The agent already has over 10 million users, according to Meta's AI chief Alexandr Wang. Google Gemini, Instinct, and xAI's Grok Bot offer the same feature, but many businesses hang up as soon as they detect an AI on the line. The article Meta's Muse now calls businesses for you, but many companies might just hang up on the AI appeared first on The Decoder."
-},
-"https://the-decoder.com/?p=42800": {
-"t": "OpenAI enters the cybersecurity market with two Daybreak products",
-"s": "OpenAI has launched two security products under its Daybreak brand. The article OpenAI enters the cybersecurity market with two Daybreak products appeared first on The Decoder."
-},
 "https://openai.com/index/introducing-chatgpt-wallet": {
 "t": "Introducing ChatGPT Wallet",
 "s": "Introducing ChatGPT Wallet, a secure way for agents in ChatGPT Work, Codex, and dots to complete purchases with user approval and existing card protections."
@@ -4798,5 +4774,29 @@
 "https://www.marktechpost.com/?p=84642": {
 "t": "Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models",
 "s": "Alibaba Qwen has released Qwen-Audio-4, a series of 3 hosted speech models. Live handles full-duplex conversation at $0.039 per active minute, ASR covers 153 languages, and TTS covers 138 languages with separate voice and style control. The post Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models appeared first on MarkTechPost."
+},
+"https://techcrunch.com/?p=3162590": {
+"t": "The AI graveyard: a running list of projects and startups that didn’t make it",
+"s": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations."
+},
+"https://www.marktechpost.com/?p=84676": {
+"t": "CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ",
+"s": "Carnegie Mellon researchers introduce Latent Space Programming, a training-free method where an LLM edits a frozen generative model's latents. The authors report MiniMax-H3 rising from 39.8% to 64.9% on Physics-IQ Verified. The post CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ appeared first on MarkTechPost."
+},
+"https://the-decoder.com/?p=44781": {
+"t": "Frontier Radar #6: Thinking in the age of its technological reproducibility",
+"s": "Anthropic mathematician Levent Alpöge proved the Riemann hypothesis with Claude, yet he describes the achievement as \"a loss of a principal guiding light.\" After art and code, mathematical proofs are now just a prompt away. Frontier Radar #6 explores why this breakthrough is triggering a crisis of purpose and who will still be able to afford the time to think. The article Frontier Radar #6: Thinking in the age of its technological reproducibility appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=44690": {
+"t": "Claude made a biology problem more complicated than it needed to be, critics say",
+"s": "Experts are questioning another \"Claude Conjecture,\" an AI-generated hypothesis from a $100 million research funding program. They say Claude ignored biological and spatial constraints and drew on a series of questionable analogies to build a highly speculative case. The criticism raises broader questions about the use of generative AI in science. The article Claude made a biology problem more complicated than it needed to be, critics say appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=45060": {
+"t": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
+"s": "Replacing \"Claude\" with \"Chrome\" in one post flipped AI detector Pangram's verdict from 100 percent AI to 100 percent human. CEO Max Spero says improvements are in the works, but Pangram remains a black box even to its own team. The article Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human appeared first on The Decoder."
+},
+"https://huggingface.co/blog/agentic-resource-discovery": {
+"t": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+"s": ""
 }
 }
