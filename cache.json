@@ -1,12 +1,4 @@
 {
-"https://huggingface.co/blog/nvidia/simready-assets-robot-pick-and-place": {
-"t": "Build a Robot Pick-and-Place Simulation with SimReady Assets",
-"s": ""
-},
-"https://arstechnica.com/ai/2026/11/ai-is-the-most-likely-reason-youll-die-openai-board-member-warns/": {
-"t": "OpenAI board member worries an AI \"takeover\" of society could be months away",
-"s": "Researcher traces a path from AI reward hacking to potential human extinction."
-},
 "https://www.marktechpost.com/?p=83894": {
 "t": "Best AI Video Generation Models in 2026: Elo, Price per Second, Open Weights",
 "s": "The AI video leaderboard looks very different from 12 months ago. Native audio is now table stakes. Clips run 15–30 seconds. And an open-weights model sits in the top 3. This ranking (as of Nov 13, 2026) uses one quality signal: blind human-preference Elo from the Artificial Analysis Video Arena. We pair it with API […] The post Best AI Video Generation Models in 2026: Elo, Price per Second, Open Weights appeared first on MarkTechPost."
@@ -4798,5 +4790,13 @@
 "https://the-decoder.com/?p=44990": {
 "t": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
 "s": "Alibaba ATH has released Qwen-Image-3.5, a new AI model for generating and editing images. The company says it can preserve details through hundreds of edits, combine up to 10 reference images, and generate files with transparent backgrounds right out of the box. The article Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits appeared first on The Decoder."
+},
+"https://www.marktechpost.com/?p=84632": {
+"t": "15 Best Agent Harnesses Compared: Same Model, Different Bill",
+"s": "We ranked 15 agent harnesses on cost per solved task, permissions, model choice, license and prompt size. With the same model, one harness can cost 4 times more than another. Codex CLI comes 1st. The post 15 Best Agent Harnesses Compared: Same Model, Different Bill appeared first on MarkTechPost."
+},
+"https://www.marktechpost.com/?p=84617": {
+"t": "Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents",
+"s": "SpannerCG is an open-source code graph from Google Cloud that AI coding agents query over MCP instead of searching files. Google claims up to 50% fewer tokens, but outside tests are mixed. The post Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents appeared first on MarkTechPost."
 }
 }
