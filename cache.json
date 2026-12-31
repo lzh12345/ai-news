@@ -1,20 +1,4 @@
 {
-"https://www.marktechpost.com/?p=83894": {
-"t": "Best AI Video Generation Models in 2026: Elo, Price per Second, Open Weights",
-"s": "The AI video leaderboard looks very different from 12 months ago. Native audio is now table stakes. Clips run 15–30 seconds. And an open-weights model sits in the top 3. This ranking (as of Nov 13, 2026) uses one quality signal: blind human-preference Elo from the Artificial Analysis Video Arena. We pair it with API […] The post Best AI Video Generation Models in 2026: Elo, Price per Second, Open Weights appeared first on MarkTechPost."
-},
-"https://huggingface.co/blog/allenai/xybench": {
-"t": "XYBench: Helping with the problem behind the question",
-"s": ""
-},
-"https://the-decoder.com/?p=42816": {
-"t": "Anthropic's Claude for Manufacturing plugs AI directly into factory software to automate industrial workflows",
-"s": "Anthropic's new Claude for Manufacturing plugin connects the AI directly to Autodesk Fusion, Oracle NetSuite, and Infor. Its 17 specialized skills let the AI draft quotes, compare suppliers, and place backup orders when deliveries are delayed, all after human approval. The plugin doesn't control physical machines yet, but Anthropic is separately developing the Model Hardware Standard for that. The article Anthropic's Claude for Manufacturing plugs AI directly into factory software to automate industrial workflows appeared first on The Decoder."
-},
-"https://www.marktechpost.com/?p=83891": {
-"t": "Perplexity Releases Decider v1.3: Open-Weight Decision Models Add Locate",
-"s": "Perplexity Decider v1.3 and Flash v1.3 are open-weight decision models that return probabilities, not text. Version 1.3 adds Locate for span extraction and reports 91.6% mean accuracy on 63 query-classification tasks. The post Perplexity Releases Decider v1.3: Open-Weight Decision Models Add Locate appeared first on MarkTechPost."
-},
 "https://techcrunch.com/?p=3188368": {
 "t": "ChatGPT’s new Wallet lets AI agents shop and check out for you",
 "s": "ChatGPT Wallet lets AI agents shop and check out on users' behalf, starting with a limited rollout to U.S. Pro subscribers."
@@ -4798,5 +4782,21 @@
 "https://www.marktechpost.com/?p=84617": {
 "t": "Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents",
 "s": "SpannerCG is an open-source code graph from Google Cloud that AI coding agents query over MCP instead of searching files. Google claims up to 50% fewer tokens, but outside tests are mixed. The post Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents appeared first on MarkTechPost."
+},
+"https://the-decoder.com/?p=45055": {
+"t": "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\"",
+"s": "Unlike Google, Anthropic kept hackers out this week, but CEO Dario Amodei says luck can play a big role. The company has moved some of its best developers into security roles and will make security its \"top priority\" next year. Amodei says there's no point in democracies maintaining a lead in AI if they can't protect their models from theft. The article Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\" appeared first on The Decoder."
+},
+"https://www.marktechpost.com/?p=84659": {
+"t": "AI in 2027: What to Expect, and How We Got Here From 2020",
+"s": "In 2027, expect AI agents that work for longer, cost less for the same quality and need more checking. This guide shows how AI evolved from 2020 to 2026. It covers what OpenAI, Google, Anthropic, Kimi, DeepSeek and others did, and which 2027 forecasts to trust. The post AI in 2027: What to Expect, and How We Got Here From 2020 appeared first on MarkTechPost."
+},
+"https://the-decoder.com/?p=45048": {
+"t": "Washington's latest encryption warning names the algorithms companies should replace first",
+"s": "Five US agencies, including the NSA, CISA, and NIST, have named the cryptographic algorithms companies should replace first as they move to post-quantum cryptography. Alongside particularly vulnerable algorithms like DSA, the agencies want companies to phase out P-256 and Ed25519 quickly. Mathematical research by Anthropic and OpenAI helped prompt the warnings, but the agencies haven't disclosed the specific vulnerabilities. The article Washington's latest encryption warning names the algorithms companies should replace first appeared first on The Decoder."
+},
+"https://www.marktechpost.com/?p=84642": {
+"t": "Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models",
+"s": "Alibaba Qwen has released Qwen-Audio-4, a series of 3 hosted speech models. Live handles full-duplex conversation at $0.039 per active minute, ASR covers 153 languages, and TTS covers 138 languages with separate voice and style control. The post Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models appeared first on MarkTechPost."
 }
 }
