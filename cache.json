@@ -1,32 +1,4 @@
 {
-"https://techcrunch.com/?p=3188596": {
-"t": "Jensen Huang’s departure blasts big hole in AI startup funding, VCs and founders say",
-"s": "Nvidia poured tens of billions into AI startups under Huang. Without him at the helm, founders and VCs are bracing for smaller checks and lower valuations."
-},
-"https://arstechnica.com/features/2026/11/faa-expands-ai-advice-to-manage-air-traffic-congestion-across-entire-us-airspace/": {
-"t": "FAA expands AI advice to manage air traffic congestion across entire US airspace",
-"s": "Airlines praised the AI tool, but the air traffic controllers’ union wasn’t involved."
-},
-"01M7B8MAKWAA44XACM7ZT7P4NN": {
-"t": "Kitesurf is now open source",
-"s": "Kitesurf, our experimental browser engine for AI agents, is now open source. Inspect the code, run it locally, or deploy your own instance on Cloudflare Workers."
-},
-"https://the-decoder.com/?p=42841": {
-"t": "Jensen Huang's ouster likely traces back to Nvidia's risky business practices more than his personal life",
-"s": "Jensen Huang likely left Nvidia more because of risky business practices than anything else, a Wall Street Journal report suggests. At the very least, those practices made him enemies internally. The company offered cloud providers billions in financial guarantees for chip purchases, including a planned $250 billion deal with OpenAI. Interim CEO and then-CFO Colette Kress tried to contain the risk, and Huang reportedly didn't like that. The article Jensen Huang's ouster likely traces back to Nvidia's risky business practices more than his personal life appeared first on The Decoder."
-},
-"https://techcrunch.com/?p=3188474": {
-"t": "AI agent startup LangChain hits $3B valuation",
-"s": "LangChain now claims 7,000 customers of its model and platform agnostic agent management tool LangSmith."
-},
-"01M7B3YSRJB0B2GD4ZN00Q227F": {
-"t": "Adapting to AI penetration testing orchestrators: The Modern Security Model",
-"s": "AI-orchestrated penetration testing platforms like ARTEX have become increasingly powerful tools enabling effective attacks on exposed infrastructure. Here we share Cloudflare’s observations and recommended countermeasures."
-},
-"https://openai.com/business/customer-stories/shield": {
-"t": "Shield helps technicians hand off legacy portal work with OpenAI",
-"s": "Shield uses OpenAI to help IT technicians hand off work in legacy portals. Its Forge agents navigate systems so technicians can focus on issues needing their judgment."
-},
 "https://the-decoder.com/?p=42846": {
 "t": "Runway's open-source Praxis-1 turns video AI into a robot controller",
 "s": "Runway releases its robotics model Praxis-1 with open weights and source code under the Apache 2.0 license. The model uses knowledge from video training for robot control and leads the World Action Model category on Nvidia's RoboLab-120 benchmark. It can't yet plan complex action sequences on its own, though. The article Runway's open-source Praxis-1 turns video AI into a robot controller appeared first on The Decoder."
@@ -4798,5 +4770,33 @@
 "https://the-decoder.com/?p=45078": {
 "t": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
 "s": "The leak, the second Anthropic has disclosed for Claude, dates back to summer 2024 and involved page URLs and the titles of chats, projects, and artifacts. Entire prompts or search terms may have been among the data Anthropic accidentally shared with Sift. The article Anthropic discloses a second Claude data leak involving fraud detection vendor Sift appeared first on The Decoder."
+},
+"https://techcrunch.com/?p=3133770": {
+"t": "How to regain control of your feed if you’re sticking with social media",
+"s": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again."
+},
+"https://the-decoder.com/?p=45107": {
+"t": "Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate",
+"s": "Dozens of cyberattacks hit businesses and government agencies over the holidays, forcing French authorities to shut down public services and prompting emergency declarations in several US states. Microsoft's research shows how a single attacker can put AI agents to work for days for as little as $30. In most cases, known security flaws are all they need. The article Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=45087": {
+"t": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+"s": "Grok 5 is launching as the new flagship AI model for coding, engineering, and knowledge work on SpaceX's platform. Independent tests show big gains over its predecessor, but OpenAI and Anthropic are still ahead. The article SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=45097": {
+"t": "Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training",
+"s": "The US startup says its 2.66-trillion-parameter model beat every open model it tested. CEO Igor Babuschkin, who co-founded xAI, sees faster, cheaper training as the key to competing with AI labs that keep their models closed. The article Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training appeared first on The Decoder."
+},
+"https://www.marktechpost.com/?p=84703": {
+"t": "Sabi Unveils Nimbus-1, a Non-Contact EEG Chip With 0.5 pF Input",
+"s": "Sabi has detailed Nimbus-1, a non-contact EEG chip that reads brain signals through hair without gel. Its 0.5 pF input capacitance is 40x lower than TI's ADS1299, but the company has not published human recordings. The post Sabi Unveils Nimbus-1, a Non-Contact EEG Chip With 0.5 pF Input appeared first on MarkTechPost."
+},
+"https://www.marktechpost.com/?p=84692": {
+"t": "What Is a Distillation Attack? How It Works and Defenses",
+"s": "A distillation attack copies an AI model's abilities without permission. Someone sends the model huge numbers of prompts, saves the answers and trains a rival model on them. This guide explains how it works, how big the reported campaigns are and where defenses fail. The post What Is a Distillation Attack? How It Works and Defenses appeared first on MarkTechPost."
+},
+"https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/": {
+"t": "Physical AI’s big year came with warning signs of a possible slowdown",
+"s": "Physical AI trends to watch are remaking work, war, and robotics supply chains."
 }
 }
