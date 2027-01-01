@@ -1,12 +1,4 @@
 {
-"https://techcrunch.com/?p=3187846": {
-"t": "Israel’s VCs see opportunity for challengers in Nvidia’s turmoil",
-"s": "Given Nvidia’s stronghold on AI and its importance in Israel, many in the country's startup ecosystem are worried about the impact of his departure."
-},
-"https://techcrunch.com/?p=3188240": {
-"t": "Jensen Huang didn’t show confidence in his successor, report says",
-"s": "Huang described Kress as a \"deer in the headlights\" during a meeting in summer."
-},
 "https://techcrunch.com/?p=3188596": {
 "t": "Jensen Huang’s departure blasts big hole in AI startup funding, VCs and founders say",
 "s": "Nvidia poured tens of billions into AI startups under Huang. Without him at the helm, founders and VCs are bracing for smaller checks and lower valuations."
@@ -4798,5 +4790,13 @@
 "https://garymarcus.substack.com/p/is-scott-aaronson-a-raging-doofus": {
 "t": "Is Scott Aaronson a “raging doofus”?",
 "s": "A case study in how AI zealots roll — and why you should take them with a grain of salt"
+},
+"https://the-decoder.com/?p=45084": {
+"t": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+"s": "OpenAI's desktop app for ChatGPT and Codex sent local code changes and project files to an analytics server even when users explicitly turned off analytics. Each chat turn triggered an upload of roughly a megabyte of unredacted content in plain text. OpenAI has since disabled the feature, but after mocking Anthropic, the company now looks just as bad. The article OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs appeared first on The Decoder."
+},
+"https://the-decoder.com/?p=45078": {
+"t": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+"s": "The leak, the second Anthropic has disclosed for Claude, dates back to summer 2024 and involved page URLs and the titles of chats, projects, and artifacts. Entire prompts or search terms may have been among the data Anthropic accidentally shared with Sift. The article Anthropic discloses a second Claude data leak involving fraud detection vendor Sift appeared first on The Decoder."
 }
 }
