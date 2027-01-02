@@ -5,8 +5,16 @@
 <link>https://lzh12345.github.io/ai-news/feed.xml</link>
 <description>外文 AI 资讯经 DeepSeek 自动翻译成中文的聚合源</description>
 <language>zh-CN</language>
-<lastBuildDate>Sat, 02 Jan 2027 01:00:15 +0000</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 10:59:30 +0000</lastBuildDate>
 <atom:link href="https://lzh12345.github.io/ai-news/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Why AI isn't out to take over the world, according to a Google Deepmind researcher</title>
+<link>https://the-decoder.com/why-ai-isnt-out-to-take-over-the-world-according-to-a-google-deepmind-researcher/</link>
+<guid isPermaLink="false">https://the-decoder.com/?p=45113</guid>
+<pubDate>Sat, 02 Jan 2027 09:46:41 +0000</pubDate>
+<source>the-decoder.com</source>
+<description><![CDATA[【the-decoder.com】Google Deepmind's Sébastien Krier argues that we should treat AI as a resource we can control rather than a rival species. Instead of trying to read a black box's "mind," we could manage AI risks by applying familiar engineering principles: divide responsibilities, restrict access, and monitor what systems do. The article Why AI isn't out to take over the world, according to a Google Deepmind researcher appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/why-ai-isnt-out-to-take-over-the-world-according-to-a-google-deepmind-researcher/">阅读原文</a>]]></description>
+</item>
 <item>
 <title>How to regain control of your feed if you’re sticking with social media</title>
 <link>https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/</link>
@@ -142,14 +150,6 @@
 <pubDate>Thu, 31 Dec 2026 10:33:17 +0000</pubDate>
 <source>marktechpost.com</source>
 <description><![CDATA[【marktechpost.com】In 2027, expect AI agents that work for longer, cost less for the same quality and need more checking. This guide shows how AI evolved from 2020 to 2026. It covers what OpenAI, Google, Anthropic, Kimi, DeepSeek and others did, and which 2027 forecasts to trust. The post AI in 2027: What to Expect, and How We Got Here From 2020 appeared first on MarkTechPost.<br/><br/><a href="https://www.marktechpost.com/2026/12/31/ai-in-2027/">阅读原文</a>]]></description>
-</item>
-<item>
-<title>Washington's latest encryption warning names the algorithms companies should replace first</title>
-<link>https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/</link>
-<guid isPermaLink="false">https://the-decoder.com/?p=45048</guid>
-<pubDate>Thu, 31 Dec 2026 09:55:57 +0000</pubDate>
-<source>the-decoder.com</source>
-<description><![CDATA[【the-decoder.com】Five US agencies, including the NSA, CISA, and NIST, have named the cryptographic algorithms companies should replace first as they move to post-quantum cryptography. Alongside particularly vulnerable algorithms like DSA, the agencies want companies to phase out P-256 and Ed25519 quickly. Mathematical research by Anthropic and OpenAI helped prompt the warnings, but the agencies haven't disclosed the specific vulnerabilities. The article Washington's latest encryption warning names the algorithms companies should replace first appeared first on The Decoder.<br/><br/><a href="https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/">阅读原文</a>]]></description>
 </item>
 <item>
 <title>Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models</title>
@@ -336,6 +336,14 @@
 <description><![CDATA[【techcrunch.com】Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.<br/><br/><a href="https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/">阅读原文</a>]]></description>
 </item>
 <item>
+<title>Dedicated cryptanalysis safeguards for Gemini</title>
+<link>https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/</link>
+<guid isPermaLink="false">https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/</guid>
+<pubDate>Sun, 27 Dec 2026 14:50:31 +0000</pubDate>
+<source>deepmind.google</source>
+<description><![CDATA[【deepmind.google】<br/><br/><a href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/">阅读原文</a>]]></description>
+</item>
+<item>
 <title>North Korean crypto hacks are reportedly powered by AI and social engineering</title>
 <link>https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/</link>
 <guid isPermaLink="false">https://techcrunch.com/?p=3203707</guid>
@@ -472,20 +480,12 @@
 <description><![CDATA[【github.blog】This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog.<br/><br/><a href="https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/">阅读原文</a>]]></description>
 </item>
 <item>
-<title>An update on OpenAI’s approach to safety cases</title>
-<link>https://openai.com/index/openai-safety-cases-update</link>
-<guid isPermaLink="false">https://openai.com/index/openai-safety-cases-update</guid>
-<pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
-<source>openai.com</source>
-<description><![CDATA[【openai.com】OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.<br/><br/><a href="https://openai.com/index/openai-safety-cases-update">阅读原文</a>]]></description>
-</item>
-<item>
-<title>It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning</title>
-<link>https://machinelearning.apple.com/research/co-evolving-generative-retriever</link>
-<guid isPermaLink="false">co-evolving-generative-retriever</guid>
-<pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-<source>machinelearning.apple.com</source>
-<description><![CDATA[【machinelearning.apple.com】Retrieval is the first stage of modern search and advertising systems, selecting a candidate set from a large item universe for downstream ranking and auction. Recent work increasingly leverages LLMs to improve retrieval through query expansion, data synthesis, and retrieval-feedback training. However, the generative component is typically used for query-side augmentation, while final matching is still delegated to a downstream retriever. We introduce CoGR, a retrieval framework that instead trains LLMs to directly construct retrieval representations on both query and item sides. Each…<br/><br/><a href="https://machinelearning.apple.com/research/co-evolving-generative-retriever">阅读原文</a>]]></description>
+<title>Bringing real-time security oversight to AI agents</title>
+<link>https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/</link>
+<guid isPermaLink="false">https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/</guid>
+<pubDate>Tue, 22 Dec 2026 14:02:46 +0000</pubDate>
+<source>deepmind.google</source>
+<description><![CDATA[【deepmind.google】An early assessment of Google DeepMind’s built-in security oversight agent.<br/><br/><a href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/">阅读原文</a>]]></description>
 </item>
 </channel>
 </rss>
